@@ -795,6 +795,13 @@ const Postulacion* obtenerPostulacionUsuarioVacante(RedProfesional& red, int idU
     return encontrada;
 }
 
+// Km con un decimal a partir de metros: 8460 -> "8.5 km". Si es -1: "? km".
+string textoKm(int metros) {
+    if (metros < 0) return "? km";
+    int decimas = (metros + 50) / 100;
+    return std::to_string(decimas / 10) + "." + std::to_string(decimas % 10) + " km";
+}
+
 // Detalle de una oferta para el usuario. Si la vacante esta activa y todavia
 // no postulo, ENTER permite confirmar la postulacion.
 void detalleEmpleoUsuario(RedProfesional& red, int idSesion, int idVacante) {
@@ -812,6 +819,17 @@ void detalleEmpleoUsuario(RedProfesional& red, int idSesion, int idVacante) {
         ubicar(55, 14); cout << "Modalidad: " << valorOVacio(vacante->getModalidad());
         ubicar(55, 15); cout << "Compatibilidad: " << compatibilidad << "%";
         ubicar(55, 16); cout << "Vacante: " << (vacante->estaActiva() ? "Activa" : "Cerrada");
+
+        int metros;
+        Lista<int> ruta = red.rutaHastaVacante(idSesion, idVacante, metros);
+        if (!ruta.esVacia()) {
+            string textoRuta = "";
+            ruta.paraCada([&](const int& d) {
+                if (textoRuta != "") textoRuta += " -> ";
+                textoRuta += red.nombreDistrito(d);
+                });
+            ubicar(55, 17); cout << recortar("Ruta: " + textoRuta + " (" + textoKm(metros) + ")", 63);
+        }
 
         ubicar(55, 18); cout << "Descripcion:";
         escribirTextoPublicacion(recortar(valorOVacio(vacante->getDescripcion()), 118), 57, 19);
@@ -865,18 +883,28 @@ void detalleEmpleoUsuario(RedProfesional& red, int idSesion, int idVacante) {
 
 // Lista las vacantes activas. ENTER abre el detalle y permite postular.
 // Se muestran 4 ofertas por pagina. La tecla O pasa al siguiente orden:
-//   0 zona:  solo tu distrito y los que colindan con el (grafo de distritos)
-//   1 fecha: de la mas reciente a la mas antigua (MergeSort)
+//   0 zona:  tu distrito y los que colindan; si no hay, hasta 2 distritos (BFS)
+//   1 km:    de la mas cercana a la mas lejana (Dijkstra + ShellSort)
+//   2 fecha: de la mas reciente a la mas antigua (MergeSort)
 void seccionEmpleos(RedProfesional& red, int idSesion) {
     int pagina = 0;
     int seleccion = 0;
     int orden = 0;
-    string nombreOrden[2] = { "Grafo: tu distrito y los que colindan", "MergeSort por fecha de publicacion" };
-    string siguienteOrden[2] = { "por fecha", "solo tu zona" };
+    string nombreOrden[3] = { "Grafo: tu distrito y los que colindan",
+        "Dijkstra + ShellSort por km a tu distrito", "MergeSort por fecha de publicacion" };
+    string siguienteOrden[3] = { "por km", "por fecha", "tu zona" };
 
     while (true) {
         Lista<Vacante> disponibles;
-        if (orden == 0) disponibles = red.vacantesCercanas(idSesion);
+        bool ampliada = false;
+        if (orden == 0) {
+            disponibles = red.vacantesCercanas(idSesion);
+            if (disponibles.esVacia()) {
+                disponibles = red.vacantesZonaAmpliada(idSesion, 2);
+                ampliada = true;
+            }
+        }
+        else if (orden == 1) disponibles = red.vacantesPorDistancia(idSesion);
         else disponibles = red.vacantesPorFecha();
 
         int total = (int)disponibles.longitud();
@@ -893,11 +921,15 @@ void seccionEmpleos(RedProfesional& red, int idSesion) {
         limpiarZonaContenido();
         ubicarTitulo(); cout << "EMPLEOS DISPONIBLES (" << total << ")";
         if (paginas > 1) cout << "     Pagina " << pagina + 1 << " de " << paginas << "  (<- ->)";
-        separadorConOrden(nombreOrden[orden]);
+        if (ampliada) separadorConOrden("BFS: hasta 2 distritos de distancia");
+        else separadorConOrden(nombreOrden[orden]);
+        if (ampliada && total > 0) {
+            ubicar(55, 13); cout << TEXTO_GRIS << "Sin vacantes en tu zona: se muestran las de hasta 2 distritos" << COLOR_NORMAL;
+        }
 
         if (total == 0) {
             ubicar(55, 14);
-            if (orden == 0) cout << "No hay vacantes en tu distrito ni en los que colindan";
+            if (orden == 0) cout << "No hay vacantes en tu zona ni a 2 distritos";
             else cout << "No hay vacantes activas por el momento";
             ubicar(55, 16); cout << "ESC: volver";
         }
@@ -913,8 +945,16 @@ void seccionEmpleos(RedProfesional& red, int idSesion) {
                 const Postulacion* p = obtenerPostulacionUsuarioVacante(red, idSesion, v.getId());
                 ubicar(58, y); cout << recortar(v.getTitulo(), 43);
                 if (p != nullptr) cout << "  " << estadoConColor(p->estadoToString());
-                const Empresa* empresa = red.obtenerEmpresa(v.getIdEmpresa());
-                ubicar(104, y); cout << recortar(empresa != nullptr ? valorOVacio(empresa->getUbicacion()) : string("-"), 16);
+                ubicar(104, y);
+                if (orden == 1) {
+                    int metros;
+                    red.rutaHastaVacante(idSesion, v.getId(), metros);
+                    cout << textoKm(metros);
+                }
+                else {
+                    const Empresa* empresa = red.obtenerEmpresa(v.getIdEmpresa());
+                    cout << recortar(empresa != nullptr ? valorOVacio(empresa->getUbicacion()) : string("-"), 16);
+                }
                 ubicar(58, y + 1); cout << recortar(red.nombreEmpresa(v.getIdEmpresa())
                     + " - " + valorOVacio(v.getModalidad()), 42);
                 ubicar(104, y + 1); cout << barraPintada(red.calcularCompatibilidad(idSesion, v.getId()));
@@ -933,7 +973,7 @@ void seccionEmpleos(RedProfesional& red, int idSesion) {
         else if (tecla == TECLA_ABAJO && seleccion < enPagina - 1) seleccion++;
         else if (tecla == TECLA_IZQUIERDA && pagina > 0) { pagina--; seleccion = 0; }
         else if (tecla == TECLA_DERECHA && pagina < paginas - 1) { pagina++; seleccion = 0; }
-        else if (tecla == 'o' || tecla == 'O') { orden = (orden + 1) % 2; pagina = 0; seleccion = 0; }
+        else if (tecla == 'o' || tecla == 'O') { orden = (orden + 1) % 3; pagina = 0; seleccion = 0; }
         else if (tecla == TECLA_ENTER && enPagina > 0)
             detalleEmpleoUsuario(red, idSesion, idsPagina[seleccion]);
     }

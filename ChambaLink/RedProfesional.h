@@ -97,6 +97,13 @@ public:
     const std::string& getNombre() const { return nombre; }
 };
 
+// Posicion de una vacante y su distancia en metros al usuario; se ordena por metros.
+class VacanteDistancia {
+public:
+    int posicion = 0;
+    int metros = 0;
+};
+
 // Resultado de buscarProfesionales: el usuario y cuantas palabras clave le coincidieron.
 class Coincidencia {
 public:
@@ -151,7 +158,7 @@ private:
     HashTable<int> correosUsuarios;
     HashTable<int> correosEmpresas;
 
-    // Grafo de distritos de Lima y Callao (TB2): que distritos colindan.
+    // Grafo de distritos de Lima y Callao (TB2): colindancias y distancias en metros.
     GrafoDistritos mapaDistritos;
     bool indicesConstruidos;
 
@@ -1312,7 +1319,104 @@ public:
             });
     }
 
-    // ---------- Vacantes y candidatos por zona (grafo de distritos colindantes) ----------
+    // ---------- Vacantes por zona, distancia y ruta (grafo de distritos) ----------
+
+    // Distrito de la empresa que publico la vacante, -1 si no esta en el mapa.
+    int distritoDeVacante(const Vacante& vacante) const {
+        const Empresa* empresa = obtenerEmpresa(vacante.getIdEmpresa());
+        if (empresa == nullptr) return -1;
+        return mapaDistritos.indiceDistrito(empresa->getUbicacion());
+    }
+
+    // Vacantes activas de la mas cercana a la mas lejana en metros.
+    // Dijkstra una sola vez desde el distrito del usuario; los metros de cada vacante
+    // se calculan una vez y luego se ordenan con ShellSort.
+    // O(v + u + V^2 + n*(m + V*L) + n^2)
+    Lista<Vacante> vacantesPorDistancia(int idUsuario) const {
+        Lista<Vacante> activas;
+        paraCadaVacanteActiva([&activas](const Vacante& v) { activas.agregaFinal(v); });
+
+        const Usuario* usuario = buscarUsuario(idUsuario);
+        if (usuario == nullptr) return activas;
+        int origen = mapaDistritos.indiceDistrito(usuario->getUbicacion());
+        if (origen == -1) return activas;
+
+        int metros[TOTAL_DISTRITOS];
+        mapaDistritos.distanciasDesde(origen, metros);
+
+        int cantidad = (int)activas.longitud();
+        Vacante* arreglo = listaAArreglo(activas);
+        Lista<VacanteDistancia> porOrdenar;
+        for (int i = 0; i < cantidad; i++) {
+            VacanteDistancia par;
+            par.posicion = i;
+            int destino = distritoDeVacante(arreglo[i]);
+            par.metros = (destino == -1 ? -1 : metros[destino]);
+            porOrdenar.agregaFinal(par);
+        }
+        Lista<VacanteDistancia> ordenadas = shellSort<VacanteDistancia>(porOrdenar,
+            [](const VacanteDistancia& a, const VacanteDistancia& b) {
+                return a.metros != -1 && (b.metros == -1 || a.metros < b.metros);
+            });
+
+        Lista<Vacante> resultado;
+        ordenadas.paraCada([&resultado, arreglo](const VacanteDistancia& par) {
+            resultado.agregaFinal(arreglo[par.posicion]);
+            });
+        delete[] arreglo;
+        return resultado;
+    }
+
+    // Vacantes cuya empresa esta a maxSaltos distritos o menos, primero las mas cercanas en saltos.
+    // O(V + E + n*(m + V*L) + V*n)
+    Lista<Vacante> vacantesZonaAmpliada(int idUsuario, int maxSaltos) const {
+        Lista<Vacante> resultado;
+        const Usuario* usuario = buscarUsuario(idUsuario);
+        if (usuario == nullptr) return resultado;
+        int origen = mapaDistritos.indiceDistrito(usuario->getUbicacion());
+        if (origen == -1) return resultado;
+
+        Lista<Vacante> activas;
+        paraCadaVacanteActiva([&activas](const Vacante& v) { activas.agregaFinal(v); });
+        int cantidad = (int)activas.longitud();
+        Vacante* arreglo = listaAArreglo(activas);
+        int* distrito = new int[cantidad];
+        for (int i = 0; i < cantidad; i++) distrito[i] = distritoDeVacante(arreglo[i]);
+
+        Lista<int> zona = mapaDistritos.distritosHastaSaltos(origen, maxSaltos);
+        zona.paraCada([&](const int& d) {
+            for (int i = 0; i < cantidad; i++)
+                if (distrito[i] == d) resultado.agregaFinal(arreglo[i]);
+            });
+        delete[] distrito;
+        delete[] arreglo;
+        return resultado;
+    }
+
+    // Distritos del camino mas corto del usuario a la empresa de la vacante.
+    // Deja en metros la distancia total, -1 si no hay ruta. O(u + v + m + V^2 + E)
+    Lista<int> rutaHastaVacante(int idUsuario, int idVacante, int& metros) const {
+        metros = -1;
+        Lista<int> camino;
+        const Usuario* usuario = buscarUsuario(idUsuario);
+        const Vacante* vacante = obtenerVacante(idVacante);
+        if (usuario == nullptr || vacante == nullptr) return camino;
+        int origen = mapaDistritos.indiceDistrito(usuario->getUbicacion());
+        int destino = distritoDeVacante(*vacante);
+        if (origen == -1 || destino == -1) return camino;
+
+        int distancias[TOTAL_DISTRITOS];
+        mapaDistritos.distanciasDesde(origen, distancias);
+        metros = distancias[destino];
+        camino = mapaDistritos.ruta(origen, destino);
+        return camino;
+    }
+
+    // Nombre del distrito segun su indice en el mapa.
+    std::string nombreDistrito(int indice) const {
+        return mapaDistritos.nombre(indice);
+    }
+
 
     Lista<int> candidatosDeLaZona(int idEmpresa) const {
         Lista<int> resultado;
