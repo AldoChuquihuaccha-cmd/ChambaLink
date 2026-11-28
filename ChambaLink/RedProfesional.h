@@ -1374,7 +1374,7 @@ public:
             par.km = kmHastaVacante(arreglo[i], distanciaMinima);
             porOrdenar.agregaFinal(par);
         }
-        Lista<VacanteDistancia> ordenadas = shellSort<VacanteDistancia>(porOrdenar,
+        Lista<VacanteDistancia> ordenadas = mergeSort<VacanteDistancia>(porOrdenar,
             [](const VacanteDistancia& a, const VacanteDistancia& b) { return a.km < b.km; });
 
         Lista<Vacante> resultado;

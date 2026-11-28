@@ -879,7 +879,7 @@ void seccionEmpleos(RedProfesional& red, int idSesion) {
     int pagina = 0;
     int seleccion = 0;
     int orden = 0;
-    string nombreOrden[3] = { "ShellSort por distancia a tu distrito",
+    string nombreOrden[3] = { "MergeSort por distancia a tu distrito",
         "BFS: tu distrito y los que colindan", "MergeSort por fecha de publicacion" };
     string siguienteOrden[3] = { "solo cercanas", "por fecha", "por distancia" };
 

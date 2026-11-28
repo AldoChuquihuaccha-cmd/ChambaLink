@@ -1,25 +1,22 @@
 #pragma once
 #include <string>
 #include "Lista.h"
+#include "Cola.h"
 #include "Grafo.h"
-
-// Mapa de distritos de Lima y Callao (TB2). Usa el grafo generico Grafo<std::string>.
-//   Vertices: los 50 distritos (43 de Lima y 7 del Callao), cada uno con un indice de 0 a 49.
-//   Aristas: distritos que colindan. Peso = distancia aproximada en km entre sus centros.
-//   Es un grafo ponderado y no dirigido.
-//
-// Para distritos que no colindan, Dijkstra calcula el camino mas corto
-// pasando por los distritos intermedios.
 
 const int TOTAL_DISTRITOS = 50;
 
 class GrafoDistritos {
 private:
-    Grafo<std::string> mapa;
+    CGrafo<int>* mapa;
+    std::string nombres[TOTAL_DISTRITOS];
 
-    // Grafo no dirigido: el Grafo la guarda en las dos direcciones.
     void agregarArista(int a, int b, double km) {
-        mapa.agregarArista(a, b, km);
+        int metros = (int)(km * 1000 + 0.5);
+        int posicion = mapa->AgregarArco(a, b);
+        mapa->ModificarArco(a, posicion, metros);
+        posicion = mapa->AgregarArco(b, a);
+        mapa->ModificarArco(b, posicion, metros);
     }
 
     std::string aMinusculas(std::string texto) const {
@@ -29,62 +26,61 @@ private:
     }
 
 public:
-    GrafoDistritos() : mapa(TOTAL_DISTRITOS) {
-        std::string distritos[TOTAL_DISTRITOS];
-        distritos[0] = "Ancon";
-        distritos[1] = "Ate";
-        distritos[2] = "Barranco";
-        distritos[3] = "Brena";
-        distritos[4] = "Carabayllo";
-        distritos[5] = "Chaclacayo";
-        distritos[6] = "Chorrillos";
-        distritos[7] = "Cieneguilla";
-        distritos[8] = "Comas";
-        distritos[9] = "El Agustino";
-        distritos[10] = "Independencia";
-        distritos[11] = "Jesus Maria";
-        distritos[12] = "La Molina";
-        distritos[13] = "La Victoria";
-        distritos[14] = "Lima";
-        distritos[15] = "Lince";
-        distritos[16] = "Los Olivos";
-        distritos[17] = "Lurigancho";
-        distritos[18] = "Lurin";
-        distritos[19] = "Magdalena del Mar";
-        distritos[20] = "Miraflores";
-        distritos[21] = "Pachacamac";
-        distritos[22] = "Pucusana";
-        distritos[23] = "Pueblo Libre";
-        distritos[24] = "Puente Piedra";
-        distritos[25] = "Punta Hermosa";
-        distritos[26] = "Punta Negra";
-        distritos[27] = "Rimac";
-        distritos[28] = "San Bartolo";
-        distritos[29] = "San Borja";
-        distritos[30] = "San Isidro";
-        distritos[31] = "San Juan de Lurigancho";
-        distritos[32] = "San Juan de Miraflores";
-        distritos[33] = "San Luis";
-        distritos[34] = "San Martin de Porres";
-        distritos[35] = "San Miguel";
-        distritos[36] = "Santa Anita";
-        distritos[37] = "Santa Maria del Mar";
-        distritos[38] = "Santa Rosa";
-        distritos[39] = "Santiago de Surco";
-        distritos[40] = "Surquillo";
-        distritos[41] = "Villa El Salvador";
-        distritos[42] = "Villa Maria del Triunfo";
-        distritos[43] = "Callao";
-        distritos[44] = "Bellavista";
-        distritos[45] = "Carmen de la Legua";
-        distritos[46] = "La Perla";
-        distritos[47] = "La Punta";
-        distritos[48] = "Mi Peru";
-        distritos[49] = "Ventanilla";
+    GrafoDistritos() {
+        mapa = new CGrafo<int>();
+        nombres[0] = "Ancon";
+        nombres[1] = "Ate";
+        nombres[2] = "Barranco";
+        nombres[3] = "Brena";
+        nombres[4] = "Carabayllo";
+        nombres[5] = "Chaclacayo";
+        nombres[6] = "Chorrillos";
+        nombres[7] = "Cieneguilla";
+        nombres[8] = "Comas";
+        nombres[9] = "El Agustino";
+        nombres[10] = "Independencia";
+        nombres[11] = "Jesus Maria";
+        nombres[12] = "La Molina";
+        nombres[13] = "La Victoria";
+        nombres[14] = "Lima";
+        nombres[15] = "Lince";
+        nombres[16] = "Los Olivos";
+        nombres[17] = "Lurigancho";
+        nombres[18] = "Lurin";
+        nombres[19] = "Magdalena del Mar";
+        nombres[20] = "Miraflores";
+        nombres[21] = "Pachacamac";
+        nombres[22] = "Pucusana";
+        nombres[23] = "Pueblo Libre";
+        nombres[24] = "Puente Piedra";
+        nombres[25] = "Punta Hermosa";
+        nombres[26] = "Punta Negra";
+        nombres[27] = "Rimac";
+        nombres[28] = "San Bartolo";
+        nombres[29] = "San Borja";
+        nombres[30] = "San Isidro";
+        nombres[31] = "San Juan de Lurigancho";
+        nombres[32] = "San Juan de Miraflores";
+        nombres[33] = "San Luis";
+        nombres[34] = "San Martin de Porres";
+        nombres[35] = "San Miguel";
+        nombres[36] = "Santa Anita";
+        nombres[37] = "Santa Maria del Mar";
+        nombres[38] = "Santa Rosa";
+        nombres[39] = "Santiago de Surco";
+        nombres[40] = "Surquillo";
+        nombres[41] = "Villa El Salvador";
+        nombres[42] = "Villa Maria del Triunfo";
+        nombres[43] = "Callao";
+        nombres[44] = "Bellavista";
+        nombres[45] = "Carmen de la Legua";
+        nombres[46] = "La Perla";
+        nombres[47] = "La Punta";
+        nombres[48] = "Mi Peru";
+        nombres[49] = "Ventanilla";
 
-        // Cada distrito es un vertice; su indice en el grafo es el mismo de este arreglo.
         for (int i = 0; i < TOTAL_DISTRITOS; i++)
-            mapa.agregarVertice(distritos[i]);
+            mapa->AgregarVertice(i);
 
         agregarArista(43, 49, 19.5);   // Callao - Ventanilla
         agregarArista(43, 44, 2.6);   // Callao - Bellavista
@@ -195,15 +191,12 @@ public:
         agregarArista(37, 22, 8.1);   // Santa Maria del Mar - Pucusana
     }
 
-    int cantidad() const { return mapa.cantidadVertices(); }
+    int cantidad() const { return mapa->CantidadVertices(); }
 
     std::string nombre(int indice) const {
-        if (indice < 0 || indice >= mapa.cantidadVertices()) return "";
-        return mapa.obtenerVertice(indice);
+        return nombres[indice];
     }
 
-    // Devuelve el indice del distrito escrito por el usuario, o -1 si no existe.
-    // No distingue mayusculas y acepta algunos nombres cortos (Surco, SJL, SMP...). O(V)
     int indiceDistrito(std::string texto) const {
         texto = aMinusculas(texto);
         if (texto == "surco") texto = "santiago de surco";
@@ -217,34 +210,75 @@ public:
         else if (texto == "cercado" || texto == "cercado de lima" || texto == "lima cercado") texto = "lima";
         else if (texto == "carmen de la legua reynoso") texto = "carmen de la legua";
 
-        for (int i = 0; i < mapa.cantidadVertices(); i++)
-            if (aMinusculas(mapa.obtenerVertice(i)) == texto) return i;
+        for (int i = 0; i < mapa->CantidadVertices(); i++)
+            if (aMinusculas(nombres[i]) == texto) return i;
         return -1;
     }
 
-    // O(grado de a): revisa la lista de adyacencia de a.
     bool colindan(int a, int b) const {
-        return mapa.existeArista(a, b);
+        for (int j = 0; j < mapa->CantidadArcos(a); j++)
+            if (mapa->ObtenerVerticeLlegada(a, j) == b) return true;
+        return false;
     }
 
-    // Distritos que colindan con el indicado. O(grado)
     Lista<int> vecinos(int indice) const {
         Lista<int> resultado;
-        mapa.paraCadaVecino(indice, [&resultado](int vecino, double) {
-            resultado.agregaFinal(vecino);
-            });
+        for (int j = 0; j < mapa->CantidadArcos(indice); j++)
+            resultado.agregaFinal(mapa->ObtenerVerticeLlegada(indice, j));
         return resultado;
     }
 
-    // BFS: distritos a lo mas maxSaltos aristas del origen, empezando por el mismo origen.
-    // O(V + E)
     Lista<int> distritosASaltos(int origen, int maxSaltos) const {
-        return mapa.verticesASaltos(origen, maxSaltos);
+        Lista<int> resultado;
+        int n = mapa->CantidadVertices();
+        if (origen < 0 || origen >= n) return resultado;
+
+        int* saltos = new int[n];
+        for (int i = 0; i < n; i++) saltos[i] = -1;
+
+        Cola<int> cola;
+        saltos[origen] = 0;
+        cola.encolar(origen);
+        while (!cola.esVacia()) {
+            int actual = cola.desencolar();
+            if (saltos[actual] > maxSaltos) continue;
+            resultado.agregaFinal(actual);
+            for (int j = 0; j < mapa->CantidadArcos(actual); j++) {
+                int vecino = mapa->ObtenerVerticeLlegada(actual, j);
+                if (saltos[vecino] == -1) {
+                    saltos[vecino] = saltos[actual] + 1;
+                    cola.encolar(vecino);
+                }
+            }
+        }
+        delete[] saltos;
+        return resultado;
     }
 
-    // Dijkstra: distancia minima en km desde el origen a cada distrito.
-    // Deja el resultado en distanciaMinima[0..49]. O(V^2 + E), V = 50.
     void dijkstra(int origen, double distanciaMinima[]) const {
-        mapa.dijkstra(origen, distanciaMinima);
+        int n = mapa->CantidadVertices();
+        bool* visitado = new bool[n];
+        for (int i = 0; i < n; i++) {
+            distanciaMinima[i] = 1000000;
+            visitado[i] = false;
+        }
+        if (origen >= 0 && origen < n) distanciaMinima[origen] = 0;
+
+        for (int paso = 0; paso < n; paso++) {
+            int actual = -1;
+            for (int i = 0; i < n; i++)
+                if (!visitado[i] && (actual == -1 || distanciaMinima[i] < distanciaMinima[actual]))
+                    actual = i;
+            if (actual == -1 || distanciaMinima[actual] >= 1000000) break;
+            visitado[actual] = true;
+
+            for (int j = 0; j < mapa->CantidadArcos(actual); j++) {
+                int vecino = mapa->ObtenerVerticeLlegada(actual, j);
+                double km = mapa->ObtenerArco(actual, j) / 1000.0;
+                if (!visitado[vecino] && distanciaMinima[actual] + km < distanciaMinima[vecino])
+                    distanciaMinima[vecino] = distanciaMinima[actual] + km;
+            }
+        }
+        delete[] visitado;
     }
 };
