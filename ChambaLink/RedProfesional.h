@@ -97,13 +97,6 @@ public:
     const std::string& getNombre() const { return nombre; }
 };
 
-// Posicion de una vacante y su distancia en km al usuario; se ordena por km.
-class VacanteDistancia {
-public:
-    int posicion = 0;
-    double km = 0;
-};
-
 // Resultado de buscarProfesionales: el usuario y cuantas palabras clave le coincidieron.
 class Coincidencia {
 public:
@@ -158,7 +151,7 @@ private:
     HashTable<int> correosUsuarios;
     HashTable<int> correosEmpresas;
 
-    // Grafo de distritos de Lima y Callao (TB2): para ordenar vacantes por cercania.
+    // Grafo de distritos de Lima y Callao (TB2): que distritos colindan.
     GrafoDistritos mapaDistritos;
     bool indicesConstruidos;
 
@@ -1319,90 +1312,59 @@ public:
             });
     }
 
-    // ---------- Vacantes por distancia o por fecha (Aldo: grafo y ShellSort) ----------
+    // ---------- Vacantes y candidatos por zona (grafo de distritos colindantes) ----------
 
-    // Km desde el origen (ya calculado con Dijkstra) hasta el distrito de la empresa.
-    // Si el distrito de la empresa no esta en el mapa, se devuelve un valor muy grande.
-    double kmHastaVacante(const Vacante& vacante, const double distanciaMinima[]) const {
-        const Empresa* empresa = obtenerEmpresa(vacante.getIdEmpresa());
-        if (empresa == nullptr) return 1000000;
-        int destino = mapaDistritos.indiceDistrito(empresa->getUbicacion());
-        if (destino == -1) return 1000000;
-        return distanciaMinima[destino];
-    }
+    Lista<int> candidatosDeLaZona(int idEmpresa) const {
+        Lista<int> resultado;
+        const Empresa* empresa = obtenerEmpresa(idEmpresa);
+        if (empresa == nullptr) return resultado;
+        int distritoEmpresa = mapaDistritos.indiceDistrito(empresa->getUbicacion());
+        if (distritoEmpresa == -1) return resultado;
 
-    // Distancia en km del distrito del usuario al de la empresa de la vacante.
-    // Devuelve -1 si alguno de los dos distritos no esta en el mapa. O(V^2) por Dijkstra.
-    double distanciaUsuarioVacante(int idUsuario, int idVacante) const {
-        const Usuario* usuario = buscarUsuario(idUsuario);
-        const Vacante* vacante = obtenerVacante(idVacante);
-        if (usuario == nullptr || vacante == nullptr) return -1;
-        int origen = mapaDistritos.indiceDistrito(usuario->getUbicacion());
-        if (origen == -1) return -1;
+        bool enZona[TOTAL_DISTRITOS];
+        for (int i = 0; i < TOTAL_DISTRITOS; i++) enZona[i] = false;
+        enZona[distritoEmpresa] = true;
+        Lista<int> colindantes = mapaDistritos.vecinos(distritoEmpresa);
+        colindantes.paraCada([&enZona](const int& distrito) { enZona[distrito] = true; });
 
-        double distanciaMinima[TOTAL_DISTRITOS];
-        mapaDistritos.dijkstra(origen, distanciaMinima);
-        double km = kmHastaVacante(*vacante, distanciaMinima);
-        if (km >= 1000000) return -1;
-        return km;
-    }
-
-    // Vacantes activas de la mas cercana a la mas lejana al distrito del usuario.
-    // Dijkstra desde el distrito del usuario: O(V^2), V = 50 distritos.
-    // Los km de cada vacante se calculan una sola vez: O(n * (m + V)), m = empresas.
-    // ShellSort por km: peor caso O(n^2), cada comparacion es O(1).
-    // Si el distrito del usuario no esta en el mapa, quedan en orden de publicacion.
-    Lista<Vacante> vacantesPorDistancia(int idUsuario) const {
-        Lista<Vacante> activas;
-        paraCadaVacanteActiva([&activas](const Vacante& v) { activas.agregaFinal(v); });
-
-        const Usuario* usuario = buscarUsuario(idUsuario);
-        if (usuario == nullptr) return activas;
-        int origen = mapaDistritos.indiceDistrito(usuario->getUbicacion());
-        if (origen == -1) return activas;
-
-        double distanciaMinima[TOTAL_DISTRITOS];
-        mapaDistritos.dijkstra(origen, distanciaMinima);
-
-        // Se calculan los km de cada vacante una sola vez y luego se ordena por ese valor.
-        int cantidad = (int)activas.longitud();
-        Vacante* arreglo = listaAArreglo(activas);
-        Lista<VacanteDistancia> porOrdenar;
-        for (int i = 0; i < cantidad; i++) {
-            VacanteDistancia par;
-            par.posicion = i;
-            par.km = kmHastaVacante(arreglo[i], distanciaMinima);
-            porOrdenar.agregaFinal(par);
-        }
-        Lista<VacanteDistancia> ordenadas = mergeSort<VacanteDistancia>(porOrdenar,
-            [](const VacanteDistancia& a, const VacanteDistancia& b) { return a.km < b.km; });
-
-        Lista<Vacante> resultado;
-        ordenadas.paraCada([&resultado, arreglo](const VacanteDistancia& par) {
-            resultado.agregaFinal(arreglo[par.posicion]);
+        paraCadaUsuario([&](const Usuario& u) {
+            int distritoUsuario = mapaDistritos.indiceDistrito(u.getUbicacion());
+            if (distritoUsuario == distritoEmpresa) resultado.agregaInicial(u.getId());
+            else if (distritoUsuario != -1 && enZona[distritoUsuario]) resultado.agregaFinal(u.getId());
             });
-        delete[] arreglo;
         return resultado;
     }
 
-    // Vacantes en tu distrito o en los distritos que colindan con el (BFS a 1 salto en el grafo).
-    // Se mantienen en el orden de cercania de vacantesPorDistancia.
-    // BFS: O(V + E). Luego se revisa el distrito de cada vacante: O(n * V).
+    bool mismoDistritoQueEmpresa(int idUsuario, int idEmpresa) const {
+        const Usuario* usuario = buscarUsuario(idUsuario);
+        const Empresa* empresa = obtenerEmpresa(idEmpresa);
+        if (usuario == nullptr || empresa == nullptr) return false;
+        int distritoUsuario = mapaDistritos.indiceDistrito(usuario->getUbicacion());
+        return distritoUsuario != -1 && distritoUsuario == mapaDistritos.indiceDistrito(empresa->getUbicacion());
+    }
+
     Lista<Vacante> vacantesCercanas(int idUsuario) const {
         Lista<Vacante> cercanas;
         const Usuario* usuario = buscarUsuario(idUsuario);
         if (usuario == nullptr) return cercanas;
-        int origen = mapaDistritos.indiceDistrito(usuario->getUbicacion());
-        if (origen == -1) return cercanas;
+        int distritoUsuario = mapaDistritos.indiceDistrito(usuario->getUbicacion());
+        if (distritoUsuario == -1) return cercanas;
 
-        Lista<int> zona = mapaDistritos.distritosASaltos(origen, 1);
-        vacantesPorDistancia(idUsuario).paraCada([&](const Vacante& v) {
+        bool enZona[TOTAL_DISTRITOS];
+        for (int i = 0; i < TOTAL_DISTRITOS; i++) enZona[i] = false;
+        enZona[distritoUsuario] = true;
+        Lista<int> colindantes = mapaDistritos.vecinos(distritoUsuario);
+        colindantes.paraCada([&enZona](const int& distrito) { enZona[distrito] = true; });
+
+        Lista<Vacante> colindantesVacantes;
+        paraCadaVacanteActiva([&](const Vacante& v) {
             const Empresa* empresa = obtenerEmpresa(v.getIdEmpresa());
             if (empresa == nullptr) return;
-            int distrito = mapaDistritos.indiceDistrito(empresa->getUbicacion());
-            if (zona.existe([distrito](const int& d) { return d == distrito; }))
-                cercanas.agregaFinal(v);
+            int distritoEmpresa = mapaDistritos.indiceDistrito(empresa->getUbicacion());
+            if (distritoEmpresa == distritoUsuario) cercanas.agregaFinal(v);
+            else if (distritoEmpresa != -1 && enZona[distritoEmpresa]) colindantesVacantes.agregaFinal(v);
             });
+        colindantesVacantes.paraCada([&cercanas](const Vacante& v) { cercanas.agregaFinal(v); });
         return cercanas;
     }
 
