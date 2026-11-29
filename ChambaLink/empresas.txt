@@ -1,3 +1,52 @@
 1000|rrhh@techperu.pe|1234|TechPeru|Tecnologia|San Isidro
 1001|talento@dataandes.pe|1234|DataAndes|Analitica|Miraflores
-1002|aea|aea|aea|aea|aea
+1002|empresa000001@dataset.pe|Demo1234|Kallpa Systems 000001|Telecomunicaciones|Jesus Maria
+1003|empresa000002@dataset.pe|Demo1234|Andes Digital 000002|Salud|Pueblo Libre
+1004|empresa000003@dataset.pe|Demo1234|ByteWorks 000003|Marketing|Villa Maria del Triunfo
+1005|empresa000004@dataset.pe|Demo1234|Pixel Factory 000004|Finanzas|El Agustino
+1006|empresa000005@dataset.pe|Demo1234|InnovaTech 000005|Consultoria|Carmen de la Legua
+1007|empresa000006@dataset.pe|Demo1234|Ayni Tech 000006|Telecomunicaciones|Callao
+1008|empresa000007@dataset.pe|Demo1234|Conecta Peru 000007|Analitica|La Perla
+1009|empresa000008@dataset.pe|Demo1234|Ayni Tech 000008|Finanzas|Los Olivos
+1010|empresa000009@dataset.pe|Demo1234|Peru Analytics 000009|Construccion|Barranco
+1011|empresa000010@dataset.pe|Demo1234|Nova Consultores 000010|Construccion|Magdalena del Mar
+1012|empresa000011@dataset.pe|Demo1234|Ayni Tech 000011|Comercio|Lurin
+1013|empresa000012@dataset.pe|Demo1234|Sumaq Digital 000012|Consultoria|San Isidro
+1014|empresa000013@dataset.pe|Demo1234|QoriSoft 000013|Salud|Rimac
+1015|empresa000014@dataset.pe|Demo1234|Nova Consultores 000014|Consultoria|Barranco
+1016|empresa000015@dataset.pe|Demo1234|Codigo Andino 000015|Comercio|Santa Anita
+1017|empresa000016@dataset.pe|Demo1234|Nova Consultores 000016|Educacion|Magdalena del Mar
+1018|empresa000017@dataset.pe|Demo1234|Sumaq Digital 000017|Logistica|El Agustino
+1019|empresa000018@dataset.pe|Demo1234|Sumaq Digital 000018|Logistica|Los Olivos
+1020|empresa000019@dataset.pe|Demo1234|DataLab 000019|Servicios digitales|Ventanilla
+1021|empresa000020@dataset.pe|Demo1234|Sumaq Digital 000020|Analitica|Los Olivos
+1022|empresa000021@dataset.pe|Demo1234|QoriSoft 000021|Finanzas|Pueblo Libre
+1023|empresa000022@dataset.pe|Demo1234|Conecta Peru 000022|Logistica|Ventanilla
+1024|empresa000023@dataset.pe|Demo1234|Nova Consultores 000023|Logistica|Carabayllo
+1025|empresa000024@dataset.pe|Demo1234|Andes Digital 000024|Marketing|Rimac
+1026|empresa000025@dataset.pe|Demo1234|Andes Digital 000025|Telecomunicaciones|Ventanilla
+1027|empresa000026@dataset.pe|Demo1234|ByteWorks 000026|Finanzas|Lince
+1028|empresa000027@dataset.pe|Demo1234|InnovaTech 000027|Educacion|Jesus Maria
+1029|empresa000028@dataset.pe|Demo1234|Nova Consultores 000028|Servicios digitales|Santiago de Surco
+1030|empresa000029@dataset.pe|Demo1234|Nova Consultores 000029|Analitica|Villa El Salvador
+1031|empresa000030@dataset.pe|Demo1234|Nova Consultores 000030|Educacion|Surquillo
+1032|empresa000031@dataset.pe|Demo1234|DataLab 000031|Consultoria|La Molina
+1033|empresa000032@dataset.pe|Demo1234|ByteWorks 000032|Tecnologia|Pueblo Libre
+1034|empresa000033@dataset.pe|Demo1234|ByteWorks 000033|Comercio|Miraflores
+1035|empresa000034@dataset.pe|Demo1234|Kallpa Systems 000034|Tecnologia|Comas
+1036|empresa000035@dataset.pe|Demo1234|Pixel Factory 000035|Salud|Pucusana
+1037|empresa000036@dataset.pe|Demo1234|Vector TI 000036|Servicios digitales|San Juan de Miraflores
+1038|empresa000037@dataset.pe|Demo1234|Codigo Andino 000037|Logistica|El Agustino
+1039|empresa000038@dataset.pe|Demo1234|Peru Analytics 000038|Tecnologia|Pueblo Libre
+1040|empresa000039@dataset.pe|Demo1234|QoriSoft 000039|Comercio|Magdalena del Mar
+1041|empresa000040@dataset.pe|Demo1234|Nova Consultores 000040|Comercio|Brena
+1042|empresa000041@dataset.pe|Demo1234|Vector TI 000041|Consultoria|Puente Piedra
+1043|empresa000042@dataset.pe|Demo1234|Nexo Solutions 000042|Educacion|San Juan de Miraflores
+1044|empresa000043@dataset.pe|Demo1234|Vector TI 000043|Educacion|San Martin de Porres
+1045|empresa000044@dataset.pe|Demo1234|Nexo Solutions 000044|Tecnologia|Pachacamac
+1046|empresa000045@dataset.pe|Demo1234|Kallpa Systems 000045|Educacion|La Molina
+1047|empresa000046@dataset.pe|Demo1234|Kallpa Systems 000046|Tecnologia|Ate
+1048|empresa000047@dataset.pe|Demo1234|Codigo Andino 000047|Comercio|Punta Negra
+1049|empresa000048@dataset.pe|Demo1234|Kallpa Systems 000048|Consultoria|San Bartolo
+1050|empresa000049@dataset.pe|Demo1234|DataLab 000049|Logistica|Villa Maria del Triunfo
+1051|empresa000050@dataset.pe|Demo1234|DataLab 000050|Consultoria|San Miguel

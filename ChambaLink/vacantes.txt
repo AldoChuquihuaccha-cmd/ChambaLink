@@ -2,3 +2,303 @@
 2|1000|Analista SQL|Reportes y consultas|SQL, Excel, Python|Remoto|1
 3|1001|Cientifico de datos|Modelos predictivos|Python, SQL|Presencial|1
 4|1001|Backend Java|APIs para clientes|Java, SQL, Docker|Hibrido|1
+5|1017|Disenador UX UI|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Azure, Algoritmos, Java|Remoto|1
+6|1028|Analista QA|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Analisis de datos, SQL, Algoritmos, Python|Hibrido|1
+7|1049|Desarrollador C++ Junior|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Analisis de datos, Docker|Presencial|1
+8|1040|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|Scrum, Analisis de datos, Azure|Presencial|1
+9|1032|Ingeniero cloud|Participacion en proyectos de innovacion y transformacion digital.|Excel, HTML CSS|Hibrido|1
+10|1044|Desarrollador frontend|Diseno, desarrollo y optimizacion de soluciones de software.|C++, Git, Analisis de datos|Hibrido|1
+11|1010|Ingeniero DevOps|Analisis de informacion y elaboracion de reportes para el negocio.|Python, Linux, Algoritmos, Figma|Remoto|1
+12|1008|Especialista en redes|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Ciberseguridad, Java, Node.js|Remoto|1
+13|1006|Especialista en ciberseguridad|Diseno, desarrollo y optimizacion de soluciones de software.|Azure, Power BI|Hibrido|1
+14|1022|Desarrollador frontend|Diseno, desarrollo y optimizacion de soluciones de software.|Scrum, SQL|Hibrido|1
+15|1021|Ingeniero de software|Analisis de informacion y elaboracion de reportes para el negocio.|Python, Java, Linux, HTML CSS|Hibrido|1
+16|1034|Desarrollador Java|Analisis de informacion y elaboracion de reportes para el negocio.|HTML CSS, Excel, JavaScript, Ciberseguridad|Remoto|1
+17|1036|Desarrollador backend|Desarrollo y mantenimiento de aplicaciones informaticas.|Azure, HTML CSS|Hibrido|1
+18|1028|Especialista en redes|Soporte de plataformas digitales y mejora de procesos tecnologicos.|React, Python, Power BI, Excel|Remoto|1
+19|1022|Desarrollador backend|Participacion en proyectos de innovacion y transformacion digital.|Docker, AWS, Git, SQL|Presencial|1
+20|1050|Ingeniero cloud|Diseno, desarrollo y optimizacion de soluciones de software.|Docker, Java|Presencial|1
+21|1046|Analista QA|Implementacion de servicios, pruebas y documentacion tecnica.|Docker, Java, HTML CSS|Remoto|1
+22|1032|Asistente de soporte TI|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Figma, Machine Learning, C++, JavaScript|Presencial|1
+23|1019|Desarrollador C++ Junior|Analisis de informacion y elaboracion de reportes para el negocio.|Linux, C++|Remoto|1
+24|1033|Administrador de bases de datos|Diseno, desarrollo y optimizacion de soluciones de software.|Docker, Machine Learning, C++|Presencial|1
+25|1011|Desarrollador Java|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, Ciberseguridad|Remoto|1
+26|1029|Cientifico de datos|Participacion en proyectos de innovacion y transformacion digital.|Node.js, C++, Docker|Hibrido|1
+27|1012|Analista de sistemas|Participacion en proyectos de innovacion y transformacion digital.|Figma, Power BI, JavaScript|Hibrido|1
+28|1029|Desarrollador backend|Diseno, desarrollo y optimizacion de soluciones de software.|Python, Git|Presencial|1
+29|1041|Especialista en ciberseguridad|Participacion en proyectos de innovacion y transformacion digital.|Linux, SQL|Hibrido|1
+30|1033|Desarrollador Java|Analisis de informacion y elaboracion de reportes para el negocio.|Azure, C++, Analisis de datos|Remoto|1
+31|1006|Especialista en ciberseguridad|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, Algoritmos, React, Excel|Presencial|1
+32|1025|Asistente de soporte TI|Participacion en proyectos de innovacion y transformacion digital.|Figma, Scrum|Presencial|1
+33|1007|Analista de sistemas|Analisis de informacion y elaboracion de reportes para el negocio.|Excel, Node.js|Presencial|1
+34|1002|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|Algoritmos, Analisis de datos, Docker, HTML CSS|Presencial|1
+35|1042|Cientifico de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Scrum, Docker, Git, Algoritmos|Remoto|1
+36|1007|Ingeniero DevOps|Analisis de informacion y elaboracion de reportes para el negocio.|Excel, Estructuras de datos|Presencial|1
+37|1029|Ingeniero DevOps|Analisis de informacion y elaboracion de reportes para el negocio.|Power BI, Python|Presencial|1
+38|1003|Analista de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Linux, Java, Analisis de datos, Azure|Presencial|1
+39|1025|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, Estructuras de datos, React, Excel|Presencial|1
+40|1010|Especialista en ciberseguridad|Implementacion de servicios, pruebas y documentacion tecnica.|Machine Learning, Java, Analisis de datos|Presencial|1
+41|1010|Ingeniero DevOps|Participacion en proyectos de innovacion y transformacion digital.|Excel, Machine Learning|Remoto|1
+42|1007|Disenador UX UI|Participacion en proyectos de innovacion y transformacion digital.|Excel, SQL, Power BI, Estructuras de datos|Remoto|1
+43|1035|Ingeniero de software|Desarrollo y mantenimiento de aplicaciones informaticas.|SQL, Git, Linux, Power BI|Remoto|1
+44|1034|Ingeniero DevOps|Desarrollo y mantenimiento de aplicaciones informaticas.|Azure, Docker, Machine Learning, Git|Hibrido|1
+45|1037|Asistente de soporte TI|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, SQL, Analisis de datos|Hibrido|1
+46|1004|Administrador de bases de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|HTML CSS, React, Analisis de datos|Hibrido|1
+47|1014|Administrador de bases de datos|Implementacion de servicios, pruebas y documentacion tecnica.|JavaScript, React|Hibrido|1
+48|1024|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|Power BI, Node.js, Figma, C++|Remoto|1
+49|1028|Analista de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|React, Node.js, Ciberseguridad, Java|Remoto|1
+50|1006|Disenador UX UI|Participacion en proyectos de innovacion y transformacion digital.|SQL, JavaScript|Presencial|1
+51|1031|Desarrollador Java|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Java, Python, SQL, C++|Hibrido|1
+52|1025|Disenador UX UI|Implementacion de servicios, pruebas y documentacion tecnica.|Git, Figma, Analisis de datos|Hibrido|1
+53|1035|Desarrollador frontend|Implementacion de servicios, pruebas y documentacion tecnica.|Linux, Machine Learning|Hibrido|1
+54|1017|Administrador de bases de datos|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, Algoritmos, Power BI|Hibrido|1
+55|1011|Ingeniero cloud|Diseno, desarrollo y optimizacion de soluciones de software.|Power BI, Ciberseguridad|Remoto|1
+56|1019|Desarrollador Java|Participacion en proyectos de innovacion y transformacion digital.|Docker, Analisis de datos, Excel|Hibrido|1
+57|1012|Especialista en ciberseguridad|Desarrollo y mantenimiento de aplicaciones informaticas.|Scrum, React, HTML CSS|Remoto|1
+58|1045|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Scrum, Node.js, Machine Learning, Algoritmos|Hibrido|1
+59|1031|Analista de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Ciberseguridad, Machine Learning, Node.js|Presencial|1
+60|1010|Desarrollador Java|Analisis de informacion y elaboracion de reportes para el negocio.|Analisis de datos, Estructuras de datos, Scrum|Remoto|1
+61|1029|Desarrollador C++ Junior|Participacion en proyectos de innovacion y transformacion digital.|Java, Estructuras de datos, Azure|Hibrido|1
+62|1016|Disenador UX UI|Analisis de informacion y elaboracion de reportes para el negocio.|Figma, Linux, Algoritmos|Presencial|1
+63|1039|Desarrollador frontend|Desarrollo y mantenimiento de aplicaciones informaticas.|Analisis de datos, Estructuras de datos, Java, Scrum|Hibrido|1
+64|1040|Especialista en ciberseguridad|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Node.js, Docker, Java|Hibrido|1
+65|1033|Desarrollador C++ Junior|Participacion en proyectos de innovacion y transformacion digital.|Figma, Linux, React, SQL|Hibrido|1
+66|1005|Desarrollador Java|Desarrollo y mantenimiento de aplicaciones informaticas.|Azure, Ciberseguridad, Figma|Hibrido|1
+67|1036|Desarrollador backend|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Git, Docker, SQL|Remoto|1
+68|1047|Especialista en redes|Desarrollo y mantenimiento de aplicaciones informaticas.|Algoritmos, Linux, HTML CSS, Azure|Presencial|1
+69|1026|Administrador de bases de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|SQL, Algoritmos|Presencial|1
+70|1030|Analista QA|Analisis de informacion y elaboracion de reportes para el negocio.|JavaScript, React, Java, Python|Hibrido|1
+71|1039|Desarrollador frontend|Diseno, desarrollo y optimizacion de soluciones de software.|HTML CSS, JavaScript, Azure, C++|Hibrido|1
+72|1002|Asistente de soporte TI|Participacion en proyectos de innovacion y transformacion digital.|Power BI, Analisis de datos|Hibrido|1
+73|1028|Especialista en redes|Implementacion de servicios, pruebas y documentacion tecnica.|Analisis de datos, Scrum, Power BI|Presencial|1
+74|1019|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Scrum, Azure|Hibrido|1
+75|1011|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|Ciberseguridad, HTML CSS, Figma|Remoto|1
+76|1041|Analista de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Power BI, Machine Learning|Presencial|1
+77|1015|Analista de sistemas|Participacion en proyectos de innovacion y transformacion digital.|Python, SQL, JavaScript|Presencial|1
+78|1025|Cientifico de datos|Implementacion de servicios, pruebas y documentacion tecnica.|HTML CSS, React, Estructuras de datos|Hibrido|1
+79|1035|Asistente de soporte TI|Analisis de informacion y elaboracion de reportes para el negocio.|Power BI, Ciberseguridad|Presencial|1
+80|1026|Especialista en redes|Participacion en proyectos de innovacion y transformacion digital.|Docker, Figma, Excel, Azure|Hibrido|1
+81|1034|Analista QA|Participacion en proyectos de innovacion y transformacion digital.|Machine Learning, Git|Hibrido|1
+82|1049|Desarrollador C++ Junior|Desarrollo y mantenimiento de aplicaciones informaticas.|Estructuras de datos, Docker|Hibrido|1
+83|1018|Analista QA|Desarrollo y mantenimiento de aplicaciones informaticas.|Git, Scrum|Hibrido|1
+84|1011|Disenador UX UI|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Estructuras de datos, Ciberseguridad, HTML CSS, Python|Presencial|1
+85|1028|Disenador UX UI|Implementacion de servicios, pruebas y documentacion tecnica.|Figma, Scrum, Power BI|Hibrido|1
+86|1037|Especialista en ciberseguridad|Diseno, desarrollo y optimizacion de soluciones de software.|Excel, Power BI, Linux, Analisis de datos|Presencial|1
+87|1020|Desarrollador backend|Desarrollo y mantenimiento de aplicaciones informaticas.|HTML CSS, React|Presencial|1
+88|1015|Especialista en redes|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Excel, Linux, Python|Presencial|1
+89|1032|Desarrollador C++ Junior|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Algoritmos, Python, Machine Learning, Java|Presencial|1
+90|1017|Analista de sistemas|Analisis de informacion y elaboracion de reportes para el negocio.|Power BI, Machine Learning, Figma, SQL|Hibrido|1
+91|1047|Analista de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Algoritmos, Node.js|Remoto|1
+92|1011|Ingeniero de software|Diseno, desarrollo y optimizacion de soluciones de software.|Scrum, Estructuras de datos, Excel|Presencial|1
+93|1026|Especialista en ciberseguridad|Participacion en proyectos de innovacion y transformacion digital.|Linux, AWS|Remoto|1
+94|1005|Desarrollador Java|Analisis de informacion y elaboracion de reportes para el negocio.|Java, Python|Remoto|1
+95|1042|Desarrollador frontend|Implementacion de servicios, pruebas y documentacion tecnica.|JavaScript, SQL|Remoto|1
+96|1028|Desarrollador Java|Participacion en proyectos de innovacion y transformacion digital.|Figma, Analisis de datos, AWS|Hibrido|1
+97|1016|Cientifico de datos|Implementacion de servicios, pruebas y documentacion tecnica.|C++, Linux, Java, AWS|Hibrido|1
+98|1051|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|HTML CSS, Figma, Git|Presencial|1
+99|1034|Asistente de soporte TI|Analisis de informacion y elaboracion de reportes para el negocio.|Ciberseguridad, JavaScript, Python, Java|Remoto|1
+100|1020|Analista de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Java, Docker|Presencial|1
+101|1041|Analista de sistemas|Analisis de informacion y elaboracion de reportes para el negocio.|Docker, Algoritmos, Scrum, Node.js|Remoto|1
+102|1031|Analista de sistemas|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Java, Scrum, Azure|Remoto|1
+103|1028|Desarrollador backend|Diseno, desarrollo y optimizacion de soluciones de software.|Python, Node.js, Azure|Hibrido|1
+104|1035|Analista de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Node.js, Excel, Python|Presencial|1
+105|1028|Administrador de bases de datos|Diseno, desarrollo y optimizacion de soluciones de software.|Algoritmos, Figma, Analisis de datos, AWS|Remoto|1
+106|1050|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|React, Git, Algoritmos, Java|Presencial|1
+107|1047|Desarrollador C++ Junior|Desarrollo y mantenimiento de aplicaciones informaticas.|Analisis de datos, Git, Excel|Remoto|1
+108|1043|Analista de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Java, Estructuras de datos, Excel|Presencial|1
+109|1033|Asistente de soporte TI|Analisis de informacion y elaboracion de reportes para el negocio.|Ciberseguridad, Git|Hibrido|1
+110|1003|Desarrollador C++ Junior|Diseno, desarrollo y optimizacion de soluciones de software.|HTML CSS, JavaScript|Remoto|1
+111|1025|Desarrollador frontend|Implementacion de servicios, pruebas y documentacion tecnica.|Python, React|Remoto|1
+112|1047|Desarrollador frontend|Implementacion de servicios, pruebas y documentacion tecnica.|Estructuras de datos, JavaScript, AWS, Python|Remoto|1
+113|1013|Especialista en ciberseguridad|Participacion en proyectos de innovacion y transformacion digital.|Analisis de datos, Machine Learning, Python, Git|Hibrido|1
+114|1035|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|HTML CSS, Scrum|Remoto|1
+115|1014|Ingeniero DevOps|Implementacion de servicios, pruebas y documentacion tecnica.|SQL, Ciberseguridad|Remoto|1
+116|1036|Desarrollador backend|Diseno, desarrollo y optimizacion de soluciones de software.|Analisis de datos, Python|Hibrido|1
+117|1015|Desarrollador backend|Desarrollo y mantenimiento de aplicaciones informaticas.|HTML CSS, C++, Java, Figma|Presencial|1
+118|1048|Desarrollador frontend|Desarrollo y mantenimiento de aplicaciones informaticas.|Java, Docker|Remoto|1
+119|1041|Ingeniero de software|Implementacion de servicios, pruebas y documentacion tecnica.|JavaScript, Node.js|Hibrido|1
+120|1005|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|Analisis de datos, SQL|Remoto|1
+121|1004|Ingeniero cloud|Implementacion de servicios, pruebas y documentacion tecnica.|Azure, React, Python, Excel|Presencial|1
+122|1022|Desarrollador frontend|Analisis de informacion y elaboracion de reportes para el negocio.|Machine Learning, SQL, Java, JavaScript|Remoto|1
+123|1036|Desarrollador backend|Analisis de informacion y elaboracion de reportes para el negocio.|AWS, Power BI|Hibrido|1
+124|1006|Asistente de soporte TI|Desarrollo y mantenimiento de aplicaciones informaticas.|AWS, Machine Learning, Docker|Remoto|1
+125|1008|Desarrollador frontend|Desarrollo y mantenimiento de aplicaciones informaticas.|Azure, AWS, Estructuras de datos|Hibrido|1
+126|1036|Cientifico de datos|Participacion en proyectos de innovacion y transformacion digital.|Ciberseguridad, Machine Learning|Remoto|1
+127|1028|Ingeniero cloud|Analisis de informacion y elaboracion de reportes para el negocio.|Azure, Power BI, Ciberseguridad|Presencial|1
+128|1048|Especialista en ciberseguridad|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Power BI, Azure, Estructuras de datos|Hibrido|1
+129|1048|Ingeniero DevOps|Analisis de informacion y elaboracion de reportes para el negocio.|AWS, Power BI|Remoto|1
+130|1050|Analista QA|Analisis de informacion y elaboracion de reportes para el negocio.|Linux, Python|Remoto|1
+131|1010|Desarrollador frontend|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Machine Learning, Scrum, React|Presencial|1
+132|1010|Especialista en redes|Analisis de informacion y elaboracion de reportes para el negocio.|JavaScript, Docker, Figma, Algoritmos|Hibrido|1
+133|1010|Disenador UX UI|Soporte de plataformas digitales y mejora de procesos tecnologicos.|AWS, Git, C++|Hibrido|1
+134|1030|Disenador UX UI|Analisis de informacion y elaboracion de reportes para el negocio.|HTML CSS, Figma, Python|Remoto|1
+135|1047|Ingeniero DevOps|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Power BI, Algoritmos, AWS, Figma|Presencial|1
+136|1005|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|Algoritmos, Linux, Python|Remoto|1
+137|1031|Ingeniero de software|Soporte de plataformas digitales y mejora de procesos tecnologicos.|React, Java, Git, Analisis de datos|Remoto|1
+138|1006|Cientifico de datos|Participacion en proyectos de innovacion y transformacion digital.|JavaScript, Azure|Hibrido|1
+139|1049|Administrador de bases de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Node.js, Linux, C++, Git|Hibrido|1
+140|1044|Cientifico de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Azure, Linux, Ciberseguridad, JavaScript|Hibrido|1
+141|1033|Analista de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Docker, Git, Ciberseguridad, Analisis de datos|Remoto|1
+142|1045|Desarrollador frontend|Desarrollo y mantenimiento de aplicaciones informaticas.|Ciberseguridad, Excel, Python|Hibrido|1
+143|1036|Asistente de soporte TI|Analisis de informacion y elaboracion de reportes para el negocio.|Power BI, Azure, Figma, Ciberseguridad|Hibrido|1
+144|1003|Ingeniero de software|Diseno, desarrollo y optimizacion de soluciones de software.|Algoritmos, Analisis de datos, SQL|Presencial|1
+145|1045|Analista de sistemas|Analisis de informacion y elaboracion de reportes para el negocio.|AWS, Analisis de datos, Ciberseguridad, Scrum|Hibrido|1
+146|1029|Administrador de bases de datos|Participacion en proyectos de innovacion y transformacion digital.|Ciberseguridad, HTML CSS|Remoto|1
+147|1028|Especialista en redes|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Java, Excel, Azure, Linux|Hibrido|1
+148|1027|Analista de sistemas|Diseno, desarrollo y optimizacion de soluciones de software.|Estructuras de datos, Node.js|Presencial|1
+149|1021|Analista de sistemas|Diseno, desarrollo y optimizacion de soluciones de software.|JavaScript, Estructuras de datos|Presencial|1
+150|1031|Ingeniero DevOps|Desarrollo y mantenimiento de aplicaciones informaticas.|Figma, Python, Analisis de datos, Machine Learning|Hibrido|1
+151|1013|Analista de sistemas|Soporte de plataformas digitales y mejora de procesos tecnologicos.|SQL, Java, React|Hibrido|1
+152|1047|Analista QA|Desarrollo y mantenimiento de aplicaciones informaticas.|Java, Machine Learning, Estructuras de datos|Presencial|1
+153|1039|Desarrollador C++ Junior|Diseno, desarrollo y optimizacion de soluciones de software.|Machine Learning, JavaScript|Remoto|1
+154|1016|Disenador UX UI|Analisis de informacion y elaboracion de reportes para el negocio.|Scrum, Docker|Presencial|1
+155|1042|Ingeniero cloud|Desarrollo y mantenimiento de aplicaciones informaticas.|HTML CSS, Scrum|Remoto|1
+156|1018|Analista de sistemas|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Node.js, Java, JavaScript, Algoritmos|Hibrido|1
+157|1046|Especialista en redes|Diseno, desarrollo y optimizacion de soluciones de software.|Scrum, Linux, Power BI|Presencial|1
+158|1050|Desarrollador backend|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Azure, Python|Hibrido|1
+159|1006|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|HTML CSS, Power BI|Hibrido|1
+160|1007|Analista de sistemas|Diseno, desarrollo y optimizacion de soluciones de software.|Azure, Java, Analisis de datos|Remoto|1
+161|1004|Analista de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Git, Python, Azure|Remoto|1
+162|1007|Especialista en ciberseguridad|Soporte de plataformas digitales y mejora de procesos tecnologicos.|AWS, Java, Git|Hibrido|1
+163|1006|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Analisis de datos, HTML CSS|Presencial|1
+164|1025|Cientifico de datos|Implementacion de servicios, pruebas y documentacion tecnica.|React, SQL, Analisis de datos, Scrum|Presencial|1
+165|1045|Cientifico de datos|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, Ciberseguridad, Power BI|Hibrido|1
+166|1028|Ingeniero DevOps|Participacion en proyectos de innovacion y transformacion digital.|HTML CSS, Node.js|Presencial|1
+167|1015|Administrador de bases de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|JavaScript, Python|Hibrido|1
+168|1018|Asistente de soporte TI|Participacion en proyectos de innovacion y transformacion digital.|Python, Azure, Java|Presencial|1
+169|1051|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|Docker, Java, Algoritmos, Python|Remoto|1
+170|1039|Analista QA|Diseno, desarrollo y optimizacion de soluciones de software.|Node.js, Python, Estructuras de datos, SQL|Remoto|1
+171|1010|Cientifico de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Figma, Algoritmos, Node.js|Remoto|1
+172|1013|Analista de sistemas|Desarrollo y mantenimiento de aplicaciones informaticas.|AWS, Linux|Hibrido|1
+173|1023|Especialista en redes|Analisis de informacion y elaboracion de reportes para el negocio.|Machine Learning, Ciberseguridad, Figma|Remoto|1
+174|1028|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Docker, Scrum, AWS|Remoto|1
+175|1044|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Machine Learning, Figma, Estructuras de datos, Java|Hibrido|1
+176|1008|Desarrollador backend|Desarrollo y mantenimiento de aplicaciones informaticas.|Estructuras de datos, Analisis de datos, Docker|Presencial|1
+177|1008|Analista de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Azure, HTML CSS|Remoto|1
+178|1036|Desarrollador backend|Implementacion de servicios, pruebas y documentacion tecnica.|Git, Java, Python, React|Hibrido|1
+179|1038|Especialista en ciberseguridad|Implementacion de servicios, pruebas y documentacion tecnica.|Node.js, Azure, Excel, Machine Learning|Remoto|1
+180|1016|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|React, Analisis de datos, SQL, Power BI|Presencial|1
+181|1016|Cientifico de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Machine Learning, Excel, Figma|Remoto|1
+182|1022|Desarrollador Java|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Analisis de datos, JavaScript, AWS, HTML CSS|Remoto|1
+183|1012|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|Git, Analisis de datos|Presencial|1
+184|1043|Desarrollador frontend|Desarrollo y mantenimiento de aplicaciones informaticas.|SQL, Excel, AWS, Linux|Remoto|1
+185|1040|Desarrollador frontend|Analisis de informacion y elaboracion de reportes para el negocio.|Algoritmos, Linux, Python|Remoto|1
+186|1046|Ingeniero DevOps|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Docker, Git, Excel|Presencial|1
+187|1008|Disenador UX UI|Diseno, desarrollo y optimizacion de soluciones de software.|Analisis de datos, Node.js|Presencial|1
+188|1042|Desarrollador C++ Junior|Diseno, desarrollo y optimizacion de soluciones de software.|Figma, Docker|Remoto|1
+189|1027|Cientifico de datos|Participacion en proyectos de innovacion y transformacion digital.|Git, Python|Hibrido|1
+190|1045|Ingeniero DevOps|Analisis de informacion y elaboracion de reportes para el negocio.|Linux, Machine Learning, Ciberseguridad|Hibrido|1
+191|1033|Cientifico de datos|Analisis de informacion y elaboracion de reportes para el negocio.|Figma, Power BI, Analisis de datos|Presencial|1
+192|1018|Desarrollador C++ Junior|Analisis de informacion y elaboracion de reportes para el negocio.|Docker, Node.js, Analisis de datos, Algoritmos|Presencial|1
+193|1010|Ingeniero de software|Soporte de plataformas digitales y mejora de procesos tecnologicos.|React, Node.js, Estructuras de datos, Scrum|Presencial|1
+194|1033|Analista de sistemas|Diseno, desarrollo y optimizacion de soluciones de software.|Git, Power BI|Hibrido|1
+195|1019|Cientifico de datos|Diseno, desarrollo y optimizacion de soluciones de software.|Estructuras de datos, Java, Ciberseguridad|Hibrido|1
+196|1049|Especialista en redes|Participacion en proyectos de innovacion y transformacion digital.|Excel, Linux|Presencial|1
+197|1048|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|Git, Ciberseguridad, AWS, C++|Hibrido|1
+198|1042|Cientifico de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|Analisis de datos, Linux, Node.js|Remoto|1
+199|1031|Analista de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Java, Docker, HTML CSS|Hibrido|1
+200|1030|Administrador de bases de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Azure, Linux, Algoritmos, Estructuras de datos|Presencial|1
+201|1004|Cientifico de datos|Implementacion de servicios, pruebas y documentacion tecnica.|React, Python|Presencial|1
+202|1029|Cientifico de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Scrum, Estructuras de datos, Power BI, C++|Remoto|1
+203|1023|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|Node.js, AWS, Algoritmos|Hibrido|1
+204|1035|Administrador de bases de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|Power BI, Figma|Remoto|1
+205|1046|Especialista en ciberseguridad|Participacion en proyectos de innovacion y transformacion digital.|Linux, Algoritmos|Hibrido|1
+206|1035|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|SQL, HTML CSS, Machine Learning, Scrum|Remoto|1
+207|1018|Especialista en ciberseguridad|Desarrollo y mantenimiento de aplicaciones informaticas.|JavaScript, Docker|Presencial|1
+208|1028|Ingeniero cloud|Desarrollo y mantenimiento de aplicaciones informaticas.|JavaScript, Ciberseguridad|Presencial|1
+209|1050|Ingeniero cloud|Analisis de informacion y elaboracion de reportes para el negocio.|Linux, Python, JavaScript|Presencial|1
+210|1042|Ingeniero de software|Diseno, desarrollo y optimizacion de soluciones de software.|Ciberseguridad, Figma, Analisis de datos|Presencial|1
+211|1018|Especialista en ciberseguridad|Implementacion de servicios, pruebas y documentacion tecnica.|Excel, Node.js, Figma, Azure|Remoto|1
+212|1051|Desarrollador frontend|Analisis de informacion y elaboracion de reportes para el negocio.|HTML CSS, Node.js, Docker, Algoritmos|Hibrido|1
+213|1051|Cientifico de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Estructuras de datos, Git|Remoto|1
+214|1002|Especialista en redes|Implementacion de servicios, pruebas y documentacion tecnica.|React, Ciberseguridad, C++, JavaScript|Remoto|1
+215|1028|Analista de datos|Analisis de informacion y elaboracion de reportes para el negocio.|HTML CSS, Estructuras de datos, Git|Hibrido|1
+216|1033|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|Linux, AWS, Azure, Estructuras de datos|Presencial|1
+217|1026|Desarrollador Java|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Algoritmos, Linux|Hibrido|1
+218|1050|Especialista en redes|Implementacion de servicios, pruebas y documentacion tecnica.|Estructuras de datos, Scrum, Figma|Presencial|1
+219|1026|Disenador UX UI|Diseno, desarrollo y optimizacion de soluciones de software.|Node.js, Algoritmos, Machine Learning, Azure|Presencial|1
+220|1046|Analista QA|Implementacion de servicios, pruebas y documentacion tecnica.|Algoritmos, Docker|Presencial|1
+221|1031|Administrador de bases de datos|Participacion en proyectos de innovacion y transformacion digital.|React, Ciberseguridad, Node.js, JavaScript|Remoto|1
+222|1016|Asistente de soporte TI|Participacion en proyectos de innovacion y transformacion digital.|Node.js, Excel, Python, React|Hibrido|1
+223|1010|Asistente de soporte TI|Desarrollo y mantenimiento de aplicaciones informaticas.|C++, Ciberseguridad, Java, Estructuras de datos|Remoto|1
+224|1034|Asistente de soporte TI|Soporte de plataformas digitales y mejora de procesos tecnologicos.|C++, Java, Docker|Hibrido|1
+225|1002|Especialista en ciberseguridad|Diseno, desarrollo y optimizacion de soluciones de software.|Algoritmos, Analisis de datos, AWS|Remoto|1
+226|1036|Ingeniero cloud|Analisis de informacion y elaboracion de reportes para el negocio.|Azure, Analisis de datos, Figma, Ciberseguridad|Hibrido|1
+227|1006|Ingeniero cloud|Participacion en proyectos de innovacion y transformacion digital.|Scrum, JavaScript|Presencial|1
+228|1041|Asistente de soporte TI|Analisis de informacion y elaboracion de reportes para el negocio.|Scrum, Node.js, Machine Learning|Remoto|1
+229|1005|Cientifico de datos|Implementacion de servicios, pruebas y documentacion tecnica.|SQL, Docker|Remoto|1
+230|1038|Administrador de bases de datos|Implementacion de servicios, pruebas y documentacion tecnica.|AWS, Ciberseguridad|Presencial|1
+231|1051|Analista de sistemas|Implementacion de servicios, pruebas y documentacion tecnica.|React, Machine Learning|Remoto|1
+232|1032|Ingeniero cloud|Implementacion de servicios, pruebas y documentacion tecnica.|Power BI, Excel, Python|Remoto|1
+233|1015|Administrador de bases de datos|Diseno, desarrollo y optimizacion de soluciones de software.|SQL, Analisis de datos, Node.js|Presencial|1
+234|1009|Analista QA|Desarrollo y mantenimiento de aplicaciones informaticas.|JavaScript, Analisis de datos, Ciberseguridad, Python|Remoto|1
+235|1024|Especialista en redes|Desarrollo y mantenimiento de aplicaciones informaticas.|Git, Azure, JavaScript, Scrum|Remoto|1
+236|1029|Asistente de soporte TI|Diseno, desarrollo y optimizacion de soluciones de software.|Docker, SQL, C++|Remoto|1
+237|1034|Cientifico de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Algoritmos, Node.js, Scrum|Hibrido|1
+238|1024|Analista de sistemas|Desarrollo y mantenimiento de aplicaciones informaticas.|C++, JavaScript, AWS, Estructuras de datos|Remoto|1
+239|1034|Analista de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Machine Learning, Algoritmos, Python|Remoto|1
+240|1048|Ingeniero de software|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Linux, Algoritmos, JavaScript|Remoto|1
+241|1015|Especialista en ciberseguridad|Implementacion de servicios, pruebas y documentacion tecnica.|Java, HTML CSS, Power BI, Scrum|Presencial|1
+242|1007|Analista de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|Java, Docker|Remoto|1
+243|1009|Ingeniero DevOps|Implementacion de servicios, pruebas y documentacion tecnica.|React, Azure, Analisis de datos, Figma|Remoto|1
+244|1006|Ingeniero cloud|Participacion en proyectos de innovacion y transformacion digital.|SQL, Analisis de datos|Hibrido|1
+245|1003|Desarrollador backend|Soporte de plataformas digitales y mejora de procesos tecnologicos.|C++, Java, Linux, HTML CSS|Remoto|1
+246|1034|Ingeniero DevOps|Soporte de plataformas digitales y mejora de procesos tecnologicos.|JavaScript, Algoritmos, Java, Estructuras de datos|Remoto|1
+247|1045|Cientifico de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|Docker, Analisis de datos|Presencial|1
+248|1012|Asistente de soporte TI|Participacion en proyectos de innovacion y transformacion digital.|Java, Docker, HTML CSS, C++|Remoto|1
+249|1005|Ingeniero cloud|Analisis de informacion y elaboracion de reportes para el negocio.|Git, Docker, Scrum|Hibrido|1
+250|1018|Administrador de bases de datos|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Machine Learning, Estructuras de datos, JavaScript, Scrum|Remoto|1
+251|1036|Cientifico de datos|Participacion en proyectos de innovacion y transformacion digital.|Analisis de datos, Algoritmos|Hibrido|1
+252|1043|Ingeniero de software|Diseno, desarrollo y optimizacion de soluciones de software.|Analisis de datos, Docker|Remoto|1
+253|1049|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|Power BI, Python|Remoto|1
+254|1041|Especialista en redes|Diseno, desarrollo y optimizacion de soluciones de software.|Machine Learning, Estructuras de datos, SQL|Hibrido|1
+255|1009|Ingeniero cloud|Participacion en proyectos de innovacion y transformacion digital.|Algoritmos, HTML CSS, Azure, React|Presencial|1
+256|1024|Asistente de soporte TI|Diseno, desarrollo y optimizacion de soluciones de software.|Estructuras de datos, Algoritmos, Linux, Node.js|Remoto|1
+257|1021|Disenador UX UI|Implementacion de servicios, pruebas y documentacion tecnica.|HTML CSS, Java, Machine Learning, AWS|Presencial|1
+258|1025|Asistente de soporte TI|Desarrollo y mantenimiento de aplicaciones informaticas.|Machine Learning, SQL, Docker, Node.js|Presencial|1
+259|1004|Desarrollador Java|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Linux, Algoritmos, HTML CSS|Hibrido|1
+260|1044|Desarrollador C++ Junior|Desarrollo y mantenimiento de aplicaciones informaticas.|Algoritmos, AWS, Machine Learning, Node.js|Hibrido|1
+261|1033|Desarrollador backend|Analisis de informacion y elaboracion de reportes para el negocio.|Algoritmos, Java|Presencial|1
+262|1032|Ingeniero cloud|Implementacion de servicios, pruebas y documentacion tecnica.|Figma, Scrum, Git, Algoritmos|Hibrido|1
+263|1040|Analista de sistemas|Implementacion de servicios, pruebas y documentacion tecnica.|Algoritmos, Java, HTML CSS, Scrum|Presencial|1
+264|1018|Analista QA|Implementacion de servicios, pruebas y documentacion tecnica.|AWS, Node.js, Power BI, React|Remoto|1
+265|1046|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|Power BI, Node.js|Remoto|1
+266|1011|Desarrollador backend|Analisis de informacion y elaboracion de reportes para el negocio.|Java, SQL, React, Docker|Presencial|1
+267|1038|Analista QA|Participacion en proyectos de innovacion y transformacion digital.|Estructuras de datos, Figma, Excel|Remoto|1
+268|1043|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Python, Java, Estructuras de datos|Presencial|1
+269|1050|Especialista en redes|Participacion en proyectos de innovacion y transformacion digital.|Docker, Git|Hibrido|1
+270|1039|Desarrollador Java|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Figma, Node.js|Hibrido|1
+271|1051|Analista de datos|Participacion en proyectos de innovacion y transformacion digital.|SQL, Excel, Power BI|Presencial|1
+272|1008|Administrador de bases de datos|Implementacion de servicios, pruebas y documentacion tecnica.|Analisis de datos, SQL|Remoto|1
+273|1042|Analista QA|Diseno, desarrollo y optimizacion de soluciones de software.|Power BI, Docker, Estructuras de datos|Presencial|1
+274|1015|Disenador UX UI|Diseno, desarrollo y optimizacion de soluciones de software.|React, Algoritmos, Docker|Presencial|1
+275|1026|Analista QA|Analisis de informacion y elaboracion de reportes para el negocio.|Docker, Azure|Hibrido|1
+276|1006|Analista de sistemas|Desarrollo y mantenimiento de aplicaciones informaticas.|Scrum, C++, Analisis de datos|Presencial|1
+277|1020|Asistente de soporte TI|Analisis de informacion y elaboracion de reportes para el negocio.|SQL, Power BI, React|Remoto|1
+278|1029|Ingeniero cloud|Participacion en proyectos de innovacion y transformacion digital.|Power BI, Figma, Linux|Hibrido|1
+279|1041|Desarrollador frontend|Diseno, desarrollo y optimizacion de soluciones de software.|Python, Node.js|Hibrido|1
+280|1031|Analista de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|Azure, SQL, JavaScript|Remoto|1
+281|1048|Desarrollador backend|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Power BI, Ciberseguridad|Hibrido|1
+282|1050|Cientifico de datos|Implementacion de servicios, pruebas y documentacion tecnica.|JavaScript, Git|Presencial|1
+283|1026|Desarrollador Java|Participacion en proyectos de innovacion y transformacion digital.|Azure, Estructuras de datos, Figma, Docker|Presencial|1
+284|1010|Cientifico de datos|Desarrollo y mantenimiento de aplicaciones informaticas.|Azure, Figma, Scrum|Hibrido|1
+285|1035|Desarrollador Java|Participacion en proyectos de innovacion y transformacion digital.|Azure, Figma|Remoto|1
+286|1004|Analista de sistemas|Desarrollo y mantenimiento de aplicaciones informaticas.|C++, Analisis de datos, Ciberseguridad|Hibrido|1
+287|1022|Cientifico de datos|Diseno, desarrollo y optimizacion de soluciones de software.|HTML CSS, Power BI, Python, Estructuras de datos|Remoto|1
+288|1019|Ingeniero de software|Diseno, desarrollo y optimizacion de soluciones de software.|Analisis de datos, Machine Learning, JavaScript|Remoto|1
+289|1046|Desarrollador Java|Analisis de informacion y elaboracion de reportes para el negocio.|C++, JavaScript|Hibrido|1
+290|1049|Analista de sistemas|Implementacion de servicios, pruebas y documentacion tecnica.|Docker, Figma, Estructuras de datos|Presencial|1
+291|1033|Desarrollador C++ Junior|Implementacion de servicios, pruebas y documentacion tecnica.|React, Excel, Figma, Machine Learning|Presencial|1
+292|1008|Especialista en ciberseguridad|Implementacion de servicios, pruebas y documentacion tecnica.|Linux, React, AWS|Remoto|1
+293|1045|Ingeniero DevOps|Diseno, desarrollo y optimizacion de soluciones de software.|Docker, Analisis de datos|Hibrido|1
+294|1038|Especialista en redes|Desarrollo y mantenimiento de aplicaciones informaticas.|C++, React|Presencial|1
+295|1043|Desarrollador frontend|Participacion en proyectos de innovacion y transformacion digital.|Linux, HTML CSS, C++|Presencial|1
+296|1013|Especialista en redes|Diseno, desarrollo y optimizacion de soluciones de software.|Python, SQL, AWS|Hibrido|1
+297|1015|Ingeniero de software|Analisis de informacion y elaboracion de reportes para el negocio.|Power BI, Figma, Node.js|Remoto|1
+298|1018|Ingeniero DevOps|Implementacion de servicios, pruebas y documentacion tecnica.|Git, SQL|Hibrido|1
+299|1031|Analista QA|Desarrollo y mantenimiento de aplicaciones informaticas.|Machine Learning, Algoritmos|Remoto|1
+300|1024|Desarrollador C++ Junior|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Python, Analisis de datos|Remoto|1
+301|1008|Desarrollador frontend|Soporte de plataformas digitales y mejora de procesos tecnologicos.|Figma, Machine Learning, Git, Docker|Hibrido|1
+302|1018|Disenador UX UI|Participacion en proyectos de innovacion y transformacion digital.|Python, Figma, React|Hibrido|1
+303|1020|Analista QA|Diseno, desarrollo y optimizacion de soluciones de software.|Node.js, SQL, AWS|Remoto|1
+304|1038|Especialista en ciberseguridad|Analisis de informacion y elaboracion de reportes para el negocio.|Java, Linux, Git, C++|Presencial|1

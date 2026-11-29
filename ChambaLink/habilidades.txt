@@ -18,3 +18,2490 @@
 1006|Git|0
 1007|Scrum|3
 1007|Excel|2
+1008|Docker|3
+1008|C++|2
+1008|AWS|2
+1008|Git|1
+1009|Excel|1
+1009|Linux|0
+1010|Azure|2
+1010|Linux|1
+1010|Java|3
+1010|Scrum|0
+1011|SQL|3
+1011|Excel|1
+1011|Analisis de datos|1
+1012|Estructuras de datos|3
+1012|Java|2
+1012|JavaScript|3
+1013|C++|3
+1013|HTML CSS|2
+1013|Figma|3
+1013|Java|2
+1013|JavaScript|0
+1014|Machine Learning|1
+1014|Figma|3
+1015|C++|3
+1015|Linux|1
+1015|Node.js|3
+1016|Git|0
+1016|Scrum|1
+1016|Java|2
+1016|Machine Learning|0
+1016|HTML CSS|3
+1017|Figma|2
+1017|Estructuras de datos|1
+1017|Linux|2
+1017|HTML CSS|0
+1017|Ciberseguridad|0
+1018|Linux|0
+1018|Figma|0
+1018|React|2
+1018|Ciberseguridad|0
+1019|Analisis de datos|2
+1019|Figma|0
+1019|SQL|0
+1019|Git|3
+1020|Estructuras de datos|0
+1020|Linux|1
+1020|Machine Learning|0
+1021|JavaScript|3
+1021|Analisis de datos|2
+1022|Scrum|2
+1022|AWS|0
+1022|Python|2
+1023|React|1
+1023|Machine Learning|3
+1024|Figma|3
+1024|Docker|2
+1024|C++|1
+1025|Ciberseguridad|2
+1025|Azure|1
+1025|Figma|1
+1025|Java|2
+1025|Estructuras de datos|2
+1026|React|3
+1026|SQL|2
+1026|Excel|1
+1026|Python|1
+1026|C++|0
+1027|HTML CSS|0
+1027|C++|0
+1027|Ciberseguridad|0
+1027|React|3
+1027|Figma|1
+1028|Excel|3
+1028|React|0
+1028|Python|1
+1028|Git|3
+1028|Docker|1
+1029|Excel|3
+1029|Figma|0
+1029|Node.js|0
+1030|React|2
+1030|Git|1
+1030|Node.js|3
+1030|Excel|0
+1031|Excel|0
+1031|Docker|1
+1031|SQL|3
+1031|HTML CSS|1
+1031|React|1
+1032|Scrum|0
+1032|Algoritmos|1
+1032|Node.js|1
+1032|Docker|3
+1033|Analisis de datos|3
+1033|Excel|1
+1033|Git|1
+1034|SQL|1
+1034|Estructuras de datos|3
+1034|Machine Learning|0
+1035|JavaScript|1
+1035|Machine Learning|1
+1036|Linux|0
+1036|SQL|0
+1036|HTML CSS|0
+1037|Figma|0
+1037|Excel|0
+1037|HTML CSS|0
+1038|Algoritmos|0
+1038|Machine Learning|3
+1038|C++|2
+1038|Docker|1
+1038|JavaScript|2
+1039|Machine Learning|0
+1039|SQL|0
+1040|Docker|3
+1040|JavaScript|3
+1040|React|3
+1040|Algoritmos|0
+1041|Azure|2
+1041|Docker|0
+1041|Estructuras de datos|2
+1041|Algoritmos|0
+1041|JavaScript|2
+1042|Docker|2
+1042|Machine Learning|3
+1043|Node.js|1
+1043|Power BI|2
+1043|AWS|3
+1043|Java|2
+1043|Scrum|2
+1044|Java|2
+1044|Analisis de datos|2
+1045|Algoritmos|0
+1045|Java|1
+1046|Java|2
+1046|AWS|0
+1046|Azure|2
+1047|Algoritmos|1
+1047|Linux|0
+1047|Python|2
+1048|Git|1
+1048|Ciberseguridad|0
+1048|Node.js|1
+1048|Docker|2
+1049|Machine Learning|3
+1049|Azure|3
+1050|React|0
+1050|Power BI|1
+1050|Scrum|3
+1050|Analisis de datos|3
+1051|Analisis de datos|3
+1051|React|3
+1051|C++|0
+1052|Algoritmos|2
+1052|Estructuras de datos|1
+1053|Estructuras de datos|0
+1053|HTML CSS|2
+1053|React|0
+1053|SQL|3
+1053|Python|1
+1054|JavaScript|3
+1054|Linux|1
+1054|AWS|1
+1054|Git|2
+1055|Azure|2
+1055|Algoritmos|0
+1055|C++|1
+1055|React|1
+1055|HTML CSS|3
+1056|Node.js|3
+1056|Algoritmos|2
+1056|Linux|0
+1056|Java|0
+1057|React|1
+1057|Power BI|1
+1057|Docker|3
+1057|Python|1
+1057|Analisis de datos|1
+1058|Power BI|0
+1058|Java|2
+1058|SQL|1
+1058|Estructuras de datos|1
+1059|Algoritmos|0
+1059|Linux|1
+1060|Excel|1
+1060|Git|3
+1060|Analisis de datos|0
+1061|C++|0
+1061|Git|0
+1062|Algoritmos|3
+1062|Node.js|1
+1062|Analisis de datos|2
+1062|Excel|1
+1062|Figma|2
+1063|Python|3
+1063|Power BI|0
+1063|Scrum|1
+1063|JavaScript|3
+1063|Figma|0
+1064|SQL|1
+1064|Git|2
+1064|HTML CSS|0
+1065|Java|1
+1065|Excel|1
+1066|Java|3
+1066|Linux|0
+1066|Algoritmos|0
+1066|Node.js|0
+1066|Machine Learning|2
+1067|Java|1
+1067|Node.js|1
+1067|React|2
+1067|Machine Learning|2
+1068|Algoritmos|2
+1068|Excel|3
+1069|Node.js|2
+1069|SQL|2
+1069|Azure|2
+1069|HTML CSS|0
+1070|Scrum|0
+1070|Machine Learning|3
+1071|Docker|1
+1071|Ciberseguridad|1
+1071|Java|3
+1071|Linux|3
+1071|AWS|3
+1072|Linux|0
+1072|Figma|0
+1073|HTML CSS|3
+1073|Scrum|3
+1073|Power BI|2
+1074|Azure|2
+1074|Estructuras de datos|2
+1074|Machine Learning|3
+1075|Machine Learning|1
+1075|Azure|2
+1075|Scrum|3
+1076|Linux|3
+1076|Node.js|2
+1076|Azure|3
+1076|Analisis de datos|1
+1076|Machine Learning|0
+1077|SQL|0
+1077|HTML CSS|3
+1077|Power BI|3
+1078|Excel|3
+1078|Scrum|1
+1078|Power BI|0
+1078|Linux|2
+1078|JavaScript|3
+1079|SQL|2
+1079|Ciberseguridad|1
+1079|Scrum|3
+1080|Estructuras de datos|3
+1080|Docker|0
+1080|HTML CSS|2
+1080|Git|3
+1081|Java|2
+1081|Excel|2
+1081|Azure|2
+1081|AWS|3
+1081|Node.js|3
+1082|Excel|3
+1082|Linux|0
+1082|Git|0
+1083|Java|0
+1083|Linux|1
+1083|HTML CSS|2
+1084|Java|0
+1084|Estructuras de datos|1
+1085|Figma|1
+1085|Linux|3
+1086|AWS|2
+1086|Linux|2
+1086|SQL|0
+1087|Machine Learning|0
+1087|Java|3
+1088|SQL|1
+1088|Power BI|1
+1088|Node.js|3
+1088|Analisis de datos|0
+1089|Analisis de datos|0
+1089|Git|2
+1090|Azure|3
+1090|Linux|1
+1090|C++|2
+1090|Excel|1
+1091|Ciberseguridad|2
+1091|HTML CSS|1
+1091|AWS|3
+1092|HTML CSS|1
+1092|React|1
+1093|Node.js|0
+1093|Git|1
+1093|Azure|2
+1094|Analisis de datos|3
+1094|SQL|0
+1094|C++|3
+1094|Machine Learning|0
+1094|JavaScript|3
+1095|Azure|0
+1095|Excel|0
+1095|JavaScript|0
+1095|Linux|3
+1096|HTML CSS|0
+1096|Estructuras de datos|0
+1096|React|2
+1096|JavaScript|3
+1096|SQL|0
+1097|Excel|1
+1097|Analisis de datos|2
+1097|C++|0
+1097|Linux|1
+1098|Azure|2
+1098|Machine Learning|3
+1098|Node.js|2
+1099|AWS|3
+1099|Power BI|2
+1100|Linux|3
+1100|Machine Learning|1
+1100|Scrum|3
+1100|Azure|2
+1100|Node.js|1
+1101|Figma|1
+1101|Machine Learning|1
+1101|Analisis de datos|0
+1101|Git|2
+1102|Node.js|1
+1102|Linux|2
+1102|Scrum|3
+1102|Estructuras de datos|1
+1103|React|3
+1103|SQL|0
+1103|Java|0
+1104|Ciberseguridad|2
+1104|Analisis de datos|3
+1104|Estructuras de datos|0
+1104|Java|1
+1105|Power BI|2
+1105|SQL|1
+1105|Python|0
+1106|Ciberseguridad|1
+1106|Machine Learning|3
+1107|Excel|2
+1107|Java|1
+1107|Figma|1
+1108|Git|1
+1108|Algoritmos|2
+1108|Java|1
+1108|Scrum|3
+1109|SQL|2
+1109|Ciberseguridad|0
+1109|C++|0
+1109|Java|0
+1109|Power BI|0
+1110|React|3
+1110|Java|2
+1110|Scrum|3
+1110|Azure|2
+1111|Power BI|1
+1111|Algoritmos|0
+1111|Analisis de datos|0
+1112|Python|3
+1112|Ciberseguridad|0
+1112|Analisis de datos|2
+1113|Excel|3
+1113|Scrum|3
+1113|Git|3
+1113|SQL|3
+1114|Estructuras de datos|2
+1114|Node.js|1
+1115|Linux|0
+1115|Node.js|3
+1115|Excel|0
+1116|Algoritmos|3
+1116|Estructuras de datos|1
+1117|Linux|1
+1117|Python|2
+1117|Ciberseguridad|0
+1117|Estructuras de datos|2
+1117|Docker|2
+1118|HTML CSS|3
+1118|Java|2
+1118|Figma|0
+1118|AWS|2
+1119|Ciberseguridad|1
+1119|HTML CSS|3
+1119|JavaScript|0
+1120|Figma|1
+1120|Node.js|0
+1120|Estructuras de datos|0
+1121|HTML CSS|3
+1121|Python|1
+1121|Estructuras de datos|3
+1121|Figma|2
+1122|Figma|3
+1122|JavaScript|3
+1122|Machine Learning|0
+1122|C++|1
+1123|Algoritmos|1
+1123|Figma|3
+1123|Estructuras de datos|1
+1123|HTML CSS|3
+1123|Azure|1
+1124|Python|2
+1124|Java|0
+1124|Linux|0
+1124|Excel|0
+1125|Azure|1
+1125|React|1
+1125|Algoritmos|3
+1125|Estructuras de datos|2
+1126|Azure|3
+1126|Machine Learning|3
+1126|Python|3
+1127|Java|0
+1127|Analisis de datos|2
+1127|Power BI|2
+1127|JavaScript|0
+1127|Git|2
+1128|Analisis de datos|0
+1128|Azure|1
+1129|Power BI|3
+1129|Docker|2
+1130|Python|1
+1130|Java|0
+1130|Scrum|0
+1130|Azure|2
+1130|React|3
+1131|Docker|3
+1131|JavaScript|2
+1131|Git|2
+1132|Algoritmos|1
+1132|Python|0
+1132|Analisis de datos|1
+1132|Machine Learning|3
+1132|Power BI|0
+1133|SQL|1
+1133|Analisis de datos|1
+1133|Algoritmos|1
+1133|Estructuras de datos|1
+1133|Python|0
+1134|Algoritmos|1
+1134|Estructuras de datos|3
+1134|Analisis de datos|3
+1134|Docker|0
+1135|Java|1
+1135|Git|3
+1135|Estructuras de datos|3
+1135|React|1
+1136|JavaScript|1
+1136|C++|3
+1137|SQL|1
+1137|Analisis de datos|0
+1137|Linux|0
+1137|Power BI|2
+1138|HTML CSS|2
+1138|Node.js|0
+1138|Java|0
+1138|Analisis de datos|3
+1138|Excel|0
+1139|JavaScript|0
+1139|HTML CSS|2
+1140|React|1
+1140|Python|2
+1140|Power BI|3
+1140|Git|0
+1141|Docker|1
+1141|Java|2
+1141|React|1
+1141|Excel|1
+1141|Linux|1
+1142|Git|1
+1142|Scrum|0
+1142|HTML CSS|2
+1142|Estructuras de datos|1
+1143|Python|1
+1143|Azure|3
+1143|C++|3
+1143|Excel|2
+1143|Ciberseguridad|1
+1144|Estructuras de datos|2
+1144|Node.js|3
+1144|Machine Learning|1
+1145|JavaScript|2
+1145|Figma|2
+1145|Linux|2
+1146|Power BI|3
+1146|Scrum|2
+1146|SQL|2
+1146|Algoritmos|1
+1147|Analisis de datos|2
+1147|Scrum|1
+1147|Python|3
+1148|Node.js|2
+1148|Machine Learning|0
+1148|Figma|0
+1148|React|2
+1149|Docker|0
+1149|JavaScript|2
+1150|Node.js|2
+1150|Excel|3
+1150|Git|3
+1150|Python|3
+1150|HTML CSS|0
+1151|Algoritmos|3
+1151|C++|2
+1151|Scrum|1
+1152|Docker|2
+1152|Power BI|1
+1152|Excel|0
+1152|Algoritmos|1
+1152|AWS|1
+1153|Git|2
+1153|Machine Learning|1
+1153|Ciberseguridad|0
+1153|Node.js|3
+1154|Linux|3
+1154|JavaScript|0
+1154|Power BI|3
+1155|React|2
+1155|Figma|3
+1156|Python|1
+1156|Azure|2
+1157|Python|1
+1157|Analisis de datos|0
+1158|Estructuras de datos|3
+1158|Azure|1
+1158|Node.js|2
+1159|Scrum|3
+1159|Excel|0
+1160|Java|1
+1160|C++|0
+1160|Power BI|2
+1160|Git|0
+1161|Docker|2
+1161|Machine Learning|3
+1161|AWS|1
+1161|Excel|3
+1162|Ciberseguridad|3
+1162|Scrum|2
+1162|Linux|1
+1162|Git|3
+1163|Excel|2
+1163|AWS|3
+1164|Estructuras de datos|2
+1164|Power BI|1
+1164|Linux|3
+1164|Figma|0
+1164|JavaScript|3
+1165|Ciberseguridad|2
+1165|Power BI|3
+1165|Excel|0
+1165|SQL|3
+1166|JavaScript|0
+1166|AWS|1
+1166|Azure|1
+1166|Algoritmos|0
+1166|Java|1
+1167|Linux|2
+1167|Scrum|0
+1168|AWS|0
+1168|JavaScript|0
+1169|Node.js|1
+1169|Linux|3
+1169|AWS|1
+1169|Power BI|1
+1169|SQL|3
+1170|Docker|2
+1170|Algoritmos|1
+1171|Power BI|2
+1171|JavaScript|2
+1171|React|3
+1172|Excel|1
+1172|Docker|1
+1172|SQL|1
+1173|AWS|0
+1173|C++|1
+1173|Linux|2
+1174|Azure|0
+1174|JavaScript|2
+1174|Machine Learning|1
+1174|Estructuras de datos|3
+1175|Docker|3
+1175|Python|3
+1176|Algoritmos|2
+1176|Machine Learning|3
+1176|Git|3
+1177|Estructuras de datos|2
+1177|Node.js|1
+1177|HTML CSS|1
+1177|Git|3
+1178|React|2
+1178|Java|1
+1178|Figma|3
+1178|Node.js|1
+1178|Linux|3
+1179|Excel|1
+1179|HTML CSS|2
+1179|C++|3
+1180|Excel|0
+1180|Scrum|0
+1180|HTML CSS|3
+1181|Machine Learning|2
+1181|HTML CSS|2
+1181|Excel|2
+1182|Estructuras de datos|1
+1182|Ciberseguridad|0
+1183|Machine Learning|0
+1183|Figma|2
+1183|Linux|3
+1183|HTML CSS|2
+1183|Docker|1
+1184|Algoritmos|1
+1184|C++|2
+1185|Java|2
+1185|AWS|1
+1185|Machine Learning|1
+1186|Ciberseguridad|0
+1186|Node.js|1
+1186|Power BI|3
+1187|Docker|2
+1187|Analisis de datos|0
+1188|Algoritmos|1
+1188|HTML CSS|0
+1188|Python|3
+1189|JavaScript|0
+1189|Linux|0
+1189|HTML CSS|2
+1190|JavaScript|3
+1190|Power BI|0
+1190|Python|1
+1190|HTML CSS|3
+1190|Git|2
+1191|Figma|1
+1191|AWS|1
+1191|C++|1
+1191|SQL|0
+1191|JavaScript|0
+1192|Java|2
+1192|Power BI|3
+1192|Git|2
+1193|Excel|0
+1193|Java|0
+1193|Scrum|1
+1194|Estructuras de datos|0
+1194|Docker|2
+1194|Figma|3
+1195|Java|3
+1195|Git|3
+1195|Excel|0
+1195|Node.js|3
+1196|Estructuras de datos|0
+1196|Git|0
+1196|Ciberseguridad|1
+1196|Python|2
+1196|React|1
+1197|Excel|3
+1197|Node.js|1
+1198|Docker|0
+1198|Estructuras de datos|2
+1198|Algoritmos|2
+1199|Estructuras de datos|2
+1199|Figma|3
+1199|Algoritmos|2
+1199|JavaScript|0
+1199|Git|3
+1200|HTML CSS|0
+1200|Scrum|0
+1200|SQL|1
+1200|Excel|2
+1201|Algoritmos|2
+1201|Git|1
+1201|Node.js|2
+1202|Ciberseguridad|0
+1202|AWS|3
+1202|Java|1
+1202|Estructuras de datos|3
+1202|Linux|2
+1203|AWS|2
+1203|Scrum|1
+1204|Java|0
+1204|Estructuras de datos|0
+1204|Docker|0
+1204|React|1
+1204|Azure|3
+1205|C++|2
+1205|Machine Learning|0
+1206|C++|3
+1206|HTML CSS|1
+1207|Figma|3
+1207|Estructuras de datos|0
+1207|Ciberseguridad|3
+1207|Git|1
+1208|Azure|0
+1208|SQL|2
+1208|Ciberseguridad|1
+1209|React|3
+1209|AWS|2
+1209|Python|0
+1209|C++|0
+1210|Power BI|1
+1210|Figma|2
+1211|Algoritmos|2
+1211|Ciberseguridad|3
+1211|Python|3
+1211|Estructuras de datos|0
+1212|Figma|2
+1212|Scrum|1
+1212|Linux|1
+1212|AWS|3
+1213|Excel|1
+1213|Machine Learning|2
+1213|React|3
+1213|Java|0
+1214|SQL|1
+1214|JavaScript|3
+1214|Linux|2
+1215|React|3
+1215|Analisis de datos|2
+1215|Excel|1
+1216|Java|0
+1216|Git|2
+1216|Analisis de datos|1
+1216|Azure|1
+1217|Scrum|1
+1217|Excel|1
+1217|Git|1
+1217|Java|1
+1217|Power BI|2
+1218|Algoritmos|0
+1218|Figma|3
+1218|Analisis de datos|0
+1219|Java|3
+1219|Git|0
+1219|Azure|3
+1219|Machine Learning|1
+1219|Analisis de datos|0
+1220|SQL|1
+1220|Python|1
+1220|Java|2
+1221|Machine Learning|0
+1221|Estructuras de datos|0
+1221|Ciberseguridad|0
+1221|Python|1
+1221|Docker|1
+1222|HTML CSS|3
+1222|Linux|3
+1222|Python|1
+1223|React|1
+1223|Machine Learning|2
+1223|Figma|2
+1224|Java|2
+1224|SQL|0
+1225|Docker|1
+1225|Machine Learning|1
+1225|Git|3
+1226|AWS|1
+1226|Excel|0
+1226|Docker|3
+1226|HTML CSS|0
+1226|C++|3
+1227|AWS|3
+1227|Analisis de datos|3
+1227|Linux|1
+1227|SQL|0
+1228|Analisis de datos|0
+1228|Estructuras de datos|2
+1228|C++|2
+1228|Git|1
+1228|Ciberseguridad|2
+1229|Azure|3
+1229|Excel|0
+1229|Linux|3
+1229|Java|2
+1230|Linux|3
+1230|Power BI|2
+1230|Node.js|1
+1230|Azure|0
+1231|React|1
+1231|Java|1
+1231|Azure|2
+1232|Node.js|2
+1232|SQL|2
+1232|Git|2
+1232|Python|0
+1232|Algoritmos|2
+1233|C++|3
+1233|Figma|2
+1233|Linux|2
+1233|Python|2
+1234|Java|0
+1234|Analisis de datos|0
+1235|Java|1
+1235|Figma|1
+1235|Docker|2
+1236|SQL|2
+1236|Excel|2
+1236|Algoritmos|0
+1237|Java|0
+1237|SQL|2
+1237|Docker|1
+1237|AWS|3
+1238|AWS|0
+1238|Linux|2
+1238|Scrum|2
+1238|Power BI|0
+1238|Git|3
+1239|Java|3
+1239|Algoritmos|2
+1240|SQL|0
+1240|Excel|3
+1240|Analisis de datos|0
+1240|Linux|2
+1240|Machine Learning|1
+1241|C++|0
+1241|Azure|2
+1242|Node.js|3
+1242|Ciberseguridad|0
+1242|Algoritmos|1
+1243|Java|3
+1243|Estructuras de datos|1
+1243|SQL|2
+1243|C++|0
+1244|SQL|0
+1244|Analisis de datos|1
+1244|Scrum|1
+1244|AWS|1
+1244|Estructuras de datos|0
+1245|Machine Learning|2
+1245|Linux|1
+1245|SQL|0
+1246|Node.js|3
+1246|Scrum|3
+1247|JavaScript|3
+1247|AWS|0
+1247|Estructuras de datos|0
+1247|C++|3
+1247|Analisis de datos|0
+1248|Git|3
+1248|Ciberseguridad|0
+1248|Java|3
+1248|Machine Learning|0
+1248|Linux|3
+1249|HTML CSS|3
+1249|JavaScript|0
+1250|React|0
+1250|HTML CSS|0
+1250|Java|1
+1250|Azure|2
+1250|Scrum|3
+1251|Docker|3
+1251|JavaScript|0
+1252|Linux|1
+1252|Analisis de datos|2
+1252|Docker|2
+1253|JavaScript|3
+1253|HTML CSS|3
+1253|Docker|0
+1253|AWS|2
+1254|Figma|0
+1254|SQL|2
+1254|C++|3
+1255|SQL|2
+1255|React|0
+1255|Python|1
+1255|C++|3
+1256|HTML CSS|3
+1256|React|2
+1257|Estructuras de datos|2
+1257|AWS|3
+1257|Azure|0
+1257|Scrum|0
+1257|C++|1
+1258|SQL|0
+1258|Node.js|0
+1258|Excel|1
+1258|Figma|1
+1259|Scrum|0
+1259|Power BI|2
+1259|HTML CSS|0
+1260|Azure|0
+1260|SQL|3
+1260|Machine Learning|3
+1260|Estructuras de datos|1
+1261|Docker|0
+1261|React|0
+1261|Machine Learning|0
+1262|HTML CSS|3
+1262|Ciberseguridad|1
+1262|Linux|2
+1263|Power BI|1
+1263|Figma|1
+1263|React|3
+1263|JavaScript|3
+1264|Algoritmos|1
+1264|Ciberseguridad|2
+1264|Excel|0
+1264|Estructuras de datos|3
+1265|SQL|2
+1265|Java|3
+1265|Estructuras de datos|2
+1266|Azure|3
+1266|Machine Learning|3
+1266|Git|2
+1266|C++|0
+1267|HTML CSS|1
+1267|Excel|3
+1267|Estructuras de datos|3
+1268|Linux|3
+1268|Azure|2
+1268|Algoritmos|0
+1269|AWS|3
+1269|Analisis de datos|0
+1269|Algoritmos|1
+1269|C++|0
+1269|Machine Learning|0
+1270|Python|2
+1270|AWS|2
+1271|C++|0
+1271|Power BI|1
+1272|C++|2
+1272|Docker|0
+1272|Java|3
+1272|Scrum|3
+1272|Machine Learning|2
+1273|Python|0
+1273|Docker|1
+1273|Excel|2
+1273|Estructuras de datos|2
+1273|C++|3
+1274|Excel|2
+1274|Analisis de datos|0
+1275|SQL|0
+1275|Figma|2
+1275|Scrum|0
+1275|Docker|1
+1275|Azure|3
+1276|Excel|3
+1276|React|0
+1276|Python|0
+1276|HTML CSS|0
+1276|Node.js|0
+1277|Docker|1
+1277|Power BI|3
+1277|JavaScript|1
+1277|Node.js|0
+1277|Python|1
+1278|Node.js|3
+1278|Machine Learning|2
+1278|HTML CSS|3
+1278|React|0
+1279|Node.js|0
+1279|Power BI|0
+1280|Linux|2
+1280|Power BI|2
+1280|Algoritmos|3
+1280|Java|3
+1281|Git|0
+1281|HTML CSS|3
+1282|React|0
+1282|Estructuras de datos|3
+1282|SQL|0
+1283|Java|3
+1283|C++|0
+1283|Linux|3
+1283|Python|1
+1284|SQL|3
+1284|HTML CSS|0
+1284|Linux|3
+1284|Analisis de datos|3
+1284|React|0
+1285|Figma|1
+1285|Linux|0
+1285|Power BI|0
+1285|C++|1
+1285|React|0
+1286|C++|3
+1286|Docker|0
+1287|Docker|3
+1287|Python|1
+1287|Azure|2
+1287|Power BI|2
+1288|C++|3
+1288|HTML CSS|1
+1288|Excel|2
+1288|React|1
+1288|Machine Learning|3
+1289|Analisis de datos|2
+1289|Ciberseguridad|1
+1289|Figma|0
+1289|C++|1
+1289|HTML CSS|1
+1290|Estructuras de datos|2
+1290|Analisis de datos|2
+1290|AWS|3
+1290|Machine Learning|3
+1291|Figma|3
+1291|Java|1
+1291|Azure|3
+1291|Excel|1
+1292|Machine Learning|3
+1292|Docker|2
+1292|Git|3
+1292|Python|3
+1293|Git|1
+1293|Estructuras de datos|3
+1293|Linux|1
+1293|Node.js|3
+1293|HTML CSS|2
+1294|Python|0
+1294|Figma|3
+1294|Azure|0
+1294|JavaScript|1
+1295|AWS|1
+1295|Git|1
+1295|Azure|2
+1295|Algoritmos|0
+1295|Excel|2
+1296|Figma|3
+1296|Git|1
+1297|Power BI|1
+1297|Java|2
+1298|Java|3
+1298|React|2
+1298|JavaScript|0
+1299|Estructuras de datos|3
+1299|Git|2
+1300|AWS|0
+1300|Algoritmos|1
+1300|Docker|2
+1300|Estructuras de datos|0
+1300|Ciberseguridad|1
+1301|Node.js|3
+1301|Figma|3
+1301|Java|2
+1301|Estructuras de datos|3
+1301|JavaScript|1
+1302|Linux|2
+1302|Java|3
+1302|Docker|1
+1302|SQL|1
+1303|Python|3
+1303|Docker|0
+1304|Excel|0
+1304|Ciberseguridad|3
+1304|HTML CSS|2
+1304|Linux|2
+1305|HTML CSS|3
+1305|Azure|2
+1305|Git|1
+1306|HTML CSS|1
+1306|Scrum|0
+1306|React|1
+1307|Excel|3
+1307|Linux|1
+1307|Figma|1
+1307|Azure|2
+1307|JavaScript|2
+1308|Git|2
+1308|HTML CSS|2
+1308|Figma|3
+1309|Git|1
+1309|C++|0
+1309|Estructuras de datos|3
+1309|Ciberseguridad|1
+1309|HTML CSS|0
+1310|Docker|3
+1310|Node.js|3
+1310|C++|2
+1311|SQL|1
+1311|Node.js|0
+1311|Analisis de datos|2
+1311|Excel|0
+1312|Power BI|1
+1312|Azure|3
+1312|Ciberseguridad|1
+1312|Scrum|0
+1313|Node.js|0
+1313|Power BI|2
+1313|Azure|2
+1313|Python|0
+1314|Azure|3
+1314|Linux|3
+1314|AWS|3
+1314|Git|2
+1314|React|3
+1315|Node.js|2
+1315|Azure|3
+1315|React|3
+1315|Docker|3
+1315|Figma|0
+1316|Docker|2
+1316|Azure|0
+1316|AWS|2
+1316|HTML CSS|1
+1317|Algoritmos|1
+1317|Machine Learning|1
+1317|React|3
+1317|Ciberseguridad|0
+1317|Python|0
+1318|Ciberseguridad|3
+1318|React|2
+1318|Node.js|3
+1319|AWS|3
+1319|HTML CSS|1
+1319|Excel|1
+1320|Figma|1
+1320|AWS|2
+1321|Ciberseguridad|2
+1321|JavaScript|2
+1322|JavaScript|0
+1322|React|1
+1322|Node.js|1
+1322|C++|0
+1323|Scrum|3
+1323|AWS|3
+1323|Docker|0
+1323|Azure|0
+1323|Git|3
+1324|Figma|2
+1324|Power BI|3
+1324|Machine Learning|2
+1324|Python|1
+1324|C++|2
+1325|Node.js|3
+1325|Git|1
+1325|Java|0
+1326|Estructuras de datos|0
+1326|Excel|2
+1326|C++|1
+1326|Git|3
+1326|Analisis de datos|0
+1327|Algoritmos|3
+1327|Java|2
+1327|Analisis de datos|2
+1328|Scrum|0
+1328|SQL|2
+1328|React|0
+1329|Analisis de datos|2
+1329|C++|1
+1329|Power BI|3
+1329|Java|3
+1329|Ciberseguridad|3
+1330|Scrum|3
+1330|Machine Learning|2
+1331|Linux|1
+1331|Java|2
+1331|Excel|2
+1332|C++|1
+1332|Docker|2
+1332|AWS|1
+1333|JavaScript|1
+1333|React|3
+1333|AWS|2
+1333|HTML CSS|2
+1333|C++|3
+1334|HTML CSS|1
+1334|Power BI|3
+1335|C++|0
+1335|Ciberseguridad|2
+1335|React|2
+1335|Estructuras de datos|0
+1336|Machine Learning|0
+1336|Git|3
+1336|Algoritmos|2
+1336|Java|1
+1336|C++|1
+1337|Docker|2
+1337|Ciberseguridad|1
+1337|Linux|3
+1337|React|1
+1338|Estructuras de datos|2
+1338|JavaScript|2
+1339|C++|2
+1339|Analisis de datos|2
+1339|JavaScript|2
+1339|Git|3
+1340|Scrum|0
+1340|C++|0
+1340|Python|2
+1340|Linux|2
+1341|Analisis de datos|3
+1341|Machine Learning|0
+1341|Azure|0
+1342|React|1
+1342|Figma|3
+1342|Java|0
+1343|Machine Learning|1
+1343|Analisis de datos|3
+1343|Estructuras de datos|3
+1344|Scrum|1
+1344|Java|0
+1345|AWS|2
+1345|Python|2
+1345|Power BI|1
+1346|Azure|2
+1346|Figma|0
+1346|HTML CSS|2
+1346|JavaScript|1
+1346|C++|0
+1347|Git|2
+1347|Linux|0
+1347|Algoritmos|3
+1347|Scrum|2
+1347|React|1
+1348|Analisis de datos|2
+1348|HTML CSS|0
+1348|C++|2
+1348|Estructuras de datos|2
+1349|C++|3
+1349|JavaScript|3
+1349|Analisis de datos|2
+1349|Linux|3
+1349|Azure|3
+1350|Java|3
+1350|React|2
+1350|AWS|0
+1350|Python|1
+1350|HTML CSS|2
+1351|Java|3
+1351|SQL|1
+1351|Excel|1
+1352|Docker|3
+1352|Power BI|0
+1352|JavaScript|2
+1352|C++|2
+1353|AWS|0
+1353|Estructuras de datos|3
+1353|Excel|3
+1353|Python|1
+1353|Linux|0
+1354|Ciberseguridad|3
+1354|Node.js|1
+1355|SQL|3
+1355|Estructuras de datos|0
+1355|Figma|3
+1355|Node.js|1
+1356|React|3
+1356|Algoritmos|3
+1357|Machine Learning|1
+1357|Git|2
+1357|HTML CSS|0
+1357|Azure|1
+1358|JavaScript|2
+1358|Excel|3
+1359|Analisis de datos|3
+1359|SQL|2
+1359|Linux|0
+1360|React|2
+1360|Azure|3
+1361|Ciberseguridad|3
+1361|Algoritmos|2
+1361|Azure|3
+1362|Node.js|1
+1362|Git|2
+1362|Scrum|2
+1362|Ciberseguridad|0
+1363|Figma|2
+1363|AWS|3
+1363|Node.js|1
+1363|Algoritmos|1
+1363|Linux|2
+1364|JavaScript|0
+1364|Ciberseguridad|2
+1364|SQL|3
+1364|Power BI|2
+1364|Estructuras de datos|2
+1365|Java|3
+1365|Machine Learning|2
+1365|HTML CSS|0
+1366|Docker|0
+1366|Figma|1
+1366|Algoritmos|2
+1366|Ciberseguridad|0
+1367|Machine Learning|0
+1367|JavaScript|1
+1368|Machine Learning|1
+1368|Java|1
+1369|Estructuras de datos|1
+1369|Git|0
+1369|SQL|0
+1369|React|3
+1369|C++|0
+1370|Power BI|1
+1370|Python|0
+1370|SQL|0
+1370|AWS|0
+1370|React|0
+1371|SQL|1
+1371|JavaScript|3
+1371|Power BI|1
+1371|Excel|3
+1372|AWS|2
+1372|Machine Learning|2
+1372|Figma|1
+1373|Scrum|1
+1373|Estructuras de datos|0
+1373|Node.js|3
+1374|Java|0
+1374|Analisis de datos|3
+1374|Azure|3
+1374|Git|0
+1374|Estructuras de datos|2
+1375|Python|0
+1375|Java|2
+1375|Algoritmos|3
+1375|HTML CSS|2
+1376|HTML CSS|0
+1376|AWS|3
+1376|Java|3
+1377|Algoritmos|0
+1377|C++|1
+1377|Docker|0
+1378|Node.js|0
+1378|Excel|1
+1378|Docker|3
+1378|Java|0
+1378|HTML CSS|1
+1379|Estructuras de datos|2
+1379|Machine Learning|3
+1379|Linux|3
+1379|Python|2
+1379|Azure|0
+1380|Java|0
+1380|Azure|1
+1381|Ciberseguridad|0
+1381|AWS|2
+1381|Analisis de datos|0
+1382|Estructuras de datos|2
+1382|React|0
+1382|Python|0
+1383|HTML CSS|1
+1383|Analisis de datos|0
+1383|Machine Learning|0
+1384|Excel|1
+1384|React|2
+1385|SQL|1
+1385|Machine Learning|3
+1385|Docker|2
+1385|Python|0
+1385|Node.js|2
+1386|Java|3
+1386|React|3
+1386|Python|1
+1386|Scrum|3
+1387|SQL|1
+1387|Power BI|0
+1388|React|3
+1388|Excel|1
+1388|Machine Learning|3
+1388|Docker|0
+1389|Node.js|2
+1389|Linux|1
+1389|Machine Learning|1
+1390|Linux|0
+1390|Scrum|3
+1391|Scrum|3
+1391|Analisis de datos|3
+1392|Estructuras de datos|1
+1392|C++|1
+1392|HTML CSS|2
+1393|C++|0
+1393|Azure|2
+1394|Node.js|0
+1394|Excel|1
+1394|Estructuras de datos|2
+1394|Python|3
+1394|HTML CSS|0
+1395|AWS|0
+1395|Power BI|1
+1396|Estructuras de datos|0
+1396|Git|0
+1396|Figma|0
+1396|AWS|3
+1397|HTML CSS|3
+1397|Linux|2
+1397|Machine Learning|3
+1397|Java|3
+1397|Python|1
+1398|Machine Learning|1
+1398|AWS|1
+1398|C++|3
+1398|Node.js|2
+1398|Git|0
+1399|Scrum|0
+1399|Node.js|1
+1399|Machine Learning|2
+1399|Azure|0
+1400|React|0
+1400|Figma|2
+1400|C++|3
+1400|Excel|2
+1401|SQL|1
+1401|Analisis de datos|2
+1402|Linux|3
+1402|Java|0
+1402|Machine Learning|0
+1402|Git|2
+1403|Analisis de datos|0
+1403|Java|0
+1404|Excel|1
+1404|AWS|3
+1405|Power BI|1
+1405|Machine Learning|1
+1405|Linux|0
+1405|Algoritmos|3
+1405|AWS|2
+1406|Git|0
+1406|Node.js|2
+1406|Java|3
+1407|Power BI|3
+1407|HTML CSS|2
+1408|Linux|2
+1408|HTML CSS|1
+1408|Machine Learning|2
+1408|JavaScript|3
+1409|Azure|2
+1409|C++|3
+1409|JavaScript|2
+1409|Algoritmos|0
+1409|Python|1
+1410|Machine Learning|0
+1410|Python|2
+1410|JavaScript|2
+1411|Node.js|0
+1411|Figma|3
+1412|Java|1
+1412|React|1
+1412|HTML CSS|2
+1412|AWS|1
+1412|Figma|1
+1413|C++|2
+1413|Python|1
+1413|Analisis de datos|2
+1413|React|3
+1413|AWS|0
+1414|Python|0
+1414|Scrum|1
+1414|Analisis de datos|3
+1414|HTML CSS|3
+1415|Git|3
+1415|Azure|3
+1415|AWS|1
+1415|SQL|2
+1415|Linux|2
+1416|Ciberseguridad|2
+1416|Machine Learning|0
+1417|Machine Learning|2
+1417|AWS|2
+1417|Java|1
+1418|AWS|2
+1418|Ciberseguridad|0
+1418|Python|3
+1418|Node.js|2
+1419|Node.js|2
+1419|Python|2
+1419|Machine Learning|1
+1420|Estructuras de datos|3
+1420|Azure|3
+1420|SQL|1
+1420|Figma|1
+1420|Docker|2
+1421|Java|3
+1421|Analisis de datos|2
+1421|Git|3
+1421|Docker|0
+1422|React|0
+1422|JavaScript|1
+1422|Machine Learning|1
+1422|Git|0
+1422|Power BI|1
+1423|JavaScript|1
+1423|Ciberseguridad|1
+1423|Excel|1
+1423|Machine Learning|2
+1424|Figma|1
+1424|Docker|3
+1424|AWS|2
+1425|Figma|1
+1425|Power BI|2
+1425|C++|0
+1425|Scrum|2
+1426|SQL|0
+1426|Algoritmos|3
+1426|HTML CSS|2
+1426|Analisis de datos|0
+1427|Docker|3
+1427|Java|3
+1427|Machine Learning|3
+1427|React|3
+1428|Estructuras de datos|3
+1428|Machine Learning|0
+1428|Figma|1
+1428|Ciberseguridad|3
+1429|Ciberseguridad|2
+1429|Docker|0
+1429|C++|3
+1429|Power BI|2
+1429|Excel|1
+1430|C++|3
+1430|Scrum|1
+1430|Linux|3
+1431|Docker|0
+1431|HTML CSS|2
+1431|SQL|1
+1431|Figma|3
+1431|Azure|3
+1432|Analisis de datos|1
+1432|Node.js|0
+1432|Estructuras de datos|2
+1433|Java|3
+1433|Power BI|3
+1434|AWS|2
+1434|Git|0
+1435|Linux|2
+1435|Node.js|0
+1435|Python|2
+1435|React|3
+1435|HTML CSS|1
+1436|JavaScript|1
+1436|Docker|0
+1436|AWS|0
+1436|Git|2
+1437|Algoritmos|3
+1437|React|0
+1437|Excel|0
+1437|HTML CSS|3
+1437|Git|1
+1438|Node.js|3
+1438|C++|1
+1438|Power BI|1
+1438|HTML CSS|1
+1438|Docker|2
+1439|Docker|1
+1439|HTML CSS|3
+1439|Azure|1
+1440|Java|0
+1440|Figma|0
+1440|Estructuras de datos|1
+1440|Git|2
+1441|Scrum|0
+1441|Analisis de datos|2
+1441|Azure|2
+1441|JavaScript|1
+1442|Excel|0
+1442|Power BI|2
+1442|Algoritmos|3
+1442|Linux|3
+1443|Scrum|3
+1443|HTML CSS|2
+1444|Analisis de datos|3
+1444|Docker|0
+1445|Ciberseguridad|0
+1445|SQL|0
+1446|Java|1
+1446|C++|2
+1447|Algoritmos|1
+1447|Figma|2
+1447|Analisis de datos|2
+1447|Python|1
+1448|Power BI|3
+1448|React|3
+1449|Analisis de datos|3
+1449|Docker|3
+1450|Linux|2
+1450|AWS|2
+1450|Azure|1
+1450|Docker|0
+1451|HTML CSS|3
+1451|Docker|2
+1451|Excel|1
+1451|Python|2
+1451|Java|1
+1452|JavaScript|2
+1452|HTML CSS|1
+1452|Estructuras de datos|1
+1453|AWS|1
+1453|Power BI|1
+1453|SQL|1
+1453|Azure|3
+1454|Linux|3
+1454|Analisis de datos|2
+1455|SQL|0
+1455|Git|3
+1455|Power BI|3
+1455|Excel|2
+1455|Azure|0
+1456|Node.js|1
+1456|Machine Learning|2
+1457|HTML CSS|2
+1457|Machine Learning|2
+1458|AWS|1
+1458|Git|0
+1458|SQL|0
+1459|React|2
+1459|Estructuras de datos|0
+1459|HTML CSS|3
+1459|Excel|1
+1460|C++|1
+1460|Power BI|0
+1460|Docker|3
+1461|React|3
+1461|Power BI|3
+1461|HTML CSS|3
+1461|Scrum|0
+1462|Power BI|0
+1462|Python|3
+1463|Linux|3
+1463|Excel|1
+1463|Power BI|2
+1463|C++|2
+1463|Machine Learning|3
+1464|Power BI|0
+1464|Estructuras de datos|3
+1464|Git|0
+1465|JavaScript|1
+1465|Ciberseguridad|0
+1465|Azure|3
+1465|SQL|3
+1466|Ciberseguridad|2
+1466|SQL|3
+1467|React|2
+1467|Algoritmos|2
+1468|Ciberseguridad|3
+1468|Analisis de datos|2
+1468|C++|3
+1468|Excel|2
+1469|Scrum|2
+1469|Power BI|1
+1469|Excel|3
+1469|Python|3
+1469|Ciberseguridad|1
+1470|Azure|2
+1470|SQL|0
+1470|C++|3
+1470|Docker|1
+1471|Ciberseguridad|1
+1471|Java|3
+1471|React|0
+1471|Docker|1
+1471|Estructuras de datos|1
+1472|Analisis de datos|0
+1472|Scrum|0
+1472|Excel|2
+1472|Machine Learning|1
+1472|Docker|3
+1473|Git|0
+1473|Ciberseguridad|3
+1473|Excel|2
+1473|Linux|0
+1474|Docker|1
+1474|JavaScript|0
+1474|Linux|0
+1474|Machine Learning|3
+1475|Machine Learning|0
+1475|Python|3
+1475|React|2
+1476|Python|1
+1476|Azure|2
+1476|Power BI|3
+1476|JavaScript|2
+1477|JavaScript|3
+1477|Ciberseguridad|1
+1477|Figma|1
+1477|HTML CSS|1
+1477|Azure|2
+1478|JavaScript|2
+1478|Node.js|1
+1479|Ciberseguridad|3
+1479|Azure|2
+1479|Git|3
+1480|AWS|1
+1480|Machine Learning|1
+1480|React|2
+1481|Git|1
+1481|Ciberseguridad|1
+1481|Analisis de datos|0
+1482|Estructuras de datos|0
+1482|Python|1
+1482|Figma|2
+1482|Algoritmos|2
+1483|JavaScript|2
+1483|HTML CSS|0
+1484|C++|0
+1484|Git|2
+1484|Linux|2
+1484|SQL|0
+1485|SQL|0
+1485|Machine Learning|1
+1485|C++|2
+1486|Machine Learning|3
+1486|Estructuras de datos|0
+1486|Power BI|2
+1486|Python|3
+1486|Azure|2
+1487|Docker|1
+1487|Node.js|0
+1487|AWS|3
+1488|HTML CSS|0
+1488|Machine Learning|0
+1488|Analisis de datos|0
+1488|Figma|0
+1488|Power BI|0
+1489|Docker|1
+1489|Node.js|0
+1489|Machine Learning|1
+1489|Git|0
+1489|Ciberseguridad|2
+1490|Figma|2
+1490|Analisis de datos|2
+1490|Git|0
+1490|HTML CSS|3
+1490|Docker|3
+1491|Linux|3
+1491|Figma|1
+1492|Power BI|0
+1492|Node.js|1
+1492|Machine Learning|3
+1492|C++|2
+1492|Git|1
+1493|Analisis de datos|3
+1493|Machine Learning|2
+1493|Figma|3
+1493|Git|0
+1493|Algoritmos|3
+1494|Algoritmos|0
+1494|Docker|0
+1494|SQL|3
+1494|JavaScript|0
+1495|Machine Learning|2
+1495|Excel|1
+1496|Azure|0
+1496|Machine Learning|3
+1496|Power BI|2
+1496|JavaScript|3
+1497|React|1
+1497|Analisis de datos|0
+1497|Algoritmos|3
+1498|Scrum|1
+1498|Linux|1
+1498|React|0
+1498|JavaScript|2
+1499|Git|0
+1499|Node.js|3
+1499|Azure|3
+1500|React|3
+1500|AWS|0
+1500|Estructuras de datos|0
+1500|Ciberseguridad|3
+1500|Linux|3
+1501|Azure|3
+1501|Git|2
+1501|JavaScript|2
+1501|SQL|2
+1501|Node.js|3
+1502|React|1
+1502|C++|2
+1502|Excel|2
+1502|Node.js|2
+1503|Azure|3
+1503|Ciberseguridad|3
+1503|Node.js|0
+1503|Java|0
+1503|HTML CSS|1
+1504|Analisis de datos|3
+1504|Machine Learning|1
+1504|AWS|2
+1504|JavaScript|1
+1505|Scrum|3
+1505|Power BI|0
+1505|Azure|1
+1505|Algoritmos|2
+1505|Figma|1
+1506|Algoritmos|0
+1506|Linux|2
+1506|Git|1
+1506|React|0
+1506|Machine Learning|0
+1507|Linux|3
+1507|Scrum|3
+1508|AWS|0
+1508|Power BI|3
+1508|Analisis de datos|0
+1508|Node.js|1
+1508|Java|0
+1509|Figma|3
+1509|Analisis de datos|0
+1510|Linux|2
+1510|HTML CSS|2
+1511|Power BI|0
+1511|JavaScript|0
+1511|Java|0
+1511|React|0
+1511|AWS|3
+1512|Excel|2
+1512|Estructuras de datos|3
+1512|HTML CSS|3
+1512|Azure|2
+1512|Analisis de datos|3
+1513|Estructuras de datos|3
+1513|Power BI|2
+1514|Ciberseguridad|2
+1514|Analisis de datos|1
+1514|C++|2
+1514|Azure|0
+1515|Scrum|3
+1515|Java|0
+1515|HTML CSS|2
+1516|Docker|3
+1516|Ciberseguridad|1
+1516|Analisis de datos|1
+1516|Node.js|1
+1517|Java|2
+1517|Estructuras de datos|0
+1517|HTML CSS|2
+1517|C++|0
+1518|Algoritmos|1
+1518|Power BI|0
+1518|Estructuras de datos|0
+1518|Python|0
+1518|Azure|0
+1519|Docker|0
+1519|Machine Learning|1
+1519|Java|1
+1519|C++|2
+1520|Algoritmos|2
+1520|Ciberseguridad|1
+1520|C++|0
+1520|Analisis de datos|0
+1521|JavaScript|2
+1521|Analisis de datos|3
+1521|Power BI|3
+1522|Azure|3
+1522|Algoritmos|0
+1522|C++|1
+1522|Excel|2
+1523|Power BI|3
+1523|Analisis de datos|1
+1523|Node.js|0
+1523|Algoritmos|1
+1524|Git|0
+1524|Power BI|1
+1524|Excel|0
+1524|Python|2
+1525|Analisis de datos|2
+1525|Ciberseguridad|2
+1525|Python|1
+1526|Docker|1
+1526|Analisis de datos|3
+1526|Azure|2
+1526|Linux|3
+1526|Scrum|2
+1527|AWS|0
+1527|SQL|3
+1527|Python|3
+1528|Docker|2
+1528|Estructuras de datos|2
+1529|C++|0
+1529|Node.js|3
+1529|SQL|2
+1529|HTML CSS|2
+1530|SQL|3
+1530|Scrum|0
+1530|Linux|0
+1530|Power BI|3
+1530|Ciberseguridad|0
+1531|Figma|3
+1531|Python|3
+1532|Algoritmos|0
+1532|JavaScript|0
+1533|Estructuras de datos|3
+1533|Figma|2
+1533|SQL|3
+1533|HTML CSS|0
+1533|C++|1
+1534|Docker|1
+1534|HTML CSS|0
+1534|C++|1
+1534|Power BI|0
+1535|Estructuras de datos|1
+1535|Analisis de datos|2
+1535|Ciberseguridad|3
+1535|Scrum|1
+1535|Python|1
+1536|C++|2
+1536|Estructuras de datos|0
+1537|Java|1
+1537|AWS|3
+1538|Estructuras de datos|3
+1538|SQL|0
+1538|C++|1
+1538|Figma|1
+1538|Azure|0
+1539|Scrum|0
+1539|Figma|2
+1540|C++|0
+1540|React|0
+1540|Docker|0
+1540|Java|2
+1540|Git|2
+1541|Python|0
+1541|Azure|0
+1541|Machine Learning|2
+1542|Azure|1
+1542|Machine Learning|1
+1542|Power BI|0
+1543|Analisis de datos|1
+1543|AWS|0
+1544|Scrum|2
+1544|C++|2
+1544|JavaScript|3
+1545|Analisis de datos|0
+1545|Estructuras de datos|0
+1545|JavaScript|3
+1546|Machine Learning|0
+1546|Java|2
+1547|Git|3
+1547|C++|1
+1547|Linux|2
+1547|Figma|3
+1548|Estructuras de datos|1
+1548|Java|3
+1549|AWS|2
+1549|Machine Learning|3
+1549|React|3
+1549|Analisis de datos|0
+1550|SQL|0
+1550|Python|3
+1551|Machine Learning|3
+1551|Figma|1
+1551|HTML CSS|1
+1552|Java|3
+1552|Docker|1
+1552|AWS|1
+1552|Azure|0
+1552|Analisis de datos|0
+1553|React|0
+1553|AWS|0
+1553|Analisis de datos|3
+1553|SQL|3
+1554|Power BI|0
+1554|React|0
+1554|Figma|0
+1554|HTML CSS|1
+1554|JavaScript|2
+1555|Estructuras de datos|2
+1555|HTML CSS|0
+1555|SQL|2
+1555|C++|3
+1556|Algoritmos|3
+1556|Excel|1
+1556|AWS|0
+1556|Java|3
+1556|Git|2
+1557|JavaScript|1
+1557|Algoritmos|1
+1558|Figma|1
+1558|HTML CSS|1
+1559|React|1
+1559|JavaScript|1
+1559|Analisis de datos|1
+1559|C++|3
+1559|Estructuras de datos|1
+1560|JavaScript|2
+1560|Node.js|1
+1560|Estructuras de datos|3
+1560|Docker|2
+1560|Analisis de datos|0
+1561|Java|2
+1561|Linux|0
+1562|C++|0
+1562|Git|0
+1562|HTML CSS|3
+1563|Python|0
+1563|React|3
+1563|HTML CSS|3
+1563|Node.js|0
+1564|Machine Learning|2
+1564|Power BI|1
+1564|Linux|0
+1564|Estructuras de datos|3
+1565|Figma|3
+1565|Git|1
+1565|Analisis de datos|0
+1565|Linux|2
+1565|Docker|1
+1566|Node.js|0
+1566|C++|1
+1567|React|2
+1567|HTML CSS|1
+1567|AWS|3
+1568|HTML CSS|1
+1568|Machine Learning|0
+1569|C++|3
+1569|Ciberseguridad|2
+1569|Analisis de datos|3
+1569|Excel|0
+1570|Algoritmos|2
+1570|Excel|0
+1571|Python|1
+1571|Excel|0
+1571|Scrum|0
+1571|Java|1
+1571|SQL|0
+1572|Excel|3
+1572|Azure|3
+1572|AWS|3
+1572|Ciberseguridad|0
+1573|Figma|2
+1573|Scrum|0
+1573|Algoritmos|0
+1573|Excel|0
+1574|Java|3
+1574|Node.js|3
+1574|C++|3
+1574|Git|1
+1575|Azure|0
+1575|Python|3
+1575|Algoritmos|0
+1575|Docker|0
+1575|Figma|1
+1576|Azure|2
+1576|Figma|3
+1577|Analisis de datos|1
+1577|C++|1
+1577|Excel|1
+1578|Ciberseguridad|0
+1578|Power BI|0
+1578|Git|0
+1579|Linux|3
+1579|Estructuras de datos|3
+1579|Power BI|1
+1580|JavaScript|3
+1580|C++|0
+1581|Git|0
+1581|Figma|2
+1581|Node.js|2
+1581|React|2
+1581|JavaScript|2
+1582|Java|1
+1582|Git|0
+1582|Ciberseguridad|3
+1583|Scrum|1
+1583|SQL|2
+1584|Figma|1
+1584|Ciberseguridad|1
+1584|HTML CSS|1
+1584|Algoritmos|3
+1585|Java|1
+1585|JavaScript|2
+1585|Scrum|0
+1585|Linux|0
+1586|Excel|2
+1586|Algoritmos|0
+1586|Docker|3
+1587|Linux|3
+1587|Figma|3
+1587|Estructuras de datos|1
+1587|Docker|0
+1587|SQL|0
+1588|C++|1
+1588|Java|1
+1588|SQL|3
+1589|Excel|3
+1589|JavaScript|3
+1589|HTML CSS|0
+1589|AWS|3
+1590|Scrum|2
+1590|Power BI|0
+1590|HTML CSS|1
+1590|Linux|3
+1591|Power BI|3
+1591|Azure|3
+1591|Estructuras de datos|1
+1591|React|2
+1592|Machine Learning|1
+1592|Linux|3
+1592|Docker|1
+1593|Node.js|1
+1593|Estructuras de datos|2
+1593|Git|3
+1593|Excel|1
+1593|Java|3
+1594|Azure|2
+1594|Analisis de datos|1
+1594|Ciberseguridad|0
+1594|Figma|0
+1594|Estructuras de datos|0
+1595|Machine Learning|3
+1595|React|3
+1595|Azure|1
+1596|Algoritmos|0
+1596|Machine Learning|2
+1596|AWS|0
+1596|Analisis de datos|1
+1597|Node.js|1
+1597|Algoritmos|2
+1597|Scrum|3
+1598|SQL|1
+1598|Ciberseguridad|3
+1598|Git|3
+1599|C++|0
+1599|Algoritmos|1
+1600|AWS|2
+1600|Analisis de datos|2
+1600|Python|3
+1600|Power BI|3
+1600|Figma|1
+1601|React|0
+1601|HTML CSS|1
+1601|AWS|3
+1601|C++|1
+1602|Docker|1
+1602|Linux|1
+1602|Python|3
+1603|Python|0
+1603|Excel|1
+1603|Azure|2
+1603|Algoritmos|3
+1603|React|3
+1604|Python|3
+1604|Scrum|0
+1604|Machine Learning|0
+1605|AWS|1
+1605|React|2
+1606|Estructuras de datos|0
+1606|Java|2
+1607|SQL|0
+1607|HTML CSS|0
+1608|Linux|1
+1608|Ciberseguridad|1
+1608|Scrum|3
+1608|AWS|2
+1608|Node.js|3
+1609|Node.js|1
+1609|Estructuras de datos|1
+1610|AWS|0
+1610|Analisis de datos|1
+1610|Algoritmos|2
+1610|Linux|3
+1610|Git|2
+1611|Algoritmos|0
+1611|AWS|2
+1611|HTML CSS|1
+1611|Java|1
+1612|C++|2
+1612|SQL|0
+1613|Estructuras de datos|0
+1613|Node.js|0
+1613|Ciberseguridad|1
+1614|Analisis de datos|3
+1614|Azure|2
+1614|Docker|1
+1614|Java|0
+1615|Estructuras de datos|0
+1615|Python|3
+1615|HTML CSS|2
+1615|Analisis de datos|3
+1616|Algoritmos|3
+1616|Node.js|1
+1617|C++|0
+1617|Machine Learning|2
+1617|Azure|0
+1617|Ciberseguridad|1
+1617|Linux|0
+1618|Power BI|0
+1618|Node.js|0
+1618|SQL|3
+1618|Algoritmos|2
+1618|C++|1
+1619|Linux|3
+1619|Git|3
+1619|Ciberseguridad|0
+1619|Figma|1
+1619|Estructuras de datos|2
+1620|Git|0
+1620|Node.js|2
+1620|Machine Learning|2
+1620|Algoritmos|0
+1621|Java|3
+1621|Ciberseguridad|3
+1621|Node.js|3
+1621|React|2
+1622|Python|0
+1622|SQL|2
+1622|HTML CSS|1
+1622|Analisis de datos|1
+1623|Python|3
+1623|Linux|1
+1623|Git|2
+1623|Machine Learning|2
+1623|C++|2
+1624|Git|1
+1624|Linux|0
+1624|Analisis de datos|1
+1625|Algoritmos|2
+1625|Analisis de datos|0
+1625|Git|1
+1625|Machine Learning|2
+1625|Excel|1
+1626|Algoritmos|3
+1626|Linux|0
+1626|AWS|1
+1626|Ciberseguridad|0
+1627|React|0
+1627|SQL|0
+1627|Algoritmos|0
+1628|JavaScript|3
+1628|Excel|3
+1629|Python|0
+1629|React|0
+1629|Ciberseguridad|3
+1629|C++|2
+1629|Estructuras de datos|0
+1630|Figma|3
+1630|Git|1
+1630|React|2
+1631|Git|2
+1631|Python|3
+1631|Machine Learning|3
+1632|Machine Learning|3
+1632|Java|1
+1632|C++|1
+1632|Figma|0
+1633|C++|3
+1633|Analisis de datos|3
+1634|Estructuras de datos|0
+1634|SQL|2
+1634|JavaScript|3
+1635|Figma|2
+1635|Linux|1
+1635|Git|1
+1635|Node.js|3
+1636|Ciberseguridad|0
+1636|Power BI|3
+1636|Linux|0
+1636|Estructuras de datos|3
+1637|Scrum|0
+1637|Estructuras de datos|0
+1637|Python|0
+1637|Machine Learning|2
+1638|Machine Learning|2
+1638|Excel|2
+1638|Ciberseguridad|2
+1638|C++|0
+1639|SQL|2
+1639|React|3
+1639|Machine Learning|2
+1640|Figma|3
+1640|Algoritmos|0
+1640|Java|1
+1640|Power BI|1
+1641|Analisis de datos|2
+1641|Python|0
+1641|Ciberseguridad|1
+1642|Node.js|1
+1642|Figma|2
+1642|Power BI|3
+1643|Power BI|1
+1643|Java|3
+1643|HTML CSS|3
+1643|SQL|2
+1644|Machine Learning|1
+1644|React|1
+1645|HTML CSS|3
+1645|Analisis de datos|3
+1645|Docker|2
+1645|Machine Learning|2
+1646|Machine Learning|1
+1646|SQL|2
+1646|HTML CSS|2
+1646|AWS|2
+1646|Excel|2
+1647|SQL|3
+1647|Docker|0
+1648|Python|0
+1648|HTML CSS|0
+1648|Ciberseguridad|1
+1648|C++|1
+1648|Docker|3
+1649|Docker|1
+1649|Estructuras de datos|2
+1649|Algoritmos|0
+1650|Figma|3
+1650|Algoritmos|1
+1650|Analisis de datos|3
+1650|Git|1
+1651|Algoritmos|3
+1651|Python|3
+1651|Analisis de datos|3
+1651|Linux|0
+1652|Scrum|3
+1652|SQL|2
+1652|Ciberseguridad|1
+1652|JavaScript|1
+1652|Estructuras de datos|2
+1653|Algoritmos|3
+1653|Machine Learning|3
+1654|Machine Learning|1
+1654|JavaScript|1
+1654|Algoritmos|1
+1654|SQL|1
+1654|Python|2
+1655|Figma|3
+1655|C++|2
+1655|Excel|0
+1656|Machine Learning|0
+1656|Docker|3
+1657|Docker|0
+1657|Analisis de datos|0
+1657|React|1
+1657|Node.js|3
+1657|JavaScript|2
+1658|Scrum|3
+1658|React|2
+1658|Git|1
+1658|Node.js|0
+1659|Analisis de datos|2
+1659|Linux|0
+1660|React|1
+1660|HTML CSS|0
+1661|SQL|2
+1661|Azure|0
+1661|AWS|3
+1662|Figma|2
+1662|SQL|0
+1663|Power BI|1
+1663|Python|3
+1664|Node.js|0
+1664|Ciberseguridad|1
+1664|HTML CSS|3
+1664|Java|2
+1665|Docker|0
+1665|Node.js|0
+1665|React|3
+1665|Git|3
+1666|Python|1
+1666|Azure|0
+1666|React|2
+1666|Analisis de datos|2
+1667|Azure|0
+1667|Java|2
+1667|Analisis de datos|2
+1667|Algoritmos|1
+1668|AWS|2
+1668|C++|3
+1669|HTML CSS|1
+1669|React|3
+1670|React|1
+1670|Estructuras de datos|0
+1670|SQL|2
+1671|HTML CSS|1
+1671|Azure|0
+1671|Analisis de datos|2
+1672|JavaScript|2
+1672|Python|0
+1672|Ciberseguridad|3
+1673|Excel|0
+1673|React|1
+1674|Ciberseguridad|1
+1674|Figma|1
+1674|Node.js|0
+1674|Docker|1
+1675|Estructuras de datos|0
+1675|Python|3
+1675|Algoritmos|1
+1675|Excel|2
+1676|Figma|0
+1676|Python|1
+1676|SQL|0
+1676|AWS|2
+1677|Algoritmos|0
+1677|Python|1
+1677|Ciberseguridad|3
+1677|Azure|0
+1678|React|3
+1678|Git|3
+1678|Node.js|3
+1678|Power BI|3
+1678|Algoritmos|0
+1679|AWS|0
+1679|Docker|0
+1679|Machine Learning|3
+1679|HTML CSS|1
+1679|Figma|2
+1680|Node.js|2
+1680|Excel|1
+1680|Ciberseguridad|0
+1680|Estructuras de datos|1
+1680|Analisis de datos|3
+1681|Power BI|3
+1681|JavaScript|0
+1681|Java|0
+1682|Analisis de datos|1
+1682|Estructuras de datos|2
+1682|Python|1
+1682|Power BI|2
+1683|SQL|1
+1683|Git|2
+1684|Node.js|3
+1684|SQL|2
+1684|AWS|0
+1684|Estructuras de datos|0
+1685|Git|2
+1685|C++|1
+1685|Java|0
+1685|HTML CSS|2
+1685|Power BI|3
+1686|Git|0
+1686|HTML CSS|2
+1686|Analisis de datos|3
+1686|JavaScript|3
+1687|Excel|0
+1687|Linux|2
+1687|Azure|3
+1688|Ciberseguridad|3
+1688|SQL|2
+1688|Machine Learning|3
+1688|Azure|0
+1688|Figma|0
+1689|SQL|1
+1689|Ciberseguridad|0
+1689|Linux|0
+1689|Machine Learning|2
+1690|JavaScript|2
+1690|Machine Learning|3
+1690|Git|3
+1691|AWS|3
+1691|HTML CSS|2
+1691|Machine Learning|2
+1691|Azure|0
+1692|Docker|2
+1692|Node.js|2
+1692|Power BI|0
+1692|C++|1
+1693|Estructuras de datos|2
+1693|Algoritmos|2
+1693|Node.js|2
+1693|Analisis de datos|1
+1694|C++|2
+1694|Node.js|0
+1694|Java|3
+1694|Python|3
+1694|Git|3
+1695|Excel|1
+1695|Analisis de datos|1
+1695|Machine Learning|3
+1695|HTML CSS|2
+1696|Machine Learning|2
+1696|Estructuras de datos|1
+1697|Scrum|1
+1697|SQL|1
+1697|Ciberseguridad|3
+1697|Java|0
+1698|Python|1
+1698|Java|1
+1698|Excel|1
+1699|C++|0
+1699|Estructuras de datos|1
+1699|Power BI|2
+1699|HTML CSS|3
+1699|AWS|2
+1700|Analisis de datos|1
+1700|Java|0
+1700|SQL|1
+1700|Scrum|0
+1700|Python|0
+1701|SQL|3
+1701|Estructuras de datos|1
+1701|HTML CSS|1
+1701|Machine Learning|1
+1701|React|1
+1702|React|0
+1702|JavaScript|3
+1703|Docker|1
+1703|Git|0
+1703|C++|3
+1704|Java|1
+1704|JavaScript|2
+1705|Git|1
+1705|Machine Learning|0
+1706|Figma|3
+1706|Git|2
+1706|React|3
+1707|Docker|2
+1707|Python|3

@@ -170,15 +170,6 @@ void separadorConOrden(string ordenamiento) {
     ubicar(55, 12); escribirColor(" " + ordenamiento + " ", TEXTO_GRIS);
 }
 
-// Pantalla provisional mientras una seccion no esta programada.
-// Espera ESC para volver al menu.
-void mostrarSeccionPendiente(string titulo) {
-    limpiarZonaContenido();
-    ubicarTitulo(); cout << titulo << COLOR_NORMAL;
-    ubicar(55, 13); cout << "Seccion en construccion";
-    while (leerTecla() != TECLA_ESC) {}
-}
-
 // Error en rojo dentro de la zona de contenido.
 // Devuelve true con ENTER (intentar de nuevo) y false con ESC (cancelar).
 bool mostrarErrorZona(string mensaje) {
@@ -802,8 +793,12 @@ string textoKm(int metros) {
     return std::to_string(decimas / 10) + "." + std::to_string(decimas % 10) + " km";
 }
 
+// Por debajo de este porcentaje se avisa que la compatibilidad es baja.
+const int COMPATIBILIDAD_MINIMA = 50;
+
 // Detalle de una oferta para el usuario. Si la vacante esta activa y todavia
-// no postulo, ENTER permite confirmar la postulacion.
+// no postulo, ENTER permite confirmar la postulacion. Si la compatibilidad es
+// baja se avisa, pero se puede postular de todas formas.
 void detalleEmpleoUsuario(RedProfesional& red, int idSesion, int idVacante) {
     while (true) {
         const Vacante* vacante = red.obtenerVacante(idVacante);
@@ -818,6 +813,7 @@ void detalleEmpleoUsuario(RedProfesional& red, int idSesion, int idVacante) {
         ubicar(55, 13); cout << "Empresa: " << recortar(red.nombreEmpresa(vacante->getIdEmpresa()), 54);
         ubicar(55, 14); cout << "Modalidad: " << valorOVacio(vacante->getModalidad());
         ubicar(55, 15); cout << "Compatibilidad: " << compatibilidad << "%";
+        if (compatibilidad < COMPATIBILIDAD_MINIMA) cout << TEXTO_AMBAR << "  (baja)" << COLOR_NORMAL;
         ubicar(55, 16); cout << "Vacante: " << (vacante->estaActiva() ? "Activa" : "Cerrada");
 
         int metros;
@@ -862,7 +858,15 @@ void detalleEmpleoUsuario(RedProfesional& red, int idSesion, int idVacante) {
         ubicar(55, 14); cout << "CONFIRMAR POSTULACION";
         ubicar(55, 16); cout << recortar(vacante->getTitulo(), 60);
         ubicar(55, 17); cout << recortar(red.nombreEmpresa(vacante->getIdEmpresa()), 60);
-        ubicar(55, 20); cout << "ENTER: confirmar     ESC: cancelar";
+        if (compatibilidad < COMPATIBILIDAD_MINIMA) {
+            ubicar(55, 19); cout << TEXTO_AMBAR << "Tu compatibilidad con esta vacante es de " << compatibilidad << "%" << COLOR_NORMAL;
+            ubicar(55, 20); cout << recortar("Te falta: " + red.requisitosFaltantes(idSesion, idVacante), 63);
+            ubicar(55, 21); cout << "Puedes postular, pero la empresa podria no aceptarte.";
+            ubicar(55, 23); cout << "ENTER: postular de todas formas     ESC: cancelar";
+        }
+        else {
+            ubicar(55, 20); cout << "ENTER: confirmar     ESC: cancelar";
+        }
 
         int confirmar = leerTecla();
         if (confirmar == TECLA_ESC) continue;
@@ -2099,13 +2103,11 @@ void seccionDirectorioEmpresas(RedProfesional& red) {
             ubicar(55, 25); cout << TEXTO_GRIS << "ESC: volver" << COLOR_NORMAL;
         }
         else {
-            int idsPagina[porPagina] = { 0 };
             int i = 0;
             for (IndiceEmpresa& empresa : empresas) {
                 if (i >= pagina * porPagina && i < pagina * porPagina + porPagina) {
                     int posicion = i - pagina * porPagina;
                     int y = 14 + posicion;
-                    idsPagina[posicion] = empresa.getId();
                     ubicar(58, y); cout << recortar(empresa.getNombre(), 48);
                     ubicar(108, y); cout << "ID " << empresa.getId();
                 }
@@ -2248,6 +2250,25 @@ void menuIndividuo(RedProfesional& red, int idSesion) {
 
 // ======================= Empresa =======================
 
+// Postulantes que esperan en las vacantes activas de la empresa.
+// En conPendientes deja cuantas vacantes tienen al menos uno.
+int contarPorRevisar(RedProfesional& red, int idEmpresa, int& conPendientes) {
+    int total = 0;
+    conPendientes = 0;
+    red.paraCadaVacanteDe(idEmpresa, [&total, &conPendientes](const Vacante& v) {
+        if (!v.estaActiva() || v.cantidadPorRevisar() == 0) return;
+        total += (int)v.cantidadPorRevisar();
+        conPendientes++;
+        });
+    return total;
+}
+
+int contarContrataciones(RedProfesional& red, int idEmpresa) {
+    int total = 0;
+    red.paraCadaContratacion(idEmpresa, [&total](const Postulacion&) { total++; });
+    return total;
+}
+
 void dibujarEncabezadoEmpresa(RedProfesional& red, int idSesion) {
     const Empresa* empresa = red.obtenerEmpresa(idSesion);
     if (empresa == nullptr) return;
@@ -2262,6 +2283,11 @@ void dibujarEncabezadoEmpresa(RedProfesional& red, int idSesion) {
     ubicar(81, 2); escribirColor(recortar(detalle, 36), TEXTO_GRIS);
     ubicar(81, 3); escribirColor("ID " + std::to_string(empresa->getId()), TEXTO_LINEA);
 
+    // Contadores como los del individuo: terracota si hay algo y marron si es 0.
+    int conPendientes = 0;
+    ubicar(72, 5); cout << chip(contarPorRevisar(red, idSesion, conPendientes)); escribirColor(" por revisar", TEXTO_GRIS);
+    ubicar(98, 5); cout << chip(contarContrataciones(red, idSesion)); escribirColor(" contrataciones", TEXTO_GRIS);
+
     cout << TEXTO_LINEA << LINEAS_ON;
     ubicar(1, 8); cout << string(118, 'q');
     cout << LINEAS_OFF << COLOR_NORMAL;
@@ -2275,16 +2301,77 @@ void esperarEnter() {
     }
 }
 
-// Barra de compatibilidad: [######----] 60%
-string barraCompatibilidad(int porcentaje) {
-    int llenos = porcentaje / 10;
-    return "[" + string(llenos, '#') + string(10 - llenos, '-') + "] " + std::to_string(porcentaje) + "%";
+// Opciones en una sola fila con la elegida resaltada (modalidad, nivel).
+// Las flechas izquierda y derecha cambian, ENTER acepta y ESC cancela.
+bool elegirOpcionEn(int x, int y, string opciones[], int cantidad, int& elegida) {
+    while (true) {
+        ubicar(x, y);
+        for (int i = 0; i < cantidad; i++) {
+            if (i == elegida) cout << COLOR_ARENA << TEXTO_OSCURO;
+            else cout << TEXTO_GRIS;
+            cout << " " << opciones[i] << " " << COLOR_NORMAL << " ";
+        }
+        int tecla = leerTecla();
+        if (tecla == TECLA_ENTER) return true;
+        if (tecla == TECLA_ESC) return false;
+        if (tecla == TECLA_IZQUIERDA && elegida > 0) elegida--;
+        else if (tecla == TECLA_DERECHA && elegida < cantidad - 1) elegida++;
+    }
+}
+
+// ---------- Panel de inicio ----------
+
+// Resumen que la empresa ve al entrar, en la zona de contenido.
+// Las vacantes con postulantes esperando salen en el orden del AVL (por titulo).
+void dibujarPanelEmpresa(RedProfesional& red, int idSesion) {
+    const Empresa* empresa = red.obtenerEmpresa(idSesion);
+    if (empresa == nullptr) return;
+
+    int activas = 0;
+    red.paraCadaVacanteDe(idSesion, [&activas](const Vacante& v) {
+        if (v.estaActiva()) activas++;
+        });
+    int conPendientes = 0;
+    int porRevisar = contarPorRevisar(red, idSesion, conPendientes);
+
+    limpiarZonaContenido();
+    ubicarTitulo(); cout << "PANEL DE " << recortar(empresa->getNombre(), 50);
+    separador();
+    ubicar(55, 14); cout << "Postulantes por revisar";
+    ubicar(82, 14); escribirColor(std::to_string(porRevisar), porRevisar > 0 ? TEXTO_TERRACOTA : TEXTO_GRIS);
+    if (porRevisar > 0) escribirColor("   en " + std::to_string(conPendientes) + " vacante(s)", TEXTO_GRIS);
+    ubicar(55, 15); cout << "Vacantes activas";  ubicar(82, 15); cout << activas;
+    ubicar(55, 16); cout << "Contrataciones";    ubicar(82, 16); cout << contarContrataciones(red, idSesion);
+
+    if (porRevisar == 0) {
+        ubicar(55, 19); escribirColor("Todo al dia: no hay postulantes esperando.", TEXTO_VERDE);
+        return;
+    }
+
+    ubicar(55, 18); escribirColor("Esperando revision:", TEXTO_GRIS);
+    Lista<Vacante> mias = red.vacantesOrdenadasDe(idSesion);
+    int fila = 19;
+    int restantes = 0;
+    for (Vacante& v : mias) {
+        if (!v.estaActiva() || v.cantidadPorRevisar() == 0) continue;
+        if (fila > 22) { restantes++; continue; }
+        ubicar(57, fila); cout << recortar(v.getTitulo(), 38);
+        ubicar(98, fila); escribirColor(std::to_string(v.cantidadPorRevisar()) + " por revisar", TEXTO_AMBAR);
+        fila++;
+    }
+    if (restantes > 0) {
+        ubicar(57, fila); escribirColor("y " + std::to_string(restantes) + " vacante(s) mas", TEXTO_GRIS);
+    }
+    ubicar(55, 25); escribirColor("Entra a Revisar postulantes para atenderlos en orden", TEXTO_GRIS);
 }
 
 // ---------- Publicar vacante ----------
 
+// La modalidad se elige con flechas para que todas las vacantes usen los mismos valores.
 void formularioVacante(RedProfesional& red, int idSesion) {
-    string titulo, modalidad, descripcion1, descripcion2, requisitos;
+    string modalidades[3] = { "Presencial", "Hibrido", "Remoto" };
+    string titulo, descripcion1, descripcion2, requisitos;
+    int modalidad = 0;
     while (true) {
         limpiarZonaContenido();
         ubicarTitulo(); cout << "PUBLICAR VACANTE";
@@ -2296,7 +2383,9 @@ void formularioVacante(RedProfesional& red, int idSesion) {
         ubicar(55, 21); cout << "(separados por comas, ej: C++, SQL, Git)";
 
         if (!leerCampoEn(69, 13, 40, titulo)) return;
-        if (!leerCampoEn(69, 15, 20, modalidad)) return;
+        ubicar(69, 16); escribirColor("<- -> para cambiar, ENTER para seguir", TEXTO_GRIS);
+        if (!elegirOpcionEn(69, 15, modalidades, 3, modalidad)) return;
+        ubicar(69, 16); cout << string(40, ' ');
         if (!leerCampoEn(69, 17, 48, descripcion1)) return;
         if (!leerCampoEn(69, 18, 48, descripcion2)) return;
         if (!leerCampoEn(69, 20, 48, requisitos)) return;
@@ -2304,9 +2393,12 @@ void formularioVacante(RedProfesional& red, int idSesion) {
         string descripcion = descripcion1;
         if (descripcion2 != "") descripcion = descripcion + " " + descripcion2;
 
-        if (red.publicarVacante(idSesion, titulo, descripcion, requisitos, modalidad) != -1) {
+        if (!confirmarZona(22, "Publicar esta vacante?")) return;
+        if (red.publicarVacante(idSesion, titulo, descripcion, requisitos, modalidades[modalidad]) != -1) {
             GestorArchivos::guardarTodo(red);
-            ubicar(55, 23); cout << "Vacante publicada. Presione ENTER para continuar";
+            borrarZona(55, 22, 64, 2);
+            ubicar(55, 22); escribirColor("Vacante publicada: ya aparece en Empleos para los usuarios.", TEXTO_VERDE);
+            ubicar(55, 23); cout << "ENTER: continuar";
             esperarEnter();
             return;
         }
@@ -2316,51 +2408,175 @@ void formularioVacante(RedProfesional& red, int idSesion) {
 
 // ---------- Revisar postulantes (cola de la vacante) ----------
 
-// Muestra al primero de la cola SIN sacarlo y la empresa decide:
-// Aceptar / Rechazar lo sacan de la cola; Revisar despues lo pasa al final (rotar).
+// Muestra al primero de la cola SIN sacarlo y la empresa decide con flechas o con una tecla:
+//   A aceptar y R rechazar lo sacan de la cola (piden confirmacion y avisan al postulante),
+//   D revisar despues lo pasa al final (rotar) y P abre su perfil.
+// Tambien muestra quienes siguen, recorriendo la cola sin sacar a nadie.
 void revisarPostulantes(RedProfesional& red, int idSesion, int idVacante) {
+    string acciones[4] = { "Aceptar", "Rechazar", "Revisar despues", "Ver perfil completo" };
+    string letras[4] = { "A", "R", "D", "P" };
     int opcion = 0;
     while (true) {
         const Vacante* vacante = red.obtenerVacante(idVacante);
+        if (vacante == nullptr) return;
         const Postulacion* postulacion = red.verSiguientePostulacion(idSesion, idVacante);
 
         limpiarZonaContenido();
-        if (vacante == nullptr) return;
-        ubicarTitulo(); cout << recortar(vacante->getTitulo(), 40) << " - Por revisar: " << vacante->cantidadPorRevisar();
-        separador();
+        ubicarTitulo(); cout << recortar(vacante->getTitulo(), 40) << " - En cola: " << vacante->cantidadPorRevisar();
+        separadorConOrden("Cola: orden de llegada");
 
         if (postulacion == nullptr) {
-            ubicar(55, 14); cout << "No hay postulantes por revisar";
-            while (leerTecla() != TECLA_ESC) {}
+            int aceptados = 0, rechazados = 0;
+            red.paraCadaPostulacionAVacante(idVacante, [&aceptados, &rechazados](const Postulacion& p) {
+                if (p.getEstado() == EstadoPostulacion::Aceptada) aceptados++;
+                else if (p.getEstado() == EstadoPostulacion::Rechazada) rechazados++;
+                });
+            ubicar(55, 14); escribirColor("No quedan postulantes por revisar en esta vacante.", TEXTO_VERDE);
+            ubicar(55, 16); cout << "Aceptados: " << aceptados << "     Rechazados: " << rechazados;
+            ubicar(55, 25); escribirColor("ENTER: volver", TEXTO_GRIS);
+            esperarEnter();
             return;
         }
 
         int idUsuario = postulacion->getIdUsuario();
         const Usuario* usuario = red.buscarUsuario(idUsuario);
         if (usuario == nullptr) return;
+        string nombre = usuario->getNombreCompleto();
+        int compatibilidad = red.calcularCompatibilidad(idUsuario, idVacante);
+        string faltantes = red.requisitosFaltantes(idUsuario, idVacante);
 
-        ubicar(55, 14); cout << usuario->getNombreCompleto();
-        ubicar(96, 14); cout << "Postulo: " << postulacion->getFecha();
-        ubicar(55, 15); cout << recortar(valorOVacio(usuario->getTitular()) + " - " + valorOVacio(usuario->getUbicacion()), 64);
-        ubicar(55, 16); cout << "Habilidades: " << recortar(valorOVacio(textoHabilidades(red, idUsuario)), 51);
-        ubicar(55, 17); cout << "Compatibilidad: " << barraCompatibilidad(red.calcularCompatibilidad(idUsuario, idVacante));
+        ubicar(55, 14); escribirColor(recortar(nombre, 38), TEXTO_ARENA);
+        ubicar(96, 14); escribirColor("Postulo: " + postulacion->getFecha(), TEXTO_GRIS);
+        ubicar(55, 15); cout << recortar(valorOVacio(usuario->getTitular()) + " - " + valorOVacio(usuario->getUbicacion()), 63);
+        ubicar(55, 16); cout << "Habilidades:    " << recortar(valorOVacio(textoHabilidades(red, idUsuario)), 47);
+        ubicar(55, 17); cout << "Compatibilidad: " << barraPintada(compatibilidad);
+        if (compatibilidad < COMPATIBILIDAD_MINIMA) cout << TEXTO_AMBAR << "  (baja)" << COLOR_NORMAL;
+        ubicar(55, 18);
+        if (faltantes == "") escribirColor("Cumple todos los requisitos de la vacante", TEXTO_VERDE);
+        else { cout << "Le falta:       "; escribirColor(recortar(faltantes, 47), TEXTO_AMBAR); }
 
-        ubicar(58, 19); cout << "Aceptar";
-        ubicar(58, 20); cout << "Rechazar";
-        ubicar(58, 21); cout << "Revisar despues";
-        ubicar(55, 19 + opcion); cout << flechaSeleccion();
+        // Los que siguen despues del primero.
+        string siguientes = "";
+        int posicion = 0;
+        vacante->paraCadaPostulacionPorRevisar([&red, &siguientes, &posicion](const int& idPostulacion) {
+            posicion++;
+            if (posicion == 1) return;
+            const Postulacion* p = red.obtenerPostulacion(idPostulacion);
+            if (p == nullptr) return;
+            if (siguientes != "") siguientes += ", ";
+            siguientes += red.nombreDe(p->getIdUsuario());
+            });
+        ubicar(55, 19); escribirColor("Siguen: " + recortar(siguientes == "" ? "nadie mas" : siguientes, 55), TEXTO_GRIS);
+
+        // Cada accion se elige con flechas y ENTER, o directo con su letra.
+        for (int i = 0; i < 4; i++) {
+            ubicar(58, 21 + i); cout << acciones[i];
+            ubicar(80, 21 + i); escribirColor("(" + letras[i] + ")", TEXTO_GRIS);
+        }
+        ubicar(55, 21 + opcion); cout << flechaSeleccion();
+
+        int tecla = leerTecla();
+        int accion = -1;
+        if (tecla == TECLA_ESC) return;
+        else if (tecla == TECLA_ARRIBA && opcion > 0) opcion--;
+        else if (tecla == TECLA_ABAJO && opcion < 3) opcion++;
+        else if (tecla == TECLA_ENTER) accion = opcion;
+        else if (tecla == 'a' || tecla == 'A') accion = 0;
+        else if (tecla == 'r' || tecla == 'R') accion = 1;
+        else if (tecla == 'd' || tecla == 'D') accion = 2;
+        else if (tecla == 'p' || tecla == 'P') accion = 3;
+
+        if (accion == -1) continue;
+        if (accion == 3) {
+            mostrarPerfil(red, idUsuario, "PERFIL DEL POSTULANTE");
+            continue;
+        }
+
+        borrarZona(55, 21, 64, 5);
+        if (accion == 2) {
+            if (vacante->cantidadPorRevisar() == 1) {
+                ubicar(55, 21); cout << recortar(nombre, 40) << " es el unico en la cola.";
+            }
+            else {
+                red.rotarPostulacionesVacante(idVacante);
+                GestorArchivos::guardarTodo(red);
+                ubicar(55, 21); cout << recortar(nombre, 40) << " paso al final de la cola.";
+            }
+        }
+        else {
+            bool aceptar = (accion == 0);
+            string pregunta = string(aceptar ? "Aceptar" : "Rechazar") + " a " + recortar(nombre, 40) + "?";
+            if (!confirmarZona(21, pregunta)) continue;
+            red.revisarSiguientePostulacion(idSesion, idVacante, aceptar);
+            GestorArchivos::guardarTodo(red);
+            borrarZona(55, 21, 64, 2);
+            ubicar(55, 21);
+            if (aceptar) escribirColor("Postulacion aceptada: " + recortar(nombre, 40), TEXTO_VERDE);
+            else escribirColor("Postulacion rechazada: " + recortar(nombre, 40), TEXTO_ERROR);
+            ubicar(55, 22); cout << "Se le envio una notificacion con el resultado.";
+        }
+        ubicar(55, 24); cout << "ENTER: continuar";
+        esperarEnter();
+        opcion = 0;
+    }
+}
+
+// ---------- Todos los postulantes de una vacante ----------
+
+// Historial de la vacante en orden de llegada, con el estado de cada postulacion.
+// ENTER abre el perfil del postulante elegido.
+void seccionHistorialVacante(RedProfesional& red, int idVacante) {
+    const Vacante* vacante = red.obtenerVacante(idVacante);
+    if (vacante == nullptr) return;
+
+    Lista<int> ids;   // ids de las postulaciones
+    red.paraCadaPostulacionAVacante(idVacante, [&ids](const Postulacion& p) { ids.agregaFinal(p.getId()); });
+    int total = (int)ids.longitud();
+    const int porPagina = 8;
+    int seleccion = 0;
+
+    while (true) {
+        int inicio = (seleccion / porPagina) * porPagina;
+
+        limpiarZonaContenido();
+        ubicarTitulo(); cout << "POSTULANTES: " << recortar(vacante->getTitulo(), 34) << " (" << total << ")";
+        separador();
+
+        if (total == 0) {
+            ubicar(55, 14); cout << "Esta vacante aun no recibe postulaciones";
+            ubicar(55, 25); escribirColor("ESC: volver", TEXTO_GRIS);
+            while (leerTecla() != TECLA_ESC) {}
+            return;
+        }
+
+        ubicar(58, 14); escribirColor("Postulante", TEXTO_GRIS);
+        ubicar(88, 14); escribirColor("Compat.", TEXTO_GRIS);
+        ubicar(98, 14); escribirColor("Estado", TEXTO_GRIS);
+
+        int idUsuarioElegido = -1;
+        int i = 0;
+        for (int& idPostulacion : ids) {
+            if (i >= inicio && i < inicio + porPagina) {
+                const Postulacion* p = red.obtenerPostulacion(idPostulacion);
+                if (p != nullptr) {
+                    int y = 15 + (i - inicio);
+                    ubicar(58, y); cout << recortar(red.nombreDe(p->getIdUsuario()), 28);
+                    ubicar(88, y); cout << red.calcularCompatibilidad(p->getIdUsuario(), idVacante) << "%";
+                    ubicar(98, y); cout << estadoConColor(p->estadoToString());
+                    if (i == seleccion) idUsuarioElegido = p->getIdUsuario();
+                }
+            }
+            i++;
+        }
+        ubicar(55, 15 + seleccion - inicio); cout << flechaSeleccion();
+        ubicar(55, 25); escribirColor("ENTER: ver perfil     ESC: volver", TEXTO_GRIS);
 
         int tecla = leerTecla();
         if (tecla == TECLA_ESC) return;
-        else if (tecla == TECLA_ARRIBA && opcion > 0) opcion--;
-        else if (tecla == TECLA_ABAJO && opcion < 2) opcion++;
-        else if (tecla == TECLA_ENTER) {
-            if (opcion == 0) red.revisarSiguientePostulacion(idSesion, idVacante, true);
-            else if (opcion == 1) red.revisarSiguientePostulacion(idSesion, idVacante, false);
-            else red.rotarPostulacionesVacante(idVacante);
-            GestorArchivos::guardarTodo(red);
-            opcion = 0;
-        }
+        else if (tecla == TECLA_ARRIBA && seleccion > 0) seleccion--;
+        else if (tecla == TECLA_ABAJO && seleccion < total - 1) seleccion++;
+        else if (tecla == TECLA_ENTER && idUsuarioElegido != -1)
+            mostrarPerfil(red, idUsuarioElegido, "PERFIL DEL POSTULANTE");
     }
 }
 
@@ -2372,6 +2588,12 @@ void detalleVacante(RedProfesional& red, int idSesion, int idVacante) {
         const Vacante* vacante = red.obtenerVacante(idVacante);
         if (vacante == nullptr) return;
 
+        int aceptados = 0, rechazados = 0;
+        red.paraCadaPostulacionAVacante(idVacante, [&aceptados, &rechazados](const Postulacion& p) {
+            if (p.getEstado() == EstadoPostulacion::Aceptada) aceptados++;
+            else if (p.getEstado() == EstadoPostulacion::Rechazada) rechazados++;
+            });
+
         limpiarZonaContenido();
         ubicarTitulo(); cout << vacante->getTitulo();
         separador();
@@ -2379,30 +2601,36 @@ void detalleVacante(RedProfesional& red, int idSesion, int idVacante) {
             << "     Estado: " << (vacante->estaActiva() ? "Activa" : "Cancelada");
         escribirTextoPublicacion(vacante->getDescripcion(), 55, 14);
         ubicar(55, 16); cout << "Requisitos: " << recortar(valorOVacio(vacante->getRequisitos()), 52);
-        ubicar(55, 17); cout << "Postulantes por revisar: " << vacante->cantidadPorRevisar();
+        ubicar(55, 17); cout << "Por revisar: " << vacante->cantidadPorRevisar()
+            << "     Aceptados: " << aceptados << "     Rechazados: " << rechazados;
+        ubicar(55, 25); escribirColor("ENTER: abrir     ESC: volver", TEXTO_GRIS);
 
-        // Una vacante cancelada solo se puede ver.
+        // Una vacante cancelada solo permite ver su historial.
         if (!vacante->estaActiva()) {
-            while (leerTecla() != TECLA_ESC) {}
-            return;
+            ubicar(58, 19); cout << "Ver todos los postulantes";
+            ubicar(55, 19); cout << flechaSeleccion();
+            int tecla = leerTecla();
+            if (tecla == TECLA_ESC) return;
+            if (tecla == TECLA_ENTER) seccionHistorialVacante(red, idVacante);
+            continue;
         }
 
-        ubicar(58, 19); cout << "Revisar postulantes";
-        ubicar(58, 20); cout << "Cancelar vacante";
+        ubicar(58, 19); cout << "Revisar postulantes (" << vacante->cantidadPorRevisar() << ")";
+        ubicar(58, 20); cout << "Ver todos los postulantes";
+        ubicar(58, 21); cout << "Cancelar vacante";
         ubicar(55, 19 + opcion); cout << flechaSeleccion();
 
         int tecla = leerTecla();
         if (tecla == TECLA_ESC) return;
-        else if (tecla == TECLA_ARRIBA) opcion = 0;
-        else if (tecla == TECLA_ABAJO) opcion = 1;
+        else if (tecla == TECLA_ARRIBA && opcion > 0) opcion--;
+        else if (tecla == TECLA_ABAJO && opcion < 2) opcion++;
         else if (tecla == TECLA_ENTER) {
             if (opcion == 0) revisarPostulantes(red, idSesion, idVacante);
-            else {
-                ubicar(55, 22); cout << "Cancelar esta vacante?  ENTER: si     ESC: no";
-                if (leerTecla() == TECLA_ENTER) {
-                    red.cancelarVacante(idSesion, idVacante);
-                    GestorArchivos::guardarTodo(red);
-                }
+            else if (opcion == 1) seccionHistorialVacante(red, idVacante);
+            else if (confirmarZona(23, "Cancelar la vacante? Los pendientes seran rechazados.")) {
+                red.cancelarVacante(idSesion, idVacante);
+                GestorArchivos::guardarTodo(red);
+                opcion = 0;
             }
         }
     }
@@ -2445,12 +2673,13 @@ void seccionMisVacantes(RedProfesional& red, int idSesion) {
                 idsPagina[posicion] = v.getId();
                 ubicar(58, y);     cout << recortar(v.getTitulo(), 40);
                 ubicar(104, y);    cout << (v.estaActiva() ? "Activa" : "Cancelada");
-                ubicar(58, y + 1); cout << "Modalidad: " << recortar(valorOVacio(v.getModalidad()), 20)
-                    << "   Por revisar: " << v.cantidadPorRevisar();
+                ubicar(58, y + 1); cout << "Modalidad: " << recortar(valorOVacio(v.getModalidad()), 20) << "   ";
+                escribirColor("Por revisar: " + std::to_string(v.cantidadPorRevisar()), v.cantidadPorRevisar() > 0 ? TEXTO_AMBAR : TEXTO_GRIS);
             }
             i++;
         }
         ubicar(55, 14 + seleccion * 3); cout << flechaSeleccion();
+        ubicar(55, 25); escribirColor("ENTER: abrir     ESC: volver", TEXTO_GRIS);
 
         int tecla = leerTecla();
         if (tecla == TECLA_ESC) return;
@@ -2462,39 +2691,114 @@ void seccionMisVacantes(RedProfesional& red, int idSesion) {
     }
 }
 
+// ---------- Revisar postulantes (entrada directa) ----------
+
+// Vacantes activas con postulantes esperando, en el orden del AVL (por titulo).
+// ENTER abre la cola de la vacante elegida; al volver la lista se actualiza.
+void seccionRevisarPostulantes(RedProfesional& red, int idSesion) {
+    const int porPagina = 8;
+    int seleccion = 0;
+    while (true) {
+        Lista<int> ids;
+        Lista<Vacante> mias = red.vacantesOrdenadasDe(idSesion);   // recorrido inorden del AVL
+        for (Vacante& v : mias) {
+            if (v.estaActiva() && v.cantidadPorRevisar() > 0) ids.agregaFinal(v.getId());
+        }
+        int total = (int)ids.longitud();
+        if (seleccion >= total) seleccion = total > 0 ? total - 1 : 0;
+        int inicio = (seleccion / porPagina) * porPagina;
+
+        limpiarZonaContenido();
+        ubicarTitulo(); cout << "REVISAR POSTULANTES";
+        separadorConOrden("AVL: vacantes por titulo");
+
+        if (total == 0) {
+            ubicar(55, 14); escribirColor("Todo al dia: no hay postulantes esperando.", TEXTO_VERDE);
+            ubicar(55, 15); cout << "Cuando alguien postule a tus vacantes aparecera aqui.";
+            ubicar(55, 25); escribirColor("ESC: volver", TEXTO_GRIS);
+            while (leerTecla() != TECLA_ESC) {}
+            return;
+        }
+
+        ubicar(58, 14); escribirColor("Vacante", TEXTO_GRIS);
+        ubicar(92, 14); escribirColor("En cola", TEXTO_GRIS);
+        ubicar(103, 14); escribirColor("Desde", TEXTO_GRIS);
+
+        int idElegida = -1;
+        int i = 0;
+        for (int& idVacante : ids) {
+            if (i >= inicio && i < inicio + porPagina) {
+                const Vacante* v = red.obtenerVacante(idVacante);
+                const Postulacion* primera = red.verSiguientePostulacion(idSesion, idVacante);
+                int y = 15 + (i - inicio);
+                if (v != nullptr) {
+                    ubicar(58, y); cout << recortar(v->getTitulo(), 32);
+                    ubicar(92, y); escribirColor(std::to_string(v->cantidadPorRevisar()), TEXTO_AMBAR);
+                }
+                if (primera != nullptr) { ubicar(103, y); cout << primera->getFecha(); }
+                if (i == seleccion) idElegida = idVacante;
+            }
+            i++;
+        }
+        ubicar(55, 15 + seleccion - inicio); cout << flechaSeleccion();
+        ubicar(55, 25); escribirColor("ENTER: revisar     ESC: volver", TEXTO_GRIS);
+
+        int tecla = leerTecla();
+        if (tecla == TECLA_ESC) return;
+        else if (tecla == TECLA_ARRIBA && seleccion > 0) seleccion--;
+        else if (tecla == TECLA_ABAJO && seleccion < total - 1) seleccion++;
+        else if (tecla == TECLA_ENTER && idElegida != -1) revisarPostulantes(red, idSesion, idElegida);
+    }
+}
+
 // ---------- Mis contrataciones ----------
 
+// Postulantes aceptados en las vacantes de la empresa. ENTER abre su perfil.
 void seccionMisContrataciones(RedProfesional& red, int idSesion) {
-    int pagina = 0;
-    while (true) {
-        Lista<Postulacion> contratadas;
-        red.paraCadaContratacion(idSesion, [&contratadas](const Postulacion& p) { contratadas.agregaFinal(p); });
+    Lista<Postulacion> contratadas;
+    red.paraCadaContratacion(idSesion, [&contratadas](const Postulacion& p) { contratadas.agregaFinal(p); });
+    int total = (int)contratadas.longitud();
+    int paginas = (total + 3) / 4;          // 4 por pagina
+    int seleccion = 0;
 
-        int total = (int)contratadas.longitud();
-        int paginas = (total + 3) / 4;          // 4 por pagina
-        if (pagina >= paginas && paginas > 0) pagina = paginas - 1;
+    while (true) {
+        int pagina = seleccion / 4;
 
         limpiarZonaContenido();
         ubicarTitulo(); cout << "MIS CONTRATACIONES (" << total << ")";
         if (paginas > 1) cout << "     Pagina " << pagina + 1 << " de " << paginas << "  (<- ->)";
         separador();
-        if (total == 0) { ubicar(55, 14); cout << "Aun no tienes contrataciones"; }
 
+        if (total == 0) {
+            ubicar(55, 14); cout << "Aun no tienes contrataciones";
+            ubicar(55, 15); escribirColor("Cuando aceptes a un postulante aparecera aqui.", TEXTO_GRIS);
+            ubicar(55, 25); escribirColor("ESC: volver", TEXTO_GRIS);
+            while (leerTecla() != TECLA_ESC) {}
+            return;
+        }
+
+        int idElegido = -1;
         int i = 0;
         for (Postulacion& p : contratadas) {
             if (i >= pagina * 4 && i < pagina * 4 + 4) {
                 int y = 14 + (i - pagina * 4) * 3;
                 const Vacante* v = red.obtenerVacante(p.getIdVacante());
-                ubicar(55, y);     cout << red.nombreDe(p.getIdUsuario());
-                ubicar(57, y + 1); cout << recortar((v != nullptr ? v->getTitulo() : string("")) + " - Postulo: " + p.getFecha(), 62);
+                ubicar(58, y);     cout << red.nombreDe(p.getIdUsuario());
+                ubicar(58, y + 1); escribirColor(recortar((v != nullptr ? v->getTitulo() : string("")) + " - Postulo: " + p.getFecha(), 60), TEXTO_GRIS);
+                if (i == seleccion) idElegido = p.getIdUsuario();
             }
             i++;
         }
+        ubicar(55, 14 + (seleccion - pagina * 4) * 3); cout << flechaSeleccion();
+        ubicar(55, 25); escribirColor("ENTER: ver perfil     ESC: volver", TEXTO_GRIS);
 
         int tecla = leerTecla();
         if (tecla == TECLA_ESC) return;
-        else if (tecla == TECLA_IZQUIERDA && pagina > 0) pagina--;
-        else if (tecla == TECLA_DERECHA && pagina < paginas - 1) pagina++;
+        else if (tecla == TECLA_ARRIBA && seleccion > 0) seleccion--;
+        else if (tecla == TECLA_ABAJO && seleccion < total - 1) seleccion++;
+        else if (tecla == TECLA_IZQUIERDA && pagina > 0) seleccion = (pagina - 1) * 4;
+        else if (tecla == TECLA_DERECHA && pagina < paginas - 1) seleccion = (pagina + 1) * 4;
+        else if (tecla == TECLA_ENTER && idElegido != -1) mostrarPerfil(red, idElegido, "PERFIL DEL CONTRATADO");
     }
 }
 
@@ -2558,31 +2862,26 @@ void mostrarResultadosBusqueda(RedProfesional& red, Lista<Coincidencia>& resulta
     }
 }
 
-// RF15: solicita una habilidad y un nivel (1 Basico, 2 Intermedio,
-// 3 Avanzado, 4 Experto). La busqueda se realiza mediante el indice AVL.
+// RF15: pide una habilidad y elige el nivel con flechas (Basico, Intermedio,
+// Avanzado, Experto). La busqueda se realiza mediante el indice AVL.
 void seccionBuscarProfesionales(RedProfesional& red) {
+    string niveles[4] = { "Basico", "Intermedio", "Avanzado", "Experto" };
     string habilidad;
-    string nivelTexto;
+    int nivel = 0;
     while (true) {
         limpiarZonaContenido();
         ubicarTitulo(); cout << "BUSCAR PROFESIONALES POR HABILIDAD";
         separador();
         ubicar(55, 14); cout << "Habilidad exacta:";
         ubicar(55, 16); cout << "Nivel requerido:";
-        ubicar(55, 17); cout << "1 Basico  2 Intermedio  3 Avanzado  4 Experto";
+        ubicar(74, 17); escribirColor("<- -> para cambiar, ENTER para buscar", TEXTO_GRIS);
 
         if (!leerCampoEn(74, 14, RedProfesional::MAX_HABILIDAD, habilidad)) return;
-        if (!leerCampoEn(74, 16, 1, nivelTexto)) return;
-
-        int nivel = (nivelTexto.length() == 1 ? nivelTexto[0] - '0' : 0);
-        if (nivel < 1 || nivel > 4) {
-            if (!mostrarErrorZona("Ingrese un nivel valido: 1, 2, 3 o 4")) return;
-            continue;
-        }
+        if (!elegirOpcionEn(74, 16, niveles, 4, nivel)) return;
 
         int totalPalabras = 0;
-        Lista<Coincidencia> resultados = red.buscarProfesionales(habilidad, nivel, totalPalabras);
-        mostrarResultadosBusqueda(red, resultados, habilidad, nivel);
+        Lista<Coincidencia> resultados = red.buscarProfesionales(habilidad, nivel + 1, totalPalabras);
+        mostrarResultadosBusqueda(red, resultados, habilidad, nivel + 1);
     }
 }
 
@@ -2649,76 +2948,116 @@ void seccionCandidatosZona(RedProfesional& red, int idSesion) {
 
 // ---------- Ver mi empresa ----------
 
-void seccionMiEmpresa(RedProfesional& red, int idSesion) {
+// Cambia el sector y el distrito. Un campo vacio mantiene el dato actual.
+// El distrito se valida con el mapa de distritos (grafo), porque de el dependen
+// las distancias de las vacantes y los candidatos de la zona.
+void formularioEditarEmpresa(RedProfesional& red, int idSesion) {
     const Empresa* empresa = red.obtenerEmpresa(idSesion);
     if (empresa == nullptr) return;
+    string sector, distrito;
+    while (true) {
+        limpiarZonaContenido();
+        ubicarTitulo(); cout << "EDITAR MI EMPRESA";
+        separador();
+        ubicar(55, 14); cout << "Sector actual:";    ubicar(73, 14); escribirColor(valorOVacio(empresa->getSector()), TEXTO_GRIS);
+        ubicar(55, 15); cout << "Nuevo sector:";
+        ubicar(55, 17); cout << "Distrito actual:";  ubicar(73, 17); escribirColor(valorOVacio(empresa->getUbicacion()), TEXTO_GRIS);
+        ubicar(55, 18); cout << "Nuevo distrito:";
+        ubicar(55, 20); escribirColor("Deja un campo vacio para mantener el dato actual.", TEXTO_GRIS);
 
-    int activas = 0, canceladas = 0, contrataciones = 0;
-    red.paraCadaVacanteDe(idSesion, [&activas, &canceladas](const Vacante& v) {
-        if (v.estaActiva()) activas++;
-        else canceladas++;
-        });
-    red.paraCadaContratacion(idSesion, [&contrataciones](const Postulacion&) { contrataciones++; });
+        if (!leerCampoEn(73, 15, RedProfesional::MAX_SECTOR, sector)) return;
+        if (!leerCampoEn(73, 18, RedProfesional::MAX_UBICACION, distrito)) return;
+        if (sector == "") sector = empresa->getSector();
+        if (distrito == "") distrito = empresa->getUbicacion();
 
-    limpiarZonaContenido();
-    ubicarTitulo(); cout << "MI EMPRESA";
-    separador();
-    ubicar(55, 14); cout << "Nombre:";    ubicar(67, 14); cout << empresa->getNombre();
-    ubicar(55, 15); cout << "Sector:";    ubicar(67, 15); cout << valorOVacio(empresa->getSector());
-    ubicar(55, 16); cout << "Distrito:";  ubicar(67, 16); cout << valorOVacio(empresa->getUbicacion());
-    ubicar(55, 17); cout << "Correo:";    ubicar(67, 17); cout << empresa->getCorreo();
-    ubicar(55, 18); cout << "ID:";        ubicar(67, 18); cout << empresa->getId();
-    ubicar(55, 20); cout << "Vacantes activas: " << activas << "     Canceladas: " << canceladas
-        << "     Contrataciones: " << contrataciones;
+        if (red.actualizarEmpresa(idSesion, sector, distrito)) {
+            GestorArchivos::guardarTodo(red);
+            ubicar(55, 22); escribirColor("Datos actualizados.", TEXTO_VERDE);
+            ubicar(55, 23); cout << "ENTER: continuar";
+            esperarEnter();
+            return;
+        }
+        if (!mostrarErrorZona(red.getUltimoError())) return;
+    }
+}
 
-    while (leerTecla() != TECLA_ESC) {}
+void seccionMiEmpresa(RedProfesional& red, int idSesion) {
+    while (true) {
+        const Empresa* empresa = red.obtenerEmpresa(idSesion);
+        if (empresa == nullptr) return;
+
+        int activas = 0, canceladas = 0, conPendientes = 0;
+        red.paraCadaVacanteDe(idSesion, [&activas, &canceladas](const Vacante& v) {
+            if (v.estaActiva()) activas++;
+            else canceladas++;
+            });
+
+        limpiarZonaContenido();
+        ubicarTitulo(); cout << "MI EMPRESA";
+        separador();
+        ubicar(55, 14); cout << "Nombre:";    ubicar(67, 14); cout << empresa->getNombre();
+        ubicar(55, 15); cout << "Sector:";    ubicar(67, 15); cout << valorOVacio(empresa->getSector());
+        ubicar(55, 16); cout << "Distrito:";  ubicar(67, 16); cout << valorOVacio(empresa->getUbicacion());
+        ubicar(55, 17); cout << "Correo:";    ubicar(67, 17); cout << empresa->getCorreo();
+        ubicar(55, 18); cout << "ID:";        ubicar(67, 18); cout << empresa->getId();
+        ubicar(55, 20); cout << "Vacantes activas: " << activas << "     Canceladas: " << canceladas;
+        ubicar(55, 21); cout << "Por revisar: " << contarPorRevisar(red, idSesion, conPendientes)
+            << "     Contrataciones: " << contarContrataciones(red, idSesion);
+        ubicar(55, 25); escribirColor("E: editar sector y distrito     ESC: volver", TEXTO_GRIS);
+
+        int tecla = leerTecla();
+        if (tecla == TECLA_ESC) return;
+        if (tecla == 'e' || tecla == 'E') formularioEditarEmpresa(red, idSesion);
+    }
 }
 
 // ---------- Menu de empresa ----------
 
-void dibujarOpcionesEmpresa() {
-    dibujarPanelMenu();
-    ubicar(5, 12); cout << "Publicar vacante";
-    ubicar(5, 13); cout << "Mis vacantes";
-    ubicar(5, 14); cout << "Mis contrataciones";
-    ubicar(5, 15); cout << "Buscar profesionales";
-    ubicar(5, 16); cout << "Ver mi empresa";
-    ubicar(5, 17); cout << "Candidatos de la zona";
-    ubicar(5, 19); cout << "Cerrar sesion";
+// Textos del menu lateral de empresa. La primera opcion se actualiza con la
+// cantidad de postulantes por revisar cada vez que se dibuja el menu.
+string opcionesEmpresa[8] = {
+    "Revisar postulantes", "Mis vacantes", "Publicar vacante", "Mis contrataciones",
+    "Buscar profesionales", "Candidatos de la zona", "Ver mi empresa", "Cerrar sesion"
+};
+
+// 0 a 6 van de la fila 12 a la 18; Cerrar sesion (7) va en la 20.
+int filaOpcionEmpresa(int opcion) {
+    if (opcion == 7) return 20;
+    return 12 + opcion;
 }
 
-// 0 a 4 van de la fila 11 a la 15; Cerrar sesion (5) va en la 17.
-int filaOpcionEmpresa(int opcion) {
-    if (opcion == 6) return 19;
-    return 12 + opcion;
+void dibujarOpcionesEmpresa() {
+    dibujarPanelMenu();
+    for (int i = 0; i < 8; i++) {
+        ubicar(5, filaOpcionEmpresa(i)); cout << opcionesEmpresa[i];
+    }
 }
 
 void abrirSeccionEmpresa(RedProfesional& red, int idSesion, int opcion) {
     switch (opcion) {
-    case 0: formularioVacante(red, idSesion); break;
+    case 0: seccionRevisarPostulantes(red, idSesion); break;
     case 1: seccionMisVacantes(red, idSesion); break;
-    case 2: seccionMisContrataciones(red, idSesion); break;
-    case 3: seccionBuscarProfesionales(red); break;
-    case 4: seccionMiEmpresa(red, idSesion); break;
+    case 2: formularioVacante(red, idSesion); break;
+    case 3: seccionMisContrataciones(red, idSesion); break;
+    case 4: seccionBuscarProfesionales(red); break;
     case 5: seccionCandidatosZona(red, idSesion); break;
+    case 6: seccionMiEmpresa(red, idSesion); break;
     default: break;
     }
 }
 
-// Textos del menu lateral de empresa, en el mismo orden que filaOpcionEmpresa.
-string opcionesEmpresa[7] = {
-    "Publicar vacante", "Mis vacantes", "Mis contrataciones",
-    "Buscar profesionales", "Ver mi empresa", "Candidatos de la zona", "Cerrar sesion"
-};
-
 void menuEmpresa(RedProfesional& red, int idSesion) {
     int opcion = 0;
     while (true) {
+        int conPendientes = 0;
+        opcionesEmpresa[0] = "Revisar postulantes (" + std::to_string(contarPorRevisar(red, idSesion, conPendientes)) + ")";
+
         limpiarPantalla();
         dibujarLogoPequeno();
         dibujarEncabezadoEmpresa(red, idSesion);
         dibujarRuta("");
         dibujarOpcionesEmpresa();
+        dibujarPanelEmpresa(red, idSesion);
         dibujarPie();
 
         while (true) {
@@ -2729,15 +3068,15 @@ void menuEmpresa(RedProfesional& red, int idSesion) {
 
             int anterior = opcion;
             if (tecla == TECLA_ARRIBA && opcion > 0) opcion--;
-            else if (tecla == TECLA_ABAJO && opcion < 6) opcion++;
+            else if (tecla == TECLA_ABAJO && opcion < 7) opcion++;
 
             if (opcion != anterior) {
                 dibujarOpcionMenu(filaOpcionEmpresa(anterior), opcionesEmpresa[anterior], false);
             }
         }
 
-        if (opcion == 6) return;    // Cerrar sesion
-        dibujarRuta(opcionesEmpresa[opcion]);
+        if (opcion == 7) return;    // Cerrar sesion
+        dibujarRuta(opcion == 0 ? "Revisar postulantes" : opcionesEmpresa[opcion]);
         abrirSeccionEmpresa(red, idSesion, opcion);
     }
 }

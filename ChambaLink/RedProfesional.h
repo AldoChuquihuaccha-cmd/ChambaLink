@@ -554,8 +554,6 @@ public:
         return u->getNombreCompleto();
     }
 
-    uint totalUsuarios() const { return usuarios.longitud(); }
-
     void paraCadaUsuario(std::function<void(const Usuario&)> accion) const {
         usuarios.paraCada(accion);
     }
@@ -1031,21 +1029,6 @@ public:
         return resultado;
     }
 
-    void paraCadaPublicacion(std::function<void(const Publicacion&)> accion) const {
-        publicaciones.paraCada(accion);
-    }
-
-    void paraCadaComentarioDe(int idPublicacion, std::function<void(const Comentario&)> accion) const {
-        comentarios.paraCada([idPublicacion, &accion](const Comentario& c) {
-            if (c.esDePublicacion(idPublicacion)) accion(c);
-            });
-    }
-
-    void paraCadaMensajeEntre(int idA, int idB, std::function<void(const Mensaje&)> accion) const {
-        mensajes.paraCada([idA, idB, &accion](const Mensaje& m) {
-            if (m.esConversacionEntre(idA, idB)) accion(m);
-            });
-    }
 
     void paraCadaRecomendacionPara(int idReceptor, std::function<void(const Recomendacion&)> accion) const {
         recomendaciones.paraCada([idReceptor, &accion](const Recomendacion& r) {
@@ -1132,6 +1115,22 @@ public:
         indiceEmpresas.insertar(IndiceEmpresa(id, nombre));
         correosEmpresas.Insertar(correo, id);
         return id;
+    }
+
+    // Cambia el sector y el distrito de la empresa. Si el distrito cambia, debe
+    // existir en el mapa de distritos (grafo) y se guarda con su nombre oficial.
+    bool actualizarEmpresa(int idEmpresa, std::string sector, std::string distrito) {
+        Empresa* empresa = buscarEmpresa(idEmpresa);
+        if (empresa == nullptr) return fallar("La empresa no existe");
+        if (!validarCampo(sector, "sector", MAX_SECTOR, false)) return false;
+        if (distrito != empresa->getUbicacion()) {
+            int indice = mapaDistritos.indiceDistrito(distrito);
+            if (indice == -1) return fallar("Ese distrito no esta en el mapa de Lima y Callao");
+            distrito = mapaDistritos.nombre(indice);
+        }
+        empresa->setSector(sector);
+        empresa->setUbicacion(distrito);
+        return true;
     }
 
     // Igual que iniciarSesionUsuario, pero con la hash table de empresas.
@@ -1238,13 +1237,6 @@ public:
         return true;
     }
 
-    bool cerrarVacante(int idVacante) {
-        Vacante* vacante = buscarVacante(idVacante);
-        if (vacante == nullptr) return fallar("La vacante no existe");
-        if (!vacante->estaActiva()) return fallar("La vacante ya estaba cerrada");
-        vacante->cerrar();
-        return true;
-    }
     bool rotarPostulacionesVacante(int idVacante)
     {
         Vacante* v = buscarVacante(idVacante);
@@ -1289,10 +1281,6 @@ public:
             });
         if (empresa == nullptr) return "(empresa desconocida)";
         return empresa->getNombre();
-    }
-
-    void paraCadaEmpresa(std::function<void(const Empresa&)> accion) const {
-        empresas.paraCada(accion);
     }
 
     // RF17: consulta del directorio indexado por nombre mediante ABB.
@@ -1504,6 +1492,17 @@ public:
             });
     }
 
+    // Todas las postulaciones que recibio una vacante, en orden de llegada.
+    void paraCadaPostulacionAVacante(int idVacante, std::function<void(const Postulacion&)> accion) const {
+        postulaciones.paraCada([idVacante, &accion](const Postulacion& p) {
+            if (p.esDeVacante(idVacante)) accion(p);
+            });
+    }
+
+    const Postulacion* obtenerPostulacion(int idPostulacion) const {
+        return postulaciones.buscarPtr([idPostulacion](const Postulacion& p) { return p.getId() == idPostulacion; });
+    }
+
     // ---------- Buscar profesionales ----------
 
     // Si la palabra aparece dentro del texto, sin importar mayusculas.
@@ -1654,5 +1653,21 @@ public:
 
         int coincidencias = compararRequisitosRec(requisitos.begin(), requisitos.end(), *usuario);
         return (coincidencias * 100) / total;
+    }
+
+    // Requisitos de la vacante que el usuario todavia no tiene, separados por coma.
+    std::string requisitosFaltantes(int idUsuario, int idVacante) const {
+        const Usuario* usuario = buscarUsuario(idUsuario);
+        const Vacante* vacante = obtenerVacante(idVacante);
+        if (usuario == nullptr || vacante == nullptr) return "";
+
+        std::string faltantes = "";
+        separarRequisitos(vacante->getRequisitos()).paraCada([&faltantes, usuario](const std::string& r) {
+            if (!usuario->tieneHabilidad(r)) {
+                if (faltantes != "") faltantes += ", ";
+                faltantes += r;
+            }
+            });
+        return faltantes;
     }
 };

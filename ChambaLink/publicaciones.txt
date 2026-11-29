@@ -2,3 +2,143 @@
 2|1000|Termine mi lista doblemente enlazada con iteradores en C++.|2026/09/28
 3|1002|Buscamos practicantes de backend en mi equipo.|2026/09/20
 4|1005|Recuerden: QuickSort es O(n log n) en promedio.|2026/10/01
+5|1008|Estoy trabajando en una solucion de software.|2026/11/28
+6|1009|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+7|1010|Estoy trabajando en una solucion de software.|2026/11/28
+8|1011|Me interesa conectar con profesionales del sector.|2026/11/28
+9|1012|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+10|1013|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+11|1014|Estoy trabajando en una solucion de software.|2026/11/28
+12|1015|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+13|1016|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+14|1017|Hoy termine un curso de analisis de datos.|2026/11/28
+15|1018|Comparto algunos avances de mi portafolio.|2026/11/28
+16|1019|Me interesa conectar con profesionales del sector.|2026/11/28
+17|1020|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+18|1021|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+19|1022|Estoy trabajando en una solucion de software.|2026/11/28
+20|1023|Comparto algunos avances de mi portafolio.|2026/11/28
+21|1024|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+22|1025|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+23|1026|Estoy trabajando en una solucion de software.|2026/11/28
+24|1027|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+25|1028|Busco colaborar en proyectos de tecnologia.|2026/11/28
+26|1029|Me interesa conectar con profesionales del sector.|2026/11/28
+27|1030|Estoy trabajando en una solucion de software.|2026/11/28
+28|1031|Estoy trabajando en una solucion de software.|2026/11/28
+29|1032|Me interesa conectar con profesionales del sector.|2026/11/28
+30|1033|Busco colaborar en proyectos de tecnologia.|2026/11/28
+31|1034|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+32|1035|Comparto algunos avances de mi portafolio.|2026/11/28
+33|1036|Hoy termine un curso de analisis de datos.|2026/11/28
+34|1037|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+35|1038|Me interesa conectar con profesionales del sector.|2026/11/28
+36|1039|Hoy termine un curso de analisis de datos.|2026/11/28
+37|1040|Hoy termine un curso de analisis de datos.|2026/11/28
+38|1041|Hoy termine un curso de analisis de datos.|2026/11/28
+39|1042|Hoy termine un curso de analisis de datos.|2026/11/28
+40|1043|Estoy trabajando en una solucion de software.|2026/11/28
+41|1044|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+42|1045|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+43|1046|Busco colaborar en proyectos de tecnologia.|2026/11/28
+44|1047|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+45|1048|Comparto algunos avances de mi portafolio.|2026/11/28
+46|1049|Comparto algunos avances de mi portafolio.|2026/11/28
+47|1050|Busco colaborar en proyectos de tecnologia.|2026/11/28
+48|1051|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+49|1052|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+50|1053|Estoy trabajando en una solucion de software.|2026/11/28
+51|1054|Hoy termine un curso de analisis de datos.|2026/11/28
+52|1055|Estoy trabajando en una solucion de software.|2026/11/28
+53|1056|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+54|1057|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+55|1058|Hoy termine un curso de analisis de datos.|2026/11/28
+56|1059|Hoy termine un curso de analisis de datos.|2026/11/28
+57|1060|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+58|1061|Comparto algunos avances de mi portafolio.|2026/11/28
+59|1062|Comparto algunos avances de mi portafolio.|2026/11/28
+60|1063|Comparto algunos avances de mi portafolio.|2026/11/28
+61|1064|Hoy termine un curso de analisis de datos.|2026/11/28
+62|1065|Estoy trabajando en una solucion de software.|2026/11/28
+63|1066|Busco colaborar en proyectos de tecnologia.|2026/11/28
+64|1067|Comparto algunos avances de mi portafolio.|2026/11/28
+65|1068|Me interesa conectar con profesionales del sector.|2026/11/28
+66|1069|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+67|1070|Hoy termine un curso de analisis de datos.|2026/11/28
+68|1071|Comparto algunos avances de mi portafolio.|2026/11/28
+69|1072|Me interesa conectar con profesionales del sector.|2026/11/28
+70|1073|Me interesa conectar con profesionales del sector.|2026/11/28
+71|1074|Estoy trabajando en una solucion de software.|2026/11/28
+72|1075|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+73|1076|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+74|1077|Busco colaborar en proyectos de tecnologia.|2026/11/28
+75|1078|Comparto algunos avances de mi portafolio.|2026/11/28
+76|1079|Busco colaborar en proyectos de tecnologia.|2026/11/28
+77|1080|Hoy termine un curso de analisis de datos.|2026/11/28
+78|1081|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+79|1082|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+80|1083|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+81|1084|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+82|1085|Hoy termine un curso de analisis de datos.|2026/11/28
+83|1086|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+84|1087|Me interesa conectar con profesionales del sector.|2026/11/28
+85|1088|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+86|1089|Me interesa conectar con profesionales del sector.|2026/11/28
+87|1090|Hoy termine un curso de analisis de datos.|2026/11/28
+88|1091|Me interesa conectar con profesionales del sector.|2026/11/28
+89|1092|Me interesa conectar con profesionales del sector.|2026/11/28
+90|1093|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+91|1094|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+92|1095|Busco colaborar en proyectos de tecnologia.|2026/11/28
+93|1096|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+94|1097|Hoy termine un curso de analisis de datos.|2026/11/28
+95|1098|Me interesa conectar con profesionales del sector.|2026/11/28
+96|1099|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+97|1100|Me interesa conectar con profesionales del sector.|2026/11/28
+98|1101|Busco colaborar en proyectos de tecnologia.|2026/11/28
+99|1102|Comparto algunos avances de mi portafolio.|2026/11/28
+100|1103|Hoy termine un curso de analisis de datos.|2026/11/28
+101|1104|Busco colaborar en proyectos de tecnologia.|2026/11/28
+102|1105|Me interesa conectar con profesionales del sector.|2026/11/28
+103|1106|Comparto algunos avances de mi portafolio.|2026/11/28
+104|1107|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+105|1108|Estoy trabajando en una solucion de software.|2026/11/28
+106|1109|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+107|1110|Comparto algunos avances de mi portafolio.|2026/11/28
+108|1111|Me interesa conectar con profesionales del sector.|2026/11/28
+109|1112|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+110|1113|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+111|1114|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+112|1115|Me interesa conectar con profesionales del sector.|2026/11/28
+113|1116|Busco colaborar en proyectos de tecnologia.|2026/11/28
+114|1117|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+115|1118|Estoy trabajando en una solucion de software.|2026/11/28
+116|1119|Me interesa conectar con profesionales del sector.|2026/11/28
+117|1120|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+118|1121|Busco colaborar en proyectos de tecnologia.|2026/11/28
+119|1122|Busco colaborar en proyectos de tecnologia.|2026/11/28
+120|1123|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+121|1124|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+122|1125|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+123|1126|Comparto algunos avances de mi portafolio.|2026/11/28
+124|1127|Busco colaborar en proyectos de tecnologia.|2026/11/28
+125|1128|Estoy aprendiendo nuevas herramientas de desarrollo.|2026/11/28
+126|1129|Hoy termine un curso de analisis de datos.|2026/11/28
+127|1130|Comparto algunos avances de mi portafolio.|2026/11/28
+128|1131|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+129|1132|Busco colaborar en proyectos de tecnologia.|2026/11/28
+130|1133|Busco colaborar en proyectos de tecnologia.|2026/11/28
+131|1134|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+132|1135|Me interesa conectar con profesionales del sector.|2026/11/28
+133|1136|Comparto algunos avances de mi portafolio.|2026/11/28
+134|1137|Me interesa conectar con profesionales del sector.|2026/11/28
+135|1138|Busco colaborar en proyectos de tecnologia.|2026/11/28
+136|1139|Hoy termine un curso de analisis de datos.|2026/11/28
+137|1140|Me interesa conectar con profesionales del sector.|2026/11/28
+138|1141|Estoy trabajando en una solucion de software.|2026/11/28
+139|1142|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
+140|1143|Estoy trabajando en una solucion de software.|2026/11/28
+141|1144|Comparto un proyecto que desarrolle recientemente.|2026/11/28
+142|1145|Me interesa conectar con profesionales del sector.|2026/11/28
+143|1146|Estoy trabajando en una solucion de software.|2026/11/28
+144|1147|Consejos para mejorar nuestras habilidades digitales.|2026/11/28
